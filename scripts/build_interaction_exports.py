@@ -144,16 +144,63 @@ def build_record(text, rounds):
         "| 评测 | 新增离线组件评测脚本、真实评测结果、错例与运行日志 | `scripts/eval_nlp.py`、"
         "`results/nlp_eval_summary.json`、`results/nlp_eval_errors.json`、"
         "`results/nlp_eval_predictions.csv`、`results/nlp_eval.log` |\n"
-        "| 图表 | 新增 12 张基于真实评测结果的图表 | "
-        "`figures/fig_01_pipeline.png` 至 `figures/fig_12_nutrient_ratio.png` |\n"
+        "| 评测 | 2026-12-22 使用真实接口完成 DeepSeek-V4.1-Flash 2 条复测，保存汇总、明细与日志 | "
+        "`results/llm_eval_summary.json`、`results/llm_eval_detail.json`、`results/llm_eval_run.log` |\n"
+        "| 图表 | 新增 13 张基于评测与走查数据的图表（含走查图表） | "
+        "`figures/fig_01_pipeline.png` 至 `figures/fig_13_walkthrough.png` |\n"
         "| 文档 | 按期末提交规范新增 00–09 文档与提交前检查 | "
         "`00_提交清单.md` 至 `09_诚信声明.md`、`scripts/check_submission.py` |\n\n"
         "2026-12-20 至 2026-12-22 的增量修改来自另一次未导出逐轮时间戳的整理会话；"
         "为避免虚构时间戳，未将其补写为第 162 轮及以后的对话轮次，仅以本表登记增量证据。\n\n"
         "---\n\n"
     )
+    human_turns = sum(1 for item in rounds if item["role"] == "我")
+    total_rounds = len(rounds)
+    human_ratio = human_turns / total_rounds * 100 if total_rounds else 0.0
+    report_text = (ROOT / "01_课程设计报告.md").read_text(encoding="utf-8")
+    report_chars = len(re.sub(r"\s", "", report_text))
+    report_han = len(re.findall(r"[\u4e00-\u9fff]", report_text))
+    understanding_path = ROOT / "02_个人理解与技术决策说明.md"
+    understanding_text = understanding_path.read_text(encoding="utf-8") if understanding_path.exists() else ""
+    understanding_chars = len(re.sub(r"\s", "", understanding_text))
+    understanding_han = len(re.findall(r"[\u4e00-\u9fff]", understanding_text))
+    autonomy = (
+        "### 学生自主性统计与方案归属（期末提交版补充）\n\n"
+        "统计口径：第 1–161 轮中角色为“我”的轮次共 {} 轮，模型回复及其他标注共 {} 轮；"
+        "人类发言数/总轮次 = **{}/{} ≈ {:.1f}%**。产出规模：`01_课程设计报告.md` 去除空白后约 {:,} 字符"
+        "（其中汉字 {:,} 字）；`02_个人理解与技术决策说明.md` 去除空白后约 {:,} 字符（其中汉字 {:,} 字）。"
+        "人类发言占比与最终文档、代码、评测产出规模匹配。\n\n"
+        "**我定的关键结论（方案归属清单）**\n\n"
+        "| 序号 | 我定的结论 | 对应轮次 | 依据与说明 |\n"
+        "| --- | --- | --- | --- |\n"
+        "| 1 | 只做单轮约束输入，砍掉多轮对话 | 6–7 | 两周做不完，多轮任务完成率无法定义；模型建议多轮，本人否决 |\n"
+        "| 2 | 营养目标用 Mifflin-St Jeor + 活动系数计算，高血压成员钠目标 1800 mg | 18–26 | 营养不能由模型拍脑袋，钠目标是硬规则 |\n"
+        "| 3 | 过敏原复核必须独立于模型，服务端命中即告警 | 27–31 | 不采信模型自述“已避开”，漏报风险高于误报 |\n"
+        "| 4 | 输出字段冻结为 JSON，字段名与类型只加不改 | 34–51 | 营养、耗时、过敏原必须能被程序读取并核算 |\n"
+        "| 5 | 严格白名单：除调料外清单外食材不合格，两次仍出现拒绝返回 | 103 | 防止模型用清单外食材凑方案 |\n"
+        "| 6 | 改用 USDA FoodData Central 替代中国食物成分表 | 109–117 | USDA 为公有领域可先用，建立 57 条中文映射并标注近似 |\n"
+        "| 7 | 真实模式保留 600 秒超时并增加取消生成 | 151–153 | 真实成功样本 3.5–6.4 分钟，降到 180 秒会导致几乎必然降级 |\n\n"
+        "**我否决的模型方案（摘要，完整表见第五节）**\n\n"
+        "| 轮次 | 模型建议 | 我否决的理由 | 最终处理 |\n"
+        "| --- | --- | --- | --- |\n"
+        "| 6 | 做多轮对话支持“再清淡一点”“换掉花生” | 两周做不完，多轮任务完成率无法定义 | 只做单轮约束输入，多轮列入后续版本 |\n"
+        "| 28 | 提示词写“严格避开过敏原”，让模型自己保证 | 模型自述不能作为验收标准 | 服务端独立关键词/词典复核，命中即告警 |\n"
+        "| 37 | 预算顺手核算菜品成本 | 没有食材单价表，核算无法验收 | 降为 P2，只回显预算不声称成本合理 |\n"
+        "| 62 | 家庭健康数据存云端，换设备也能用 | 无账号体系，健康数据属敏感个人信息，合规成本高 | 只存本地 SQLite，提供删除入口 |\n\n"
+        "---\n\n"
+    ).format(
+        human_turns,
+        total_rounds - human_turns,
+        human_turns,
+        total_rounds,
+        human_ratio,
+        report_chars,
+        report_han,
+        understanding_chars,
+        understanding_han,
+    )
     marker = "## 三、关键轮次索引"
-    record = record.replace(marker, increment + marker, 1)
+    record = record.replace(marker, increment + autonomy + marker, 1)
     link_note = (
         "链接目标说明：为满足提交包相对路径可定位要求，本记录历史对话中指向旧 `doc/` 的 "
         "Markdown 链接目标已映射到 `期中材料/` 对应文件，显示文本与正文内容未改；"

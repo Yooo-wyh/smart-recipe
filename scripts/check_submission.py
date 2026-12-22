@@ -87,6 +87,9 @@ REQUIRED = [
     "results/demo_plan_summary.json",
     "results/demo_plan_detail.json",
     "results/walkthrough_summary.json",
+    "results/llm_eval_summary.json",
+    "results/llm_eval_detail.json",
+    "results/llm_eval_run.log",
     "results/test_run_log.txt",
     "results/historical_llm_eval.json",
     "figures/fig_01_pipeline.png",
@@ -109,6 +112,8 @@ RESULTS_JSON = [
     "results/demo_plan_summary.json",
     "results/demo_plan_detail.json",
     "results/walkthrough_summary.json",
+    "results/llm_eval_summary.json",
+    "results/llm_eval_detail.json",
     "results/historical_llm_eval.json",
 ]
 

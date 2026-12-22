@@ -1,8 +1,8 @@
 {
   "ingredient_extraction_full": {
     "iterations": 200,
-    "total_ms": 5.64,
-    "ms_per_call": 0.0282
+    "total_ms": 5.52,
+    "ms_per_call": 0.0276
   },
   "ingredient_extraction_baseline": {
     "iterations": 200,
@@ -11,37 +11,37 @@
   },
   "food_matching_full": {
     "iterations": 200,
-    "total_ms": 174.27,
-    "ms_per_call": 0.8714
+    "total_ms": 184.82,
+    "ms_per_call": 0.9241
   },
   "food_matching_baseline": {
     "iterations": 200,
-    "total_ms": 0.25,
+    "total_ms": 0.27,
     "ms_per_call": 0.0013
   },
   "allergen_detection_full": {
     "iterations": 200,
-    "total_ms": 8.18,
-    "ms_per_call": 0.0409
+    "total_ms": 7.21,
+    "ms_per_call": 0.0361
   },
   "allergen_detection_baseline": {
     "iterations": 200,
-    "total_ms": 0.15,
+    "total_ms": 0.14,
     "ms_per_call": 0.0007
   },
   "scope_classification_full": {
     "iterations": 200,
-    "total_ms": 10.52,
-    "ms_per_call": 0.0526
+    "total_ms": 11.2,
+    "ms_per_call": 0.056
   },
   "scope_classification_baseline": {
     "iterations": 200,
-    "total_ms": 0.23,
-    "ms_per_call": 0.0011
+    "total_ms": 0.29,
+    "ms_per_call": 0.0015
   },
   "usda_estimate_dish_full": {
     "iterations": 100,
-    "total_ms": 3.91,
-    "ms_per_call": 0.0391
+    "total_ms": 3.86,
+    "ms_per_call": 0.0386
   }
 }

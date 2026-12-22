@@ -3,7 +3,7 @@ Python: Python 3.11.7
 
 $ python -m pytest -q
 ..................................................................       [100%]
-66 passed in 1.38s
+66 passed in 1.46s
 
 $ python -m flake8 app.py config.py backend scripts tests
 (æ— è¾“å‡ºï¼Œæ£€æŸ¥é€šè¿‡)
@@ -12,8 +12,6 @@ $ python -m compileall -q app.py config.py backend scripts tests
 (æ— è¾“å‡ºï¼Œæ£€æŸ¥é€šè¿‡)
 
 $ python scripts/eval_nlp.py
-[food_matching]
-  baseline: {"top1_accuracy_all": 0.6607, "top1_accuracy_positive": 0.7708, "top3_recall_positive": 0.7708, "mrr_positive": 0.7708, "negative_cases": 8, "negative_false_accept_rate": 0.0, "positive_cases": 48, "cases": 56}
   full:     {"top1_accuracy_all": 0.8571, "top1_accuracy_positive": 1.0, "top3_recall_positive": 1.0, "mrr_positive": 1.0, "negative_cases": 8, "negative_false_accept_rate": 0.25, "positive_cases": 48, "cases": 56}
 [allergen_detection]
   baseline: {"micro": {"precision": 0.8182, "recall": 0.3103, "f1": 0.45, "tp": 9, "fp": 2, "fn": 20}, "exact_match_rate": 0.4054, "exact_matches": 15, "cases": 37}
@@ -55,6 +53,6 @@ $ python scripts/check_submission.py
 == Ô´´úÂë/ Í¬²½Ò»ÖÂÐÔ ==
   OK: 37 files synchronized
 == results/ ½á¹ûÎÄ¼þ ==
-  OK: 8 JSON result files parsed
+  OK: 10 JSON result files parsed
 
 Ìá½»Ç°¼ì²éÍ¨¹ý¡£

@@ -1,0 +1,101 @@
+[
+  {
+    "index": 1,
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": true,
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 2,
+      "calorie_ratio": 0.819,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.301,
+      "time_ok": false
+    },
+    "out_of_list": [],
+    "requested_meals": 3,
+    "actual_meals": 3,
+    "max_minutes": 45,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 2,
+        "minutes": 33,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 3,
+        "minutes": 67,
+        "over": true
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 50,
+        "over": true
+      }
+    ],
+    "allergen_warnings": [
+      "小宝花生过敏：本食谱未使用花生及花生制品，但需人工复核鲈鱼、大米、西兰花和调料包装是否标注含花生或交叉污染。",
+      "香菜已回避，未使用；若购买调料含香菜成分需复核。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 5478.6,
+      "model_calories": 5141.0
+    }
+  },
+  {
+    "index": 2,
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": true,
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 3,
+      "calorie_ratio": 1.038,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.5,
+      "time_ok": false
+    },
+    "out_of_list": [],
+    "requested_meals": 2,
+    "actual_meals": 2,
+    "max_minutes": 30,
+    "meals": [
+      {
+        "meal": "午餐",
+        "dishes": 2,
+        "minutes": 25,
+        "over": false
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 2,
+        "minutes": 35,
+        "over": true
+      }
+    ],
+    "allergen_warnings": [
+      "虾仁为甲壳类过敏原，家庭档案未记录虾过敏，但建议首次食用时确认小宝是否过敏。",
+      "面条和虾仁加工品可能含花生交叉污染或花生油，需人工复核包装配料表。",
+      "本食谱未使用花生、香菜；若购买芝麻酱等调料需另行核对花生污染风险。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": false,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 6781.2,
+      "model_calories": 6515.0
+    }
+  }
+]
