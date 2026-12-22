@@ -1,0 +1,58 @@
+zh_name,aliases,en_query,fdc_id,data_type,approx,notes
+番茄,西红柿|圣女果,"tomatoes, red, ripe, raw, year round average",,Foundation,false,常见番茄；圣女果可近似
+鸡蛋,蛋|土鸡蛋,"egg, whole, raw, fresh",,Foundation,false,全蛋
+鸡胸肉,鸡胸,"chicken, broilers or fryers, breast, meat only, raw",171077,SR Legacy,false,去皮去骨鸡胸；人工指定 FDC ID
+鸡腿肉,鸡腿,"chicken, broilers or fryers, thigh, meat only, raw",,Foundation,false,去皮鸡腿
+猪肉,猪里脊|里脊,"pork, fresh, loin, tenderloin, separable lean only, raw",,Foundation,true,以瘦猪肉近似
+五花肉,,"pork, fresh, belly, raw",,SR Legacy,true,脂肪含量随部位差异大
+排骨,猪排骨|肋排,"pork, fresh, spareribs, separable lean and fat, raw",167853,SR Legacy,true,猪排骨生重；脂肪随部位差异大
+牛肉,牛里脊|牛腩,"beef, composite of trimmed retail cuts, separable lean only, raw",,Foundation,true,以瘦牛肉近似
+羊肉,羊排,"lamb, domestic, composite of trimmed retail cuts, separable lean and fat, raw",,Foundation,true,部位差异大
+鲈鱼,,"fish, sea bass, mixed species, raw",,SR Legacy,false,USDA 为海鲈；淡水鲈鱼近似
+虾仁,虾|基围虾,"crustaceans, shrimp, raw",,SR Legacy,false,生虾仁
+大米,米|白米,"rice, white, long-grain, regular, raw, unenriched",,Foundation,false,生大米
+糙米,,"rice, brown, long-grain, raw",,Foundation,false,生糙米
+小米,,"millet, raw",,SR Legacy,false,生小米
+糯米,,"rice, white, glutinous, raw",,SR Legacy,false,生糯米
+燕麦片,燕麦|即食燕麦,"oats, whole grain, rolled, old fashioned",2346396,Foundation,false,传统压片/即食燕麦；人工指定 FDC ID
+面条,挂面|面,"pasta, dry, enriched",,SR Legacy,true,干面条近似
+面粉,,"wheat flour, all-purpose, enriched, bleached",,SR Legacy,true,中筋面粉近似
+馒头,,"bread, white, commercially prepared",174924,SR Legacy,true,USDA 无中国馒头；用白面包近似，人工指定 FDC ID
+杂粮馒头,全麦馒头|杂粮包,"bread, whole-wheat, commercially prepared",172688,SR Legacy,true,USDA 无中国杂粮馒头；用全麦面包近似
+土豆,马铃薯,"potatoes, flesh and skin, raw",,Foundation,false,生土豆
+红薯,地瓜|甘薯,"sweet potato, raw, unprepared",,Foundation,false,生红薯
+玉米,甜玉米,"corn, sweet, yellow, raw",,Foundation,false,甜玉米
+西兰花,绿花菜,"broccoli, raw",,Foundation,false,生西兰花
+菠菜,,"spinach, raw",,Foundation,false,生菠菜
+胡萝卜,,"carrots, raw",,Foundation,false,生胡萝卜
+黄瓜,,"cucumber, with peel, raw",168409,SR Legacy,false,带皮黄瓜；人工指定 FDC ID
+青椒,尖椒|柿子椒,"peppers, sweet, green, raw",,Foundation,false,绿甜椒近似
+茄子,,"eggplant, raw",,Foundation,false,生茄子
+洋葱,,"onions, raw",,Foundation,false,生洋葱
+白菜,大白菜|娃娃菜|青菜|小白菜|上海青,"cabbage, chinese (pe-tsai), raw",,SR Legacy,true,大白菜/青菜近似；娃娃菜更嫩
+生菜,油麦菜|球生菜,"lettuce, iceberg, raw",,Foundation,true,油麦菜/球生菜近似
+香菇,冬菇,"mushrooms, shiitake, raw",,SR Legacy,false,鲜香菇
+木耳,黑木耳,"fungi, cloud ears, dried",168581,SR Legacy,true,干木耳；水发后需按干重换算，人工指定 FDC ID
+豆腐,北豆腐|南豆腐,"tofu, raw, firm, prepared with calcium sulfate",,SR Legacy,true,以 firm tofu 近似
+牛奶,纯牛奶|低脂牛奶,"milk, whole, 3.25% milkfat, with added vitamin D",,Foundation,true,全脂牛奶；低脂需换条目
+酸奶,无糖酸奶,"yogurt, plain, whole milk",,SR Legacy,true,原味全脂酸奶近似
+苹果,,"apples, raw, with skin",1750340,Foundation,true,富士苹果带皮近似；人工指定 FDC ID
+香蕉,,"bananas, raw",,Foundation,false,生香蕉
+橙子,橙|脐橙,"oranges, raw, all commercial varieties",,Foundation,false,鲜橙
+食用油,植物油,"oil, vegetable, soybean, refined",,SR Legacy,true,以大豆油近似；不同油差异大
+橄榄油,,"oil, olive, salad or cooking",,SR Legacy,false,橄榄油
+菜籽油,菜油|油菜籽油,"oil, canola",172336,SR Legacy,false,菜籽油
+香油,芝麻油|麻油,"oil, sesame, salad or cooking",171016,SR Legacy,false,香油
+盐,食盐|海盐,"salt, table",,SR Legacy,false,食盐
+生抽,酱油|低钠生抽,"soy sauce, made from soybeans and wheat",,SR Legacy,true,中式生抽/低钠生抽近似；钠含量差异大
+醋,米醋|陈醋|香醋|白醋,"vinegar, distilled",,SR Legacy,true,以蒸馏醋近似
+胡椒粉,白胡椒粉|黑胡椒粉|胡椒粉,"spices, pepper, black",170931,SR Legacy,true,黑胡椒近似；白胡椒差异较小
+料酒,黄酒|烹饪酒,"alcoholic beverage, rice (sake)",167723,SR Legacy,true,以清酒近似；酒精和钠含量因品牌差异大
+白糖,糖|白砂糖,"sugars, granulated",,SR Legacy,false,白砂糖
+淀粉,玉米淀粉|生粉,"cornstarch",,SR Legacy,false,玉米淀粉
+大蒜,蒜|蒜瓣,"garlic, raw",,Foundation,false,生蒜
+生姜,姜|姜片,"ginger root, raw",,Foundation,false,生姜
+葱,香葱|小葱|大葱|葱花,"onions, spring or scallions (includes tops and bulb), raw",,Foundation,true,小葱/葱花近似；大葱差异较大
+花生,花生米,"peanuts, all types, raw",,SR Legacy,false,生花生；过敏原
+芝麻,白芝麻|黑芝麻,"seeds, sesame seeds, whole, dried",,SR Legacy,true,以白芝麻近似
+混合坚果,坚果|每日坚果,"nuts, mixed, dry roasted, with peanuts, without salt added",170585,SR Legacy,true,USDA 混合坚果近似

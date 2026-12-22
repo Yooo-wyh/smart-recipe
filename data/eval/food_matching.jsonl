@@ -1,0 +1,76 @@
+{"id": "fm_dev_01", "split": "dev", "query": "番茄", "expected": "番茄"}
+{"id": "fm_dev_02", "split": "dev", "query": "西红柿", "expected": "番茄"}
+{"id": "fm_dev_03", "split": "dev", "query": "土鸡蛋", "expected": "鸡蛋"}
+{"id": "fm_dev_04", "split": "dev", "query": "鸡胸", "expected": "鸡胸肉"}
+{"id": "fm_dev_05", "split": "dev", "query": "马铃薯", "expected": "土豆"}
+{"id": "fm_dev_06", "split": "dev", "query": "番茄块", "expected": "番茄"}
+{"id": "fm_dev_07", "split": "dev", "query": "番茄（切块）", "expected": "番茄"}
+{"id": "fm_dev_08", "split": "dev", "query": "土豆丝", "expected": "土豆"}
+{"id": "fm_dev_09", "split": "dev", "query": "鸡蛋2个", "expected": "鸡蛋"}
+{"id": "fm_dev_10", "split": "dev", "query": "土豆 2个", "expected": "土豆"}
+{"id": "fm_dev_11", "split": "dev", "query": "鸡胸肉片", "expected": "鸡胸肉"}
+{"id": "fm_dev_12", "split": "dev", "query": "胡萝卜丁", "expected": "胡萝卜"}
+{"id": "fm_dev_13", "split": "dev", "query": "纯牛奶", "expected": "牛奶"}
+{"id": "fm_dev_14", "split": "dev", "query": "挂面", "expected": "面条"}
+{"id": "fm_dev_15", "split": "dev", "query": "冬菇", "expected": "香菇"}
+{"id": "fm_dev_16", "split": "dev", "query": "大白菜", "expected": "白菜"}
+{"id": "fm_dev_17", "split": "dev", "query": "牛腩", "expected": "牛肉"}
+{"id": "fm_dev_18", "split": "dev", "query": "西红市", "expected": "番茄"}
+{"id": "fm_dev_19", "split": "dev", "query": "火龙果", "expected": null}
+{"id": "fm_dev_20", "split": "dev", "query": "芒果", "expected": null}
+{"id": "fm_test_01", "split": "test", "query": "圣女果", "expected": "番茄"}
+{"id": "fm_test_02", "split": "test", "query": "番茄 2 个", "expected": "番茄"}
+{"id": "fm_test_03", "split": "test", "query": "西红柿丁", "expected": "番茄"}
+{"id": "fm_test_04", "split": "test", "query": "洋柿子", "expected": null}
+{"id": "fm_test_05", "split": "test", "query": "鸡匈肉", "expected": "鸡胸肉"}
+{"id": "fm_test_06", "split": "test", "query": "土豆 300g", "expected": "土豆"}
+{"id": "fm_test_07", "split": "test", "query": "土豆条", "expected": "土豆"}
+{"id": "fm_test_08", "split": "test", "query": "鸡蛋", "expected": "鸡蛋"}
+{"id": "fm_test_09", "split": "test", "query": "蛋", "expected": "鸡蛋"}
+{"id": "fm_test_10", "split": "test", "query": "鸡蛋 6 个", "expected": "鸡蛋"}
+{"id": "fm_test_11", "split": "test", "query": "鸡胸肉", "expected": "鸡胸肉"}
+{"id": "fm_test_12", "split": "test", "query": "鸡胸肉 200g", "expected": "鸡胸肉"}
+{"id": "fm_test_13", "split": "test", "query": "鸡胸肉丝", "expected": "鸡胸肉"}
+{"id": "fm_test_14", "split": "test", "query": "西兰花", "expected": "西兰花"}
+{"id": "fm_test_15", "split": "test", "query": "绿花菜", "expected": "西兰花"}
+{"id": "fm_test_16", "split": "test", "query": "西兰花（切朵）", "expected": "西兰花"}
+{"id": "fm_test_17", "split": "test", "query": "西兰花一颗", "expected": "西兰花"}
+{"id": "fm_test_18", "split": "test", "query": "西蓝花", "expected": "西兰花"}
+{"id": "fm_test_19", "split": "test", "query": "牛奶", "expected": "牛奶"}
+{"id": "fm_test_20", "split": "test", "query": "低脂牛奶", "expected": "牛奶"}
+{"id": "fm_test_21", "split": "test", "query": "牛奶250ml", "expected": "牛奶"}
+{"id": "fm_test_22", "split": "test", "query": "酸奶", "expected": "酸奶"}
+{"id": "fm_test_23", "split": "test", "query": "无糖酸奶", "expected": "酸奶"}
+{"id": "fm_test_24", "split": "test", "query": "面条", "expected": "面条"}
+{"id": "fm_test_25", "split": "test", "query": "挂面 500g", "expected": "面条"}
+{"id": "fm_test_26", "split": "test", "query": "香菇 6朵", "expected": "香菇"}
+{"id": "fm_test_27", "split": "test", "query": "南豆腐", "expected": "豆腐"}
+{"id": "fm_test_28", "split": "test", "query": "北豆腐", "expected": "豆腐"}
+{"id": "fm_test_29", "split": "test", "query": "豆付", "expected": "豆腐"}
+{"id": "fm_test_30", "split": "test", "query": "尖椒", "expected": "青椒"}
+{"id": "fm_test_31", "split": "test", "query": "娃娃菜", "expected": "白菜"}
+{"id": "fm_test_32", "split": "test", "query": "小白菜", "expected": "白菜"}
+{"id": "fm_test_33", "split": "test", "query": "油麦菜", "expected": "生菜"}
+{"id": "fm_test_34", "split": "test", "query": "牛里脊", "expected": "牛肉"}
+{"id": "fm_test_35", "split": "test", "query": "猪里脊", "expected": "猪肉"}
+{"id": "fm_test_36", "split": "test", "query": "肋排", "expected": "排骨"}
+{"id": "fm_test_37", "split": "test", "query": "粳米", "expected": "大米"}
+{"id": "fm_test_38", "split": "test", "query": "即食燕麦", "expected": "燕麦片"}
+{"id": "fm_test_39", "split": "test", "query": "香醋", "expected": "醋"}
+{"id": "fm_test_40", "split": "test", "query": "酱油", "expected": "生抽"}
+{"id": "fm_test_41", "split": "test", "query": "食盐", "expected": "盐"}
+{"id": "fm_test_42", "split": "test", "query": "花生米", "expected": "花生"}
+{"id": "fm_test_43", "split": "test", "query": "芝麻油", "expected": "香油"}
+{"id": "fm_test_44", "split": "test", "query": "黄酒", "expected": "料酒"}
+{"id": "fm_test_45", "split": "test", "query": "菜油", "expected": "菜籽油"}
+{"id": "fm_test_46", "split": "test", "query": "每日坚果", "expected": "混合坚果"}
+{"id": "fm_test_47", "split": "test", "query": "鸡腿", "expected": "鸡腿肉"}
+{"id": "fm_test_48", "split": "test", "query": "地瓜", "expected": "红薯"}
+{"id": "fm_test_49", "split": "test", "query": "甜玉米", "expected": "玉米"}
+{"id": "fm_test_50", "split": "test", "query": "榴莲", "expected": null}
+{"id": "fm_test_51", "split": "test", "query": "巧克力", "expected": null}
+{"id": "fm_test_52", "split": "test", "query": "咖啡", "expected": null}
+{"id": "fm_test_53", "split": "test", "query": "杏仁露", "expected": null}
+{"id": "fm_test_54", "split": "test", "query": "牛油果", "expected": null}
+{"id": "fm_test_55", "split": "test", "query": "鸡蛋果", "expected": null}
+{"id": "fm_test_56", "split": "test", "query": "西红柿炒蛋", "expected": null}

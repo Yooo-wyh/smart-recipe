@@ -1,0 +1,42 @@
+{"id": "ext_dev_01", "split": "dev", "text": "我有三个番茄、半斤牛肉和2个鸡蛋", "expected": [{"name": "番茄", "amount": "3 个"}, {"name": "牛肉", "amount": "250 g"}, {"name": "鸡蛋", "amount": "2 个"}]}
+{"id": "ext_dev_02", "split": "dev", "text": "3个番茄和两个鸡蛋", "expected": [{"name": "番茄", "amount": "3 个"}, {"name": "鸡蛋", "amount": "2 个"}]}
+{"id": "ext_dev_03", "split": "dev", "text": "鸡胸肉300g，黄瓜两根", "expected": [{"name": "鸡胸肉", "amount": "300 g"}, {"name": "黄瓜", "amount": "2 根"}]}
+{"id": "ext_dev_04", "split": "dev", "text": "豆腐一块，香菇六朵", "expected": [{"name": "豆腐", "amount": "1 块"}, {"name": "香菇", "amount": "6 朵"}]}
+{"id": "ext_dev_05", "split": "dev", "text": "200g虾仁、面条500g", "expected": [{"name": "虾仁", "amount": "200 g"}, {"name": "面条", "amount": "500 g"}]}
+{"id": "ext_dev_06", "split": "dev", "text": "牛奶1L，苹果两个，香蕉3根", "expected": [{"name": "牛奶", "amount": "1 l"}, {"name": "苹果", "amount": "2 个"}, {"name": "香蕉", "amount": "3 根"}]}
+{"id": "ext_dev_07", "split": "dev", "text": "买了两根黄瓜，三个西红柿", "expected": [{"name": "黄瓜", "amount": "2 根"}, {"name": "番茄", "amount": "3 个"}]}
+{"id": "ext_dev_08", "split": "dev", "text": "一盒酸奶，两个苹果", "expected": [{"name": "酸奶", "amount": "1 盒"}, {"name": "苹果", "amount": "2 个"}]}
+{"id": "ext_dev_09", "split": "dev", "text": "150g牛肉片，100g西兰花", "expected": [{"name": "牛肉", "amount": "150 g"}, {"name": "西兰花", "amount": "100 g"}]}
+{"id": "ext_dev_10", "split": "dev", "text": "今天想做清炒土豆丝", "expected": [{"name": "土豆", "amount": ""}]}
+{"id": "ext_dev_11", "split": "dev", "text": "燕麦50克，牛奶250毫升，香蕉1根", "expected": [{"name": "燕麦片", "amount": "50 g"}, {"name": "牛奶", "amount": "250 ml"}, {"name": "香蕉", "amount": "1 根"}]}
+{"id": "ext_dev_12", "split": "dev", "text": "西兰花一颗，胡萝卜半根", "expected": [{"name": "西兰花", "amount": "1 颗"}, {"name": "胡萝卜", "amount": "0.5 根"}]}
+{"id": "ext_test_01", "split": "test", "text": "番茄3个鸡蛋2个", "expected": [{"name": "番茄", "amount": "3 个"}, {"name": "鸡蛋", "amount": "2 个"}]}
+{"id": "ext_test_02", "split": "test", "text": "冰箱里有西红柿3个，鸡蛋6个，西兰花一颗", "expected": [{"name": "番茄", "amount": "3 个"}, {"name": "鸡蛋", "amount": "6 个"}, {"name": "西兰花", "amount": "1 颗"}]}
+{"id": "ext_test_03", "split": "test", "text": "土豆2个、胡萝卜1根，还有一把菠菜", "expected": [{"name": "土豆", "amount": "2 个"}, {"name": "胡萝卜", "amount": "1 根"}, {"name": "菠菜", "amount": "1 把"}]}
+{"id": "ext_test_04", "split": "test", "text": "大米500克，燕麦片100g", "expected": [{"name": "大米", "amount": "500 g"}, {"name": "燕麦片", "amount": "100 g"}]}
+{"id": "ext_test_05", "split": "test", "text": "鲈鱼1条，生姜3片，葱2根", "expected": [{"name": "鲈鱼", "amount": "1 条"}, {"name": "生姜", "amount": "3 片"}, {"name": "葱", "amount": "2 根"}]}
+{"id": "ext_test_06", "split": "test", "text": "３个番茄", "expected": [{"name": "番茄", "amount": "3 个"}]}
+{"id": "ext_test_07", "split": "test", "text": "半斤排骨、一个洋葱和两颗土豆", "expected": [{"name": "排骨", "amount": "250 g"}, {"name": "洋葱", "amount": "1 个"}, {"name": "土豆", "amount": "2 颗"}]}
+{"id": "ext_test_08", "split": "test", "text": "猪肉200克、青椒3个", "expected": [{"name": "猪肉", "amount": "200 g"}, {"name": "青椒", "amount": "3 个"}]}
+{"id": "ext_test_09", "split": "test", "text": "用500ml牛奶和100克燕麦片做早餐", "expected": [{"name": "牛奶", "amount": "500 ml"}, {"name": "燕麦片", "amount": "100 g"}]}
+{"id": "ext_test_10", "split": "test", "text": "香菇200g，青菜300g", "expected": [{"name": "香菇", "amount": "200 g"}, {"name": "白菜", "amount": "300 g"}]}
+{"id": "ext_test_11", "split": "test", "text": "鸡蛋4个、面粉200克、白糖30克", "expected": [{"name": "鸡蛋", "amount": "4 个"}, {"name": "面粉", "amount": "200 g"}, {"name": "白糖", "amount": "30 g"}]}
+{"id": "ext_test_12", "split": "test", "text": "两块豆腐，半棵白菜", "expected": [{"name": "豆腐", "amount": "2 块"}, {"name": "白菜", "amount": "0.5 棵"}]}
+{"id": "ext_test_13", "split": "test", "text": "胡萝卜1根、青椒2个、瘦肉300g", "expected": [{"name": "胡萝卜", "amount": "1 根"}, {"name": "青椒", "amount": "2 个"}, {"name": "猪肉", "amount": "300 g"}]}
+{"id": "ext_test_14", "split": "test", "text": "虾300g，鸡蛋2个", "expected": [{"name": "虾仁", "amount": "300 g"}, {"name": "鸡蛋", "amount": "2 个"}]}
+{"id": "ext_test_15", "split": "test", "text": "西红柿2个，鸡蛋3个，食用油10ml", "expected": [{"name": "番茄", "amount": "2 个"}, {"name": "鸡蛋", "amount": "3 个"}, {"name": "食用油", "amount": "10 ml"}]}
+{"id": "ext_test_16", "split": "test", "text": "青椒两个，土豆一个，茄子一根", "expected": [{"name": "青椒", "amount": "2 个"}, {"name": "土豆", "amount": "1 个"}, {"name": "茄子", "amount": "1 根"}]}
+{"id": "ext_test_17", "split": "test", "text": "冰箱里有鸡腿2个、虾仁100克、西兰花200克", "expected": [{"name": "鸡腿肉", "amount": "2 个"}, {"name": "虾仁", "amount": "100 g"}, {"name": "西兰花", "amount": "200 g"}]}
+{"id": "ext_test_18", "split": "test", "text": "准备100克木耳和200克菠菜", "expected": [{"name": "木耳", "amount": "100 g"}, {"name": "菠菜", "amount": "200 g"}]}
+{"id": "ext_test_19", "split": "test", "text": "五花肉500克，冰糖30克，生抽20ml", "expected": [{"name": "五花肉", "amount": "500 g"}, {"name": "冰糖", "amount": "30 g"}, {"name": "生抽", "amount": "20 ml"}]}
+{"id": "ext_test_20", "split": "test", "text": "黄瓜2根，番茄1个，生菜100克", "expected": [{"name": "黄瓜", "amount": "2 根"}, {"name": "番茄", "amount": "1 个"}, {"name": "生菜", "amount": "100 g"}]}
+{"id": "ext_test_21", "split": "test", "text": "苹果两个、橙子一个、酸奶两盒", "expected": [{"name": "苹果", "amount": "2 个"}, {"name": "橙子", "amount": "1 个"}, {"name": "酸奶", "amount": "2 盒"}]}
+{"id": "ext_test_22", "split": "test", "text": "红薯300克、玉米两根", "expected": [{"name": "红薯", "amount": "300 g"}, {"name": "玉米", "amount": "2 根"}]}
+{"id": "ext_test_23", "split": "test", "text": "大米400g，小米100g，糯米50g", "expected": [{"name": "大米", "amount": "400 g"}, {"name": "小米", "amount": "100 g"}, {"name": "糯米", "amount": "50 g"}]}
+{"id": "ext_test_24", "split": "test", "text": "豆腐2块、香菇4朵、胡萝卜1根、生姜2片", "expected": [{"name": "豆腐", "amount": "2 块"}, {"name": "香菇", "amount": "4 朵"}, {"name": "胡萝卜", "amount": "1 根"}, {"name": "生姜", "amount": "2 片"}]}
+{"id": "ext_test_25", "split": "test", "text": "加半勺盐和少许香油", "expected": [{"name": "盐", "amount": "0.5 勺"}, {"name": "香油", "amount": ""}]}
+{"id": "ext_test_26", "split": "test", "text": "鸡胸肉200g、黄瓜半根", "expected": [{"name": "鸡胸肉", "amount": "200 g"}, {"name": "黄瓜", "amount": "0.5 根"}]}
+{"id": "ext_test_27", "split": "test", "text": "香蕉3根、苹果2个、酸奶1盒、燕麦片50克", "expected": [{"name": "香蕉", "amount": "3 根"}, {"name": "苹果", "amount": "2 个"}, {"name": "酸奶", "amount": "1 盒"}, {"name": "燕麦片", "amount": "50 g"}]}
+{"id": "ext_test_28", "split": "test", "text": "冷冻虾仁150g，鸡蛋3个，面粉100g", "expected": [{"name": "虾仁", "amount": "150 g"}, {"name": "鸡蛋", "amount": "3 个"}, {"name": "面粉", "amount": "100 g"}]}
+{"id": "ext_test_29", "split": "test", "text": "西红市3个，鸡匈肉200g", "expected": [{"name": "番茄", "amount": "3 个"}, {"name": "鸡胸肉", "amount": "200 g"}]}
+{"id": "ext_test_30", "split": "test", "text": "锅里放点盐和香油", "expected": [{"name": "盐", "amount": ""}, {"name": "香油", "amount": ""}]}

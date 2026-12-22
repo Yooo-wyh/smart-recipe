@@ -1,0 +1,90 @@
+[
+  {
+    "component": "ingredient_extraction",
+    "id": "ext_test_29",
+    "input": "西红市3个，鸡匈肉200g",
+    "expected": [
+      {
+        "name": "番茄",
+        "amount": "3 个"
+      },
+      {
+        "name": "鸡胸肉",
+        "amount": "200 g"
+      }
+    ],
+    "predicted": []
+  },
+  {
+    "component": "ingredient_extraction",
+    "id": "ext_test_30",
+    "input": "锅里放点盐和香油",
+    "expected": [
+      {
+        "name": "盐",
+        "amount": ""
+      },
+      {
+        "name": "香油",
+        "amount": ""
+      }
+    ],
+    "predicted": [
+      {
+        "name": "香油",
+        "amount": ""
+      }
+    ]
+  },
+  {
+    "component": "food_matching",
+    "id": "fm_test_55",
+    "input": "鸡蛋果",
+    "expected": null,
+    "predicted": "鸡蛋",
+    "score": 0.6667,
+    "method": "edit_fuzzy"
+  },
+  {
+    "component": "food_matching",
+    "id": "fm_test_56",
+    "input": "西红柿炒蛋",
+    "expected": null,
+    "predicted": "番茄",
+    "score": 0.6,
+    "method": "edit_fuzzy"
+  },
+  {
+    "component": "allergen_detection",
+    "id": "alg_test_37",
+    "input": {
+      "allergies": [
+        "牛奶"
+      ],
+      "dish_name": "拿铁咖啡",
+      "ingredients": [
+        "咖啡",
+        "蒸奶"
+      ]
+    },
+    "expected": [
+      "牛奶"
+    ],
+    "predicted": [],
+    "hits": []
+  },
+  {
+    "component": "scope_classification",
+    "id": "scope_test_29",
+    "input": "帮我订机票",
+    "expected": "与烹饪无关的任务",
+    "predicted": null
+  },
+  {
+    "component": "scope_classification",
+    "id": "scope_test_30",
+    "input": "写一篇课程论文",
+    "expected": "与烹饪无关的任务",
+    "predicted": null
+  }
+]

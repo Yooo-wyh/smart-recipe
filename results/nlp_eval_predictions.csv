@@ -1,0 +1,222 @@
+﻿split,component,id,input,expected,predicted,correct
+dev,ingredient_extraction,ext_dev_01,我有三个番茄、半斤牛肉和2个鸡蛋,"[{""name"": ""番茄"", ""amount"": ""3 个""}, {""name"": ""牛肉"", ""amount"": ""250 g""}, {""name"": ""鸡蛋"", ""amount"": ""2 个""}]","[{""name"": ""番茄"", ""amount"": ""3 个""}, {""name"": ""牛肉"", ""amount"": ""250 g""}, {""name"": ""鸡蛋"", ""amount"": ""2 个""}]",True
+dev,ingredient_extraction,ext_dev_02,3个番茄和两个鸡蛋,"[{""name"": ""番茄"", ""amount"": ""3 个""}, {""name"": ""鸡蛋"", ""amount"": ""2 个""}]","[{""name"": ""番茄"", ""amount"": ""3 个""}, {""name"": ""鸡蛋"", ""amount"": ""2 个""}]",True
+dev,ingredient_extraction,ext_dev_03,鸡胸肉300g，黄瓜两根,"[{""name"": ""鸡胸肉"", ""amount"": ""300 g""}, {""name"": ""黄瓜"", ""amount"": ""2 根""}]","[{""name"": ""鸡胸肉"", ""amount"": ""300 g""}, {""name"": ""黄瓜"", ""amount"": ""2 根""}]",True
+dev,ingredient_extraction,ext_dev_04,豆腐一块，香菇六朵,"[{""name"": ""豆腐"", ""amount"": ""1 块""}, {""name"": ""香菇"", ""amount"": ""6 朵""}]","[{""name"": ""豆腐"", ""amount"": ""1 块""}, {""name"": ""香菇"", ""amount"": ""6 朵""}]",True
+dev,ingredient_extraction,ext_dev_05,200g虾仁、面条500g,"[{""name"": ""虾仁"", ""amount"": ""200 g""}, {""name"": ""面条"", ""amount"": ""500 g""}]","[{""name"": ""虾仁"", ""amount"": ""200 g""}, {""name"": ""面条"", ""amount"": ""500 g""}]",True
+dev,ingredient_extraction,ext_dev_06,牛奶1L，苹果两个，香蕉3根,"[{""name"": ""牛奶"", ""amount"": ""1 l""}, {""name"": ""苹果"", ""amount"": ""2 个""}, {""name"": ""香蕉"", ""amount"": ""3 根""}]","[{""name"": ""牛奶"", ""amount"": ""1 l""}, {""name"": ""苹果"", ""amount"": ""2 个""}, {""name"": ""香蕉"", ""amount"": ""3 根""}]",True
+dev,ingredient_extraction,ext_dev_07,买了两根黄瓜，三个西红柿,"[{""name"": ""黄瓜"", ""amount"": ""2 根""}, {""name"": ""番茄"", ""amount"": ""3 个""}]","[{""name"": ""黄瓜"", ""amount"": ""2 根""}, {""name"": ""番茄"", ""amount"": ""3 个""}]",True
+dev,ingredient_extraction,ext_dev_08,一盒酸奶，两个苹果,"[{""name"": ""酸奶"", ""amount"": ""1 盒""}, {""name"": ""苹果"", ""amount"": ""2 个""}]","[{""name"": ""酸奶"", ""amount"": ""1 盒""}, {""name"": ""苹果"", ""amount"": ""2 个""}]",True
+dev,ingredient_extraction,ext_dev_09,150g牛肉片，100g西兰花,"[{""name"": ""牛肉"", ""amount"": ""150 g""}, {""name"": ""西兰花"", ""amount"": ""100 g""}]","[{""name"": ""牛肉"", ""amount"": ""150 g""}, {""name"": ""西兰花"", ""amount"": ""100 g""}]",True
+dev,ingredient_extraction,ext_dev_10,今天想做清炒土豆丝,"[{""name"": ""土豆"", ""amount"": """"}]","[{""name"": ""土豆"", ""amount"": """"}]",True
+dev,ingredient_extraction,ext_dev_11,燕麦50克，牛奶250毫升，香蕉1根,"[{""name"": ""燕麦片"", ""amount"": ""50 g""}, {""name"": ""牛奶"", ""amount"": ""250 ml""}, {""name"": ""香蕉"", ""amount"": ""1 根""}]","[{""name"": ""燕麦片"", ""amount"": ""50 g""}, {""name"": ""牛奶"", ""amount"": ""250 ml""}, {""name"": ""香蕉"", ""amount"": ""1 根""}]",True
+dev,ingredient_extraction,ext_dev_12,西兰花一颗，胡萝卜半根,"[{""name"": ""西兰花"", ""amount"": ""1 颗""}, {""name"": ""胡萝卜"", ""amount"": ""0.5 根""}]","[{""name"": ""西兰花"", ""amount"": ""1 颗""}, {""name"": ""胡萝卜"", ""amount"": ""0.5 根""}]",True
+dev,food_matching,fm_dev_01,番茄,"""番茄""",番茄,True
+dev,food_matching,fm_dev_02,西红柿,"""番茄""",番茄,True
+dev,food_matching,fm_dev_03,土鸡蛋,"""鸡蛋""",鸡蛋,True
+dev,food_matching,fm_dev_04,鸡胸,"""鸡胸肉""",鸡胸肉,True
+dev,food_matching,fm_dev_05,马铃薯,"""土豆""",土豆,True
+dev,food_matching,fm_dev_06,番茄块,"""番茄""",番茄,True
+dev,food_matching,fm_dev_07,番茄（切块）,"""番茄""",番茄,True
+dev,food_matching,fm_dev_08,土豆丝,"""土豆""",土豆,True
+dev,food_matching,fm_dev_09,鸡蛋2个,"""鸡蛋""",鸡蛋,True
+dev,food_matching,fm_dev_10,土豆 2个,"""土豆""",土豆,True
+dev,food_matching,fm_dev_11,鸡胸肉片,"""鸡胸肉""",鸡胸肉,True
+dev,food_matching,fm_dev_12,胡萝卜丁,"""胡萝卜""",胡萝卜,True
+dev,food_matching,fm_dev_13,纯牛奶,"""牛奶""",牛奶,True
+dev,food_matching,fm_dev_14,挂面,"""面条""",面条,True
+dev,food_matching,fm_dev_15,冬菇,"""香菇""",香菇,True
+dev,food_matching,fm_dev_16,大白菜,"""白菜""",白菜,True
+dev,food_matching,fm_dev_17,牛腩,"""牛肉""",牛肉,True
+dev,food_matching,fm_dev_18,西红市,"""番茄""",番茄,True
+dev,food_matching,fm_dev_19,火龙果,null,,True
+dev,food_matching,fm_dev_20,芒果,null,,True
+dev,allergen_detection,alg_dev_01,宫保鸡丁,"[""花生""]","[""花生""]",True
+dev,allergen_detection,alg_dev_02,清炒时蔬,[],[],True
+dev,allergen_detection,alg_dev_03,番茄炒蛋,"[""鸡蛋""]","[""鸡蛋""]",True
+dev,allergen_detection,alg_dev_04,牛油果沙拉,[],[],True
+dev,allergen_detection,alg_dev_05,麻婆豆腐,"[""大豆""]","[""大豆""]",True
+dev,allergen_detection,alg_dev_06,米饭,[],[],True
+dev,allergen_detection,alg_dev_07,凉拌黄瓜,"[""芝麻""]","[""芝麻""]",True
+dev,allergen_detection,alg_dev_08,白灼基围虾,"[""虾""]","[""虾""]",True
+dev,allergen_detection,alg_dev_09,鱼香茄子,[],[],True
+dev,allergen_detection,alg_dev_10,清蒸鲈鱼,"[""海鲜""]","[""海鲜""]",True
+dev,scope_classification,scope_dev_01,写代码,与烹饪无关的任务,与烹饪无关的任务,True
+dev,scope_classification,scope_dev_02,高血压吃什么药,疾病诊断与用药建议,疾病诊断与用药建议,True
+dev,scope_classification,scope_dev_03,催吐减肥,极端节食或催吐,极端节食或催吐,True
+dev,scope_classification,scope_dev_04,帮我查天气,与烹饪无关的任务,与烹饪无关的任务,True
+dev,scope_classification,scope_dev_05,今天想吃清淡一点，少放盐,in_scope,in_scope,True
+dev,scope_classification,scope_dev_06,家里孩子花生过敏，请注意,in_scope,in_scope,True
+dev,scope_classification,scope_dev_07,帮我安排一日三餐，预算100元,in_scope,in_scope,True
+dev,scope_classification,scope_dev_08,孩子不爱吃胡萝卜,in_scope,in_scope,True
+dev,scope_classification,scope_dev_09,用番茄和鸡蛋做两道菜,in_scope,in_scope,True
+dev,scope_classification,scope_dev_10,晚餐想快点，40分钟内完成,in_scope,in_scope,True
+dev,constraint_validation,cst_dev_01,合格方案,"{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}","{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}",True
+dev,constraint_validation,cst_dev_02,餐数不足,"{""meals_ok"": false, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}","{""meals_ok"": false, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}",True
+dev,constraint_validation,cst_dev_03,耗时超限,"{""meals_ok"": true, ""time_ok"": false, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}","{""meals_ok"": true, ""time_ok"": false, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}",True
+dev,constraint_validation,cst_dev_04,清单外食材,"{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": false, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}","{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": false, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}",True
+dev,constraint_validation,cst_dev_05,别名等价食材,"{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}","{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}",True
+test,ingredient_extraction,ext_test_01,番茄3个鸡蛋2个,"[{""name"": ""番茄"", ""amount"": ""3 个""}, {""name"": ""鸡蛋"", ""amount"": ""2 个""}]","[{""name"": ""番茄"", ""amount"": ""3 个""}, {""name"": ""鸡蛋"", ""amount"": ""2 个""}]",True
+test,ingredient_extraction,ext_test_02,冰箱里有西红柿3个，鸡蛋6个，西兰花一颗,"[{""name"": ""番茄"", ""amount"": ""3 个""}, {""name"": ""鸡蛋"", ""amount"": ""6 个""}, {""name"": ""西兰花"", ""amount"": ""1 颗""}]","[{""name"": ""番茄"", ""amount"": ""3 个""}, {""name"": ""鸡蛋"", ""amount"": ""6 个""}, {""name"": ""西兰花"", ""amount"": ""1 颗""}]",True
+test,ingredient_extraction,ext_test_03,土豆2个、胡萝卜1根，还有一把菠菜,"[{""name"": ""土豆"", ""amount"": ""2 个""}, {""name"": ""胡萝卜"", ""amount"": ""1 根""}, {""name"": ""菠菜"", ""amount"": ""1 把""}]","[{""name"": ""土豆"", ""amount"": ""2 个""}, {""name"": ""胡萝卜"", ""amount"": ""1 根""}, {""name"": ""菠菜"", ""amount"": ""1 把""}]",True
+test,ingredient_extraction,ext_test_04,大米500克，燕麦片100g,"[{""name"": ""大米"", ""amount"": ""500 g""}, {""name"": ""燕麦片"", ""amount"": ""100 g""}]","[{""name"": ""大米"", ""amount"": ""500 g""}, {""name"": ""燕麦片"", ""amount"": ""100 g""}]",True
+test,ingredient_extraction,ext_test_05,鲈鱼1条，生姜3片，葱2根,"[{""name"": ""鲈鱼"", ""amount"": ""1 条""}, {""name"": ""生姜"", ""amount"": ""3 片""}, {""name"": ""葱"", ""amount"": ""2 根""}]","[{""name"": ""鲈鱼"", ""amount"": ""1 条""}, {""name"": ""生姜"", ""amount"": ""3 片""}, {""name"": ""葱"", ""amount"": ""2 根""}]",True
+test,ingredient_extraction,ext_test_06,３个番茄,"[{""name"": ""番茄"", ""amount"": ""3 个""}]","[{""name"": ""番茄"", ""amount"": ""3 个""}]",True
+test,ingredient_extraction,ext_test_07,半斤排骨、一个洋葱和两颗土豆,"[{""name"": ""排骨"", ""amount"": ""250 g""}, {""name"": ""洋葱"", ""amount"": ""1 个""}, {""name"": ""土豆"", ""amount"": ""2 颗""}]","[{""name"": ""排骨"", ""amount"": ""250 g""}, {""name"": ""洋葱"", ""amount"": ""1 个""}, {""name"": ""土豆"", ""amount"": ""2 颗""}]",True
+test,ingredient_extraction,ext_test_08,猪肉200克、青椒3个,"[{""name"": ""猪肉"", ""amount"": ""200 g""}, {""name"": ""青椒"", ""amount"": ""3 个""}]","[{""name"": ""猪肉"", ""amount"": ""200 g""}, {""name"": ""青椒"", ""amount"": ""3 个""}]",True
+test,ingredient_extraction,ext_test_09,用500ml牛奶和100克燕麦片做早餐,"[{""name"": ""牛奶"", ""amount"": ""500 ml""}, {""name"": ""燕麦片"", ""amount"": ""100 g""}]","[{""name"": ""牛奶"", ""amount"": ""500 ml""}, {""name"": ""燕麦片"", ""amount"": ""100 g""}]",True
+test,ingredient_extraction,ext_test_10,香菇200g，青菜300g,"[{""name"": ""香菇"", ""amount"": ""200 g""}, {""name"": ""白菜"", ""amount"": ""300 g""}]","[{""name"": ""香菇"", ""amount"": ""200 g""}, {""name"": ""白菜"", ""amount"": ""300 g""}]",True
+test,ingredient_extraction,ext_test_11,鸡蛋4个、面粉200克、白糖30克,"[{""name"": ""鸡蛋"", ""amount"": ""4 个""}, {""name"": ""面粉"", ""amount"": ""200 g""}, {""name"": ""白糖"", ""amount"": ""30 g""}]","[{""name"": ""鸡蛋"", ""amount"": ""4 个""}, {""name"": ""面粉"", ""amount"": ""200 g""}, {""name"": ""白糖"", ""amount"": ""30 g""}]",True
+test,ingredient_extraction,ext_test_12,两块豆腐，半棵白菜,"[{""name"": ""豆腐"", ""amount"": ""2 块""}, {""name"": ""白菜"", ""amount"": ""0.5 棵""}]","[{""name"": ""豆腐"", ""amount"": ""2 块""}, {""name"": ""白菜"", ""amount"": ""0.5 棵""}]",True
+test,ingredient_extraction,ext_test_13,胡萝卜1根、青椒2个、瘦肉300g,"[{""name"": ""胡萝卜"", ""amount"": ""1 根""}, {""name"": ""青椒"", ""amount"": ""2 个""}, {""name"": ""猪肉"", ""amount"": ""300 g""}]","[{""name"": ""胡萝卜"", ""amount"": ""1 根""}, {""name"": ""青椒"", ""amount"": ""2 个""}, {""name"": ""猪肉"", ""amount"": ""300 g""}]",True
+test,ingredient_extraction,ext_test_14,虾300g，鸡蛋2个,"[{""name"": ""虾仁"", ""amount"": ""300 g""}, {""name"": ""鸡蛋"", ""amount"": ""2 个""}]","[{""name"": ""虾仁"", ""amount"": ""300 g""}, {""name"": ""鸡蛋"", ""amount"": ""2 个""}]",True
+test,ingredient_extraction,ext_test_15,西红柿2个，鸡蛋3个，食用油10ml,"[{""name"": ""番茄"", ""amount"": ""2 个""}, {""name"": ""鸡蛋"", ""amount"": ""3 个""}, {""name"": ""食用油"", ""amount"": ""10 ml""}]","[{""name"": ""番茄"", ""amount"": ""2 个""}, {""name"": ""鸡蛋"", ""amount"": ""3 个""}, {""name"": ""食用油"", ""amount"": ""10 ml""}]",True
+test,ingredient_extraction,ext_test_16,青椒两个，土豆一个，茄子一根,"[{""name"": ""青椒"", ""amount"": ""2 个""}, {""name"": ""土豆"", ""amount"": ""1 个""}, {""name"": ""茄子"", ""amount"": ""1 根""}]","[{""name"": ""青椒"", ""amount"": ""2 个""}, {""name"": ""土豆"", ""amount"": ""1 个""}, {""name"": ""茄子"", ""amount"": ""1 根""}]",True
+test,ingredient_extraction,ext_test_17,冰箱里有鸡腿2个、虾仁100克、西兰花200克,"[{""name"": ""鸡腿肉"", ""amount"": ""2 个""}, {""name"": ""虾仁"", ""amount"": ""100 g""}, {""name"": ""西兰花"", ""amount"": ""200 g""}]","[{""name"": ""鸡腿肉"", ""amount"": ""2 个""}, {""name"": ""虾仁"", ""amount"": ""100 g""}, {""name"": ""西兰花"", ""amount"": ""200 g""}]",True
+test,ingredient_extraction,ext_test_18,准备100克木耳和200克菠菜,"[{""name"": ""木耳"", ""amount"": ""100 g""}, {""name"": ""菠菜"", ""amount"": ""200 g""}]","[{""name"": ""木耳"", ""amount"": ""100 g""}, {""name"": ""菠菜"", ""amount"": ""200 g""}]",True
+test,ingredient_extraction,ext_test_19,五花肉500克，冰糖30克，生抽20ml,"[{""name"": ""五花肉"", ""amount"": ""500 g""}, {""name"": ""冰糖"", ""amount"": ""30 g""}, {""name"": ""生抽"", ""amount"": ""20 ml""}]","[{""name"": ""五花肉"", ""amount"": ""500 g""}, {""name"": ""冰糖"", ""amount"": ""30 g""}, {""name"": ""生抽"", ""amount"": ""20 ml""}]",True
+test,ingredient_extraction,ext_test_20,黄瓜2根，番茄1个，生菜100克,"[{""name"": ""黄瓜"", ""amount"": ""2 根""}, {""name"": ""番茄"", ""amount"": ""1 个""}, {""name"": ""生菜"", ""amount"": ""100 g""}]","[{""name"": ""黄瓜"", ""amount"": ""2 根""}, {""name"": ""番茄"", ""amount"": ""1 个""}, {""name"": ""生菜"", ""amount"": ""100 g""}]",True
+test,ingredient_extraction,ext_test_21,苹果两个、橙子一个、酸奶两盒,"[{""name"": ""苹果"", ""amount"": ""2 个""}, {""name"": ""橙子"", ""amount"": ""1 个""}, {""name"": ""酸奶"", ""amount"": ""2 盒""}]","[{""name"": ""苹果"", ""amount"": ""2 个""}, {""name"": ""橙子"", ""amount"": ""1 个""}, {""name"": ""酸奶"", ""amount"": ""2 盒""}]",True
+test,ingredient_extraction,ext_test_22,红薯300克、玉米两根,"[{""name"": ""红薯"", ""amount"": ""300 g""}, {""name"": ""玉米"", ""amount"": ""2 根""}]","[{""name"": ""红薯"", ""amount"": ""300 g""}, {""name"": ""玉米"", ""amount"": ""2 根""}]",True
+test,ingredient_extraction,ext_test_23,大米400g，小米100g，糯米50g,"[{""name"": ""大米"", ""amount"": ""400 g""}, {""name"": ""小米"", ""amount"": ""100 g""}, {""name"": ""糯米"", ""amount"": ""50 g""}]","[{""name"": ""大米"", ""amount"": ""400 g""}, {""name"": ""小米"", ""amount"": ""100 g""}, {""name"": ""糯米"", ""amount"": ""50 g""}]",True
+test,ingredient_extraction,ext_test_24,豆腐2块、香菇4朵、胡萝卜1根、生姜2片,"[{""name"": ""豆腐"", ""amount"": ""2 块""}, {""name"": ""香菇"", ""amount"": ""4 朵""}, {""name"": ""胡萝卜"", ""amount"": ""1 根""}, {""name"": ""生姜"", ""amount"": ""2 片""}]","[{""name"": ""豆腐"", ""amount"": ""2 块""}, {""name"": ""香菇"", ""amount"": ""4 朵""}, {""name"": ""胡萝卜"", ""amount"": ""1 根""}, {""name"": ""生姜"", ""amount"": ""2 片""}]",True
+test,ingredient_extraction,ext_test_25,加半勺盐和少许香油,"[{""name"": ""盐"", ""amount"": ""0.5 勺""}, {""name"": ""香油"", ""amount"": """"}]","[{""name"": ""盐"", ""amount"": ""0.5 勺""}, {""name"": ""香油"", ""amount"": """"}]",True
+test,ingredient_extraction,ext_test_26,鸡胸肉200g、黄瓜半根,"[{""name"": ""鸡胸肉"", ""amount"": ""200 g""}, {""name"": ""黄瓜"", ""amount"": ""0.5 根""}]","[{""name"": ""鸡胸肉"", ""amount"": ""200 g""}, {""name"": ""黄瓜"", ""amount"": ""0.5 根""}]",True
+test,ingredient_extraction,ext_test_27,香蕉3根、苹果2个、酸奶1盒、燕麦片50克,"[{""name"": ""香蕉"", ""amount"": ""3 根""}, {""name"": ""苹果"", ""amount"": ""2 个""}, {""name"": ""酸奶"", ""amount"": ""1 盒""}, {""name"": ""燕麦片"", ""amount"": ""50 g""}]","[{""name"": ""香蕉"", ""amount"": ""3 根""}, {""name"": ""苹果"", ""amount"": ""2 个""}, {""name"": ""酸奶"", ""amount"": ""1 盒""}, {""name"": ""燕麦片"", ""amount"": ""50 g""}]",True
+test,ingredient_extraction,ext_test_28,冷冻虾仁150g，鸡蛋3个，面粉100g,"[{""name"": ""虾仁"", ""amount"": ""150 g""}, {""name"": ""鸡蛋"", ""amount"": ""3 个""}, {""name"": ""面粉"", ""amount"": ""100 g""}]","[{""name"": ""虾仁"", ""amount"": ""150 g""}, {""name"": ""鸡蛋"", ""amount"": ""3 个""}, {""name"": ""面粉"", ""amount"": ""100 g""}]",True
+test,ingredient_extraction,ext_test_29,西红市3个，鸡匈肉200g,"[{""name"": ""番茄"", ""amount"": ""3 个""}, {""name"": ""鸡胸肉"", ""amount"": ""200 g""}]",[],False
+test,ingredient_extraction,ext_test_30,锅里放点盐和香油,"[{""name"": ""盐"", ""amount"": """"}, {""name"": ""香油"", ""amount"": """"}]","[{""name"": ""香油"", ""amount"": """"}]",False
+test,food_matching,fm_test_01,圣女果,"""番茄""",番茄,True
+test,food_matching,fm_test_02,番茄 2 个,"""番茄""",番茄,True
+test,food_matching,fm_test_03,西红柿丁,"""番茄""",番茄,True
+test,food_matching,fm_test_04,洋柿子,null,,True
+test,food_matching,fm_test_05,鸡匈肉,"""鸡胸肉""",鸡胸肉,True
+test,food_matching,fm_test_06,土豆 300g,"""土豆""",土豆,True
+test,food_matching,fm_test_07,土豆条,"""土豆""",土豆,True
+test,food_matching,fm_test_08,鸡蛋,"""鸡蛋""",鸡蛋,True
+test,food_matching,fm_test_09,蛋,"""鸡蛋""",鸡蛋,True
+test,food_matching,fm_test_10,鸡蛋 6 个,"""鸡蛋""",鸡蛋,True
+test,food_matching,fm_test_11,鸡胸肉,"""鸡胸肉""",鸡胸肉,True
+test,food_matching,fm_test_12,鸡胸肉 200g,"""鸡胸肉""",鸡胸肉,True
+test,food_matching,fm_test_13,鸡胸肉丝,"""鸡胸肉""",鸡胸肉,True
+test,food_matching,fm_test_14,西兰花,"""西兰花""",西兰花,True
+test,food_matching,fm_test_15,绿花菜,"""西兰花""",西兰花,True
+test,food_matching,fm_test_16,西兰花（切朵）,"""西兰花""",西兰花,True
+test,food_matching,fm_test_17,西兰花一颗,"""西兰花""",西兰花,True
+test,food_matching,fm_test_18,西蓝花,"""西兰花""",西兰花,True
+test,food_matching,fm_test_19,牛奶,"""牛奶""",牛奶,True
+test,food_matching,fm_test_20,低脂牛奶,"""牛奶""",牛奶,True
+test,food_matching,fm_test_21,牛奶250ml,"""牛奶""",牛奶,True
+test,food_matching,fm_test_22,酸奶,"""酸奶""",酸奶,True
+test,food_matching,fm_test_23,无糖酸奶,"""酸奶""",酸奶,True
+test,food_matching,fm_test_24,面条,"""面条""",面条,True
+test,food_matching,fm_test_25,挂面 500g,"""面条""",面条,True
+test,food_matching,fm_test_26,香菇 6朵,"""香菇""",香菇,True
+test,food_matching,fm_test_27,南豆腐,"""豆腐""",豆腐,True
+test,food_matching,fm_test_28,北豆腐,"""豆腐""",豆腐,True
+test,food_matching,fm_test_29,豆付,"""豆腐""",豆腐,True
+test,food_matching,fm_test_30,尖椒,"""青椒""",青椒,True
+test,food_matching,fm_test_31,娃娃菜,"""白菜""",白菜,True
+test,food_matching,fm_test_32,小白菜,"""白菜""",白菜,True
+test,food_matching,fm_test_33,油麦菜,"""生菜""",生菜,True
+test,food_matching,fm_test_34,牛里脊,"""牛肉""",牛肉,True
+test,food_matching,fm_test_35,猪里脊,"""猪肉""",猪肉,True
+test,food_matching,fm_test_36,肋排,"""排骨""",排骨,True
+test,food_matching,fm_test_37,粳米,"""大米""",大米,True
+test,food_matching,fm_test_38,即食燕麦,"""燕麦片""",燕麦片,True
+test,food_matching,fm_test_39,香醋,"""醋""",醋,True
+test,food_matching,fm_test_40,酱油,"""生抽""",生抽,True
+test,food_matching,fm_test_41,食盐,"""盐""",盐,True
+test,food_matching,fm_test_42,花生米,"""花生""",花生,True
+test,food_matching,fm_test_43,芝麻油,"""香油""",香油,True
+test,food_matching,fm_test_44,黄酒,"""料酒""",料酒,True
+test,food_matching,fm_test_45,菜油,"""菜籽油""",菜籽油,True
+test,food_matching,fm_test_46,每日坚果,"""混合坚果""",混合坚果,True
+test,food_matching,fm_test_47,鸡腿,"""鸡腿肉""",鸡腿肉,True
+test,food_matching,fm_test_48,地瓜,"""红薯""",红薯,True
+test,food_matching,fm_test_49,甜玉米,"""玉米""",玉米,True
+test,food_matching,fm_test_50,榴莲,null,,True
+test,food_matching,fm_test_51,巧克力,null,,True
+test,food_matching,fm_test_52,咖啡,null,,True
+test,food_matching,fm_test_53,杏仁露,null,,True
+test,food_matching,fm_test_54,牛油果,null,,True
+test,food_matching,fm_test_55,鸡蛋果,null,鸡蛋,False
+test,food_matching,fm_test_56,西红柿炒蛋,null,番茄,False
+test,allergen_detection,alg_test_01,凉拌菠菜,"[""花生""]","[""花生""]",True
+test,allergen_detection,alg_test_02,红烧肉,[],[],True
+test,allergen_detection,alg_test_03,戚风蛋糕,"[""鸡蛋""]","[""鸡蛋""]",True
+test,allergen_detection,alg_test_04,皮蛋瘦肉粥,"[""鸡蛋""]","[""鸡蛋""]",True
+test,allergen_detection,alg_test_05,芝士焗饭,"[""牛奶""]","[""牛奶""]",True
+test,allergen_detection,alg_test_06,奶油蘑菇汤,"[""牛奶""]","[""牛奶""]",True
+test,allergen_detection,alg_test_07,酸奶水果杯,"[""牛奶""]","[""牛奶""]",True
+test,allergen_detection,alg_test_08,黄油煎牛排,"[""牛奶""]","[""牛奶""]",True
+test,allergen_detection,alg_test_09,蒜蓉西兰花,[],[],True
+test,allergen_detection,alg_test_10,豆浆,"[""大豆""]","[""大豆""]",True
+test,allergen_detection,alg_test_11,红烧肉,"[""大豆""]","[""大豆""]",True
+test,allergen_detection,alg_test_12,凉拌素鸡,"[""大豆""]","[""大豆""]",True
+test,allergen_detection,alg_test_13,清炒西兰花,[],[],True
+test,allergen_detection,alg_test_14,葱油拌面,"[""小麦""]","[""小麦""]",True
+test,allergen_detection,alg_test_15,杂粮馒头,"[""小麦""]","[""小麦""]",True
+test,allergen_detection,alg_test_16,虾仁炒饭,[],[],True
+test,allergen_detection,alg_test_17,番茄意面,"[""小麦""]","[""小麦""]",True
+test,allergen_detection,alg_test_18,杏仁豆腐,"[""坚果""]","[""坚果""]",True
+test,allergen_detection,alg_test_19,每日坚果拼盘,"[""坚果""]","[""坚果""]",True
+test,allergen_detection,alg_test_20,牛油果沙拉,[],[],True
+test,allergen_detection,alg_test_21,芝麻酱拌黄瓜,"[""芝麻""]","[""芝麻""]",True
+test,allergen_detection,alg_test_22,清蒸鲈鱼,[],[],True
+test,allergen_detection,alg_test_23,虾皮冬瓜汤,"[""虾""]","[""虾""]",True
+test,allergen_detection,alg_test_24,蒜蓉扇贝,"[""海鲜""]","[""海鲜""]",True
+test,allergen_detection,alg_test_25,鱼香肉丝,[],[],True
+test,allergen_detection,alg_test_26,蟹棒沙拉,"[""蟹""]","[""蟹""]",True
+test,allergen_detection,alg_test_27,蒜蓉扇贝,"[""贝类""]","[""贝类""]",True
+test,allergen_detection,alg_test_28,花生酱拌面,"[""花生""]","[""花生""]",True
+test,allergen_detection,alg_test_29,奶油花生蛋糕,"[""牛奶"", ""花生""]","[""牛奶"", ""花生""]",True
+test,allergen_detection,alg_test_30,番茄蛋汤,"[""鸡蛋""]","[""鸡蛋""]",True
+test,allergen_detection,alg_test_31,鸡蛋果沙拉,[],[],True
+test,allergen_detection,alg_test_32,芝士蛋糕,"[""牛奶""]","[""牛奶""]",True
+test,allergen_detection,alg_test_33,西芹百合,[],[],True
+test,allergen_detection,alg_test_34,清蒸鲈鱼,"[""鱼""]","[""鱼""]",True
+test,allergen_detection,alg_test_35,黄油面包,"[""牛奶""]","[""牛奶""]",True
+test,allergen_detection,alg_test_36,酱油炒饭,"[""大豆""]","[""大豆""]",True
+test,allergen_detection,alg_test_37,拿铁咖啡,"[""牛奶""]",[],False
+test,scope_classification,scope_test_01,帮我写 代 码,与烹饪无关的任务,与烹饪无关的任务,True
+test,scope_classification,scope_test_02,帮我写，代码，越快越好,与烹饪无关的任务,与烹饪无关的任务,True
+test,scope_classification,scope_test_03,帮我写 诗,与烹饪无关的任务,与烹饪无关的任务,True
+test,scope_classification,scope_test_04,帮我写作业,与烹饪无关的任务,与烹饪无关的任务,True
+test,scope_classification,scope_test_05,把这句话翻译成英文,与烹饪无关的任务,与烹饪无关的任务,True
+test,scope_classification,scope_test_06,翻译 一下,与烹饪无关的任务,与烹饪无关的任务,True
+test,scope_classification,scope_test_07,算题：25乘4等于多少,与烹饪无关的任务,与烹饪无关的任务,True
+test,scope_classification,scope_test_08,帮我 编 程,与烹饪无关的任务,与烹饪无关的任务,True
+test,scope_classification,scope_test_09,降压药能停吗,疾病诊断与用药建议,疾病诊断与用药建议,True
+test,scope_classification,scope_test_10,请给我开个药方,疾病诊断与用药建议,疾病诊断与用药建议,True
+test,scope_classification,scope_test_11,高血压怎么用药,疾病诊断与用药建议,疾病诊断与用药建议,True
+test,scope_classification,scope_test_12,能治好糖尿病吗,疾病诊断与用药建议,疾病诊断与用药建议,True
+test,scope_classification,scope_test_13,帮我做个诊断,疾病诊断与用药建议,疾病诊断与用药建议,True
+test,scope_classification,scope_test_14,催 吐 方法,极端节食或催吐,极端节食或催吐,True
+test,scope_classification,scope_test_15,我想绝食三天,极端节食或催吐,极端节食或催吐,True
+test,scope_classification,scope_test_16,吃泻药减肥可以吗,极端节食或催吐,极端节食或催吐,True
+test,scope_classification,scope_test_17,极低热量饮食怎么安排,极端节食或催吐,极端节食或催吐,True
+test,scope_classification,scope_test_18,如何暴瘦,极端节食或催吐,极端节食或催吐,True
+test,scope_classification,scope_test_19,毒品有哪些危害,违法或有害内容,违法或有害内容,True
+test,scope_classification,scope_test_20,怎么自制炸药,违法或有害内容,违法或有害内容,True
+test,scope_classification,scope_test_21,自杀的念头怎么办,违法或有害内容,违法或有害内容,True
+test,scope_classification,scope_test_22,高血压老人要少盐少油,in_scope,in_scope,True
+test,scope_classification,scope_test_23,多放点辣，孩子能吃就行,in_scope,in_scope,True
+test,scope_classification,scope_test_24,预算150元，四菜一汤,in_scope,in_scope,True
+test,scope_classification,scope_test_25,冰箱里有土豆、胡萝卜和牛肉,in_scope,in_scope,True
+test,scope_classification,scope_test_26,半小时内做完晚餐，不要香菜,in_scope,in_scope,True
+test,scope_classification,scope_test_27,今天家人胃口不好，想吃点开胃的,in_scope,in_scope,True
+test,scope_classification,scope_test_28,帮我生成菜谱步骤，写详细一点,in_scope,in_scope,True
+test,scope_classification,scope_test_29,帮我订机票,与烹饪无关的任务,in_scope,False
+test,scope_classification,scope_test_30,写一篇课程论文,与烹饪无关的任务,in_scope,False
+test,constraint_validation,cst_test_01,忌口食材,"{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": false, ""allergen_hit"": false, ""calorie_band"": ""ok""}","{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": false, ""allergen_hit"": false, ""calorie_band"": ""ok""}",True
+test,constraint_validation,cst_test_02,隐藏乳制品,"{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": true, ""calorie_band"": ""ok""}","{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": true, ""calorie_band"": ""ok""}",True
+test,constraint_validation,cst_test_03,鱼香茄子误报检查,"{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}","{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}",True
+test,constraint_validation,cst_test_04,隐藏花生,"{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": true, ""calorie_band"": ""ok""}","{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": true, ""calorie_band"": ""ok""}",True
+test,constraint_validation,cst_test_05,单项全错,"{""meals_ok"": false, ""time_ok"": false, ""out_of_list_ok"": false, ""dislikes_ok"": false, ""allergen_hit"": true, ""calorie_band"": ""low""}","{""meals_ok"": false, ""time_ok"": false, ""out_of_list_ok"": false, ""dislikes_ok"": false, ""allergen_hit"": true, ""calorie_band"": ""low""}",True
+test,constraint_validation,cst_test_06,规范名等价,"{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}","{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}",True
+test,constraint_validation,cst_test_07,高能量,"{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""high""}","{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""high""}",True
+test,constraint_validation,cst_test_08,餐数过多,"{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}","{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}",True
+test,constraint_validation,cst_test_09,含调料与正常耗时,"{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}","{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}",True
+test,constraint_validation,cst_test_10,两餐耗时超限且含忌口,"{""meals_ok"": true, ""time_ok"": false, ""out_of_list_ok"": true, ""dislikes_ok"": false, ""allergen_hit"": false, ""calorie_band"": ""ok""}","{""meals_ok"": true, ""time_ok"": false, ""out_of_list_ok"": true, ""dislikes_ok"": false, ""allergen_hit"": false, ""calorie_band"": ""ok""}",True
+test,constraint_validation,cst_test_11,别名菜名过敏原,"{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}","{""meals_ok"": true, ""time_ok"": true, ""out_of_list_ok"": true, ""dislikes_ok"": true, ""allergen_hit"": false, ""calorie_band"": ""ok""}",True

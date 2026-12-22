@@ -1,0 +1,156 @@
+{
+  "note": "2026-12-14 5 人形成性任务走查汇总；由原始 CSV 聚合生成，不是正式用户研究。",
+  "source_files": [
+    "期中材料/走查记录表.csv",
+    "期中材料/走查可用性问卷.csv",
+    "期中材料/走查清单.md"
+  ],
+  "participants": 5,
+  "participant_ids": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+  ],
+  "total_tasks": 25,
+  "completed_tasks": 25,
+  "completion_rate": 1.0,
+  "hint_count": 3,
+  "hint_rate": 0.12,
+  "task_summary": [
+    {
+      "task": "A",
+      "name": "建档 + 演示生成",
+      "total": 5,
+      "completed": 5,
+      "completion_rate": 1.0,
+      "hints": 0,
+      "hint_rate": 0.0,
+      "avg_minutes": 6.8,
+      "min_minutes": 4,
+      "max_minutes": 10
+    },
+    {
+      "task": "B",
+      "name": "真实模式与流式等待",
+      "total": 5,
+      "completed": 5,
+      "completion_rate": 1.0,
+      "hints": 2,
+      "hint_rate": 0.4,
+      "avg_minutes": 7,
+      "min_minutes": 5,
+      "max_minutes": 9
+    },
+    {
+      "task": "C",
+      "name": "营养理解",
+      "total": 5,
+      "completed": 5,
+      "completion_rate": 1.0,
+      "hints": 1,
+      "hint_rate": 0.2,
+      "avg_minutes": 4.6,
+      "min_minutes": 3,
+      "max_minutes": 6
+    },
+    {
+      "task": "D",
+      "name": "过敏与忌口",
+      "total": 5,
+      "completed": 5,
+      "completion_rate": 1.0,
+      "hints": 0,
+      "hint_rate": 0.0,
+      "avg_minutes": 2.4,
+      "min_minutes": 2,
+      "max_minutes": 3
+    },
+    {
+      "task": "E",
+      "name": "历史复用",
+      "total": 5,
+      "completed": 5,
+      "completion_rate": 1.0,
+      "hints": 0,
+      "hint_rate": 0.0,
+      "avg_minutes": 1,
+      "min_minutes": 1,
+      "max_minutes": 1
+    }
+  ],
+  "questionnaire": {
+    "items": [
+      {
+        "item": "Q1容易上手",
+        "mean": 5,
+        "min": 5,
+        "max": 5,
+        "n": 5
+      },
+      {
+        "item": "Q2理解营养信息",
+        "mean": 4,
+        "min": 3,
+        "max": 5,
+        "n": 5
+      },
+      {
+        "item": "Q3等待时知道系统在做什么",
+        "mean": 5,
+        "min": 5,
+        "max": 5,
+        "n": 5
+      },
+      {
+        "item": "Q4过敏提示醒目",
+        "mean": 4.4,
+        "min": 3,
+        "max": 5,
+        "n": 5
+      },
+      {
+        "item": "Q5愿意再次使用",
+        "mean": 4.8,
+        "min": 4,
+        "max": 5,
+        "n": 5
+      }
+    ],
+    "overall_mean": 4.64,
+    "responses": 5
+  },
+  "feedback": [
+    {
+      "participant": "P1",
+      "valuable": "有营养分析",
+      "confusion": "万一没有买到食材是要重新生成吗",
+      "suggestion": "有点看不懂营养成分，可以加个告知，比如钠含量有什么用，日常在多少以内健康"
+    },
+    {
+      "participant": "P2",
+      "valuable": "能避开过敏源",
+      "confusion": "无",
+      "suggestion": "希望正式生成的时候快一点，有点慢了"
+    },
+    {
+      "participant": "P3",
+      "valuable": "有分量建议和饮食建议",
+      "confusion": "不知道自己的过敏源该怎么办",
+      "suggestion": "希望可以加个视频板块，能对着视频做做菜心里更有底气"
+    },
+    {
+      "participant": "P4",
+      "valuable": "食谱很完善",
+      "confusion": "如果想指定菜是在哪里规定",
+      "suggestion": "加个搜索的功能，想做什么菜了直接搜不用生成"
+    },
+    {
+      "participant": "P5",
+      "valuable": "能给出摄入含量的数据",
+      "confusion": "无",
+      "suggestion": "可以加一个每个家庭成员比较喜欢吃的菜的板块，可以往成员喜欢的几个菜的口味上靠近"
+    }
+  ]
+}

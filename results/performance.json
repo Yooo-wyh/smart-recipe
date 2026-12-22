@@ -1,0 +1,47 @@
+{
+  "ingredient_extraction_full": {
+    "iterations": 200,
+    "total_ms": 5.64,
+    "ms_per_call": 0.0282
+  },
+  "ingredient_extraction_baseline": {
+    "iterations": 200,
+    "total_ms": 0.96,
+    "ms_per_call": 0.0048
+  },
+  "food_matching_full": {
+    "iterations": 200,
+    "total_ms": 174.27,
+    "ms_per_call": 0.8714
+  },
+  "food_matching_baseline": {
+    "iterations": 200,
+    "total_ms": 0.25,
+    "ms_per_call": 0.0013
+  },
+  "allergen_detection_full": {
+    "iterations": 200,
+    "total_ms": 8.18,
+    "ms_per_call": 0.0409
+  },
+  "allergen_detection_baseline": {
+    "iterations": 200,
+    "total_ms": 0.15,
+    "ms_per_call": 0.0007
+  },
+  "scope_classification_full": {
+    "iterations": 200,
+    "total_ms": 10.52,
+    "ms_per_call": 0.0526
+  },
+  "scope_classification_baseline": {
+    "iterations": 200,
+    "total_ms": 0.23,
+    "ms_per_call": 0.0011
+  },
+  "usda_estimate_dish_full": {
+    "iterations": 100,
+    "total_ms": 3.91,
+    "ms_per_call": 0.0391
+  }
+}

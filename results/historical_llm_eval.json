@@ -1,0 +1,31 @@
+{
+  "note": "历史文档记录汇总，不是原始逐条结果文件；原始逐条评测文件未随本次提交包提供，仅作背景参考，不作为当前核心指标证据。",
+  "source": [
+    "期中材料/需求分析.md 5.8",
+    "期中材料/课程设计.md 6.5"
+  ],
+  "date": "2026-12-13",
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+  "provider": "SiliconFlow OpenAI 兼容接口",
+  "prompt_version": "v1.3",
+  "sample_size": 20,
+  "real_generations": 12,
+  "fallback_to_demo_timeouts": 8,
+  "strict_rejected": 1,
+  "strict_pass_rate_real": 0.9167,
+  "json_first_pass_rate_valid": 1.0,
+  "constraint_all_pass_rate_valid": 0.909,
+  "meals_ok_rate": 1.0,
+  "time_ok_rate": 0.909,
+  "out_of_list_ok_rate": 1.0,
+  "dislikes_ok_rate": 1.0,
+  "mean_calorie_deviation": 0.268,
+  "median_calorie_deviation": 0.113,
+  "calorie_ratio_within_0_8_to_1_2": "8/11",
+  "mean_sodium_deviation": 0.656,
+  "usda_available_samples": 11,
+  "usda_partial_samples": 8,
+  "model_vs_usda_energy_deviation_all": 0.057,
+  "model_vs_usda_energy_deviation_non_partial": 0.073,
+  "limitations": "样本量 20，8 条因 600 秒超时降级；只作描述性报告。"
+}

@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-22 13:44:37",
+  "python": "3.11.7",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "files": [
+    {
+      "path": "data/eval/allergen_detection.jsonl",
+      "sha256": "2f5c082763a6fab812cb276a0ddbd90b35333120914965e7512dc5a5c3b72efc",
+      "bytes": 7549
+    },
+    {
+      "path": "data/eval/constraint_validation.jsonl",
+      "sha256": "bac4c294b058f0b289d80b7bd4bf895b563a683545cd9c5a2749acbd097923fe",
+      "bytes": 17482
+    },
+    {
+      "path": "data/eval/food_matching.jsonl",
+      "sha256": "d0c0bec5ab1c9b2f8dbb216f2a21fd7c030610e831a6e1748c3c917929be6c69",
+      "bytes": 6203
+    },
+    {
+      "path": "data/eval/ingredient_extraction.jsonl",
+      "sha256": "7ae55e55dcc28be04a2a0eaa402546cb1100d50c42f33a6697f40a0962d33f01",
+      "bytes": 8195
+    },
+    {
+      "path": "data/eval/scope_classification.jsonl",
+      "sha256": "f74c89fc862e52946cf96ecd3ef97ca7e8d9f3c548d5b8424b98a561e4d5b75a",
+      "bytes": 4412
+    },
+    {
+      "path": "data/food_composition_usda.json",
+      "sha256": "5e8ba8195e252a2cc405ebbe48a181c41c058ea3886eb273c6fea96e4511eada",
+      "bytes": 79882
+    },
+    {
+      "path": "data/food_mapping_zh_en.csv",
+      "sha256": "ff83902ba7f78a9e88dc002880b107a7749a28f575b2008c7435ef61494ac4ad",
+      "bytes": 5448
+    }
+  ],
+  "case_counts": {
+    "dev": {
+      "ingredient_extraction": 12,
+      "food_matching": 20,
+      "allergen_detection": 10,
+      "scope_classification": 10,
+      "constraint_validation": 5
+    },
+    "test": {
+      "ingredient_extraction": 30,
+      "food_matching": 56,
+      "allergen_detection": 37,
+      "scope_classification": 30,
+      "constraint_validation": 11
+    }
+  }
+}

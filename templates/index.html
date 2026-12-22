@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="根据家庭成员、营养目标与冰箱食材，智能生成一日三餐与购物清单">
+  <title>家庭智能食谱生成器</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">🍲</div>
+      <div>
+        <h1>家庭智能食谱生成器</h1>
+        <p>Smart Family Recipe Generator · 自然语言处理课程设计</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span id="modeBadge" class="mode-badge" role="status">正在检测服务…</span>
+      <button id="btnOpenFamily" class="btn ghost" type="button">家庭档案</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar" aria-label="食谱生成设置">
+      <section class="card panel">
+        <div class="panel-head">
+          <h2>家庭档案</h2>
+          <button id="btnEditFamily" class="link-btn" type="button">编辑</button>
+        </div>
+        <label class="sr-only" for="familySelect">选择家庭</label>
+        <select id="familySelect" class="select"></select>
+        <div id="familySummary" class="family-summary"></div>
+      </section>
+
+      <section class="card panel">
+        <div class="panel-head">
+          <h2>冰箱现有食材</h2>
+          <span id="ingredientCount" class="count-pill">0 项</span>
+        </div>
+        <div id="ingredientList" class="tag-list"></div>
+        <div class="ingredient-form">
+          <label class="sr-only" for="inputIngredientName">食材名称</label>
+          <input id="inputIngredientName" class="input" type="text" maxlength="40" placeholder="食材，如番茄" autocomplete="off">
+          <label class="sr-only" for="inputIngredientAmount">食材用量</label>
+          <input id="inputIngredientAmount" class="input amount" type="text" maxlength="30" placeholder="用量" autocomplete="off">
+          <button id="btnAddIngredient" class="btn soft" type="button">添加</button>
+        </div>
+        <div class="ingredient-form parse-form">
+          <label class="sr-only" for="inputParseFridge">一句话录入冰箱食材</label>
+          <input id="inputParseFridge" class="input" type="text" maxlength="500" placeholder="一句话录入：3个番茄、半斤牛肉、2个鸡蛋" autocomplete="off">
+          <button id="btnParseFridge" class="btn ghost" type="button">智能识别</button>
+        </div>
+        <p class="field-hint">常用食材点一下就加入</p>
+        <div id="quickIngredients" class="quick-chips"></div>
+      </section>
+
+      <section class="card panel">
+        <div class="panel-head">
+          <h2>计划购买食材</h2>
+          <span id="plannedCount" class="count-pill">0 项</span>
+        </div>
+        <div id="plannedList" class="tag-list"></div>
+        <div class="ingredient-form">
+          <label class="sr-only" for="inputPlannedName">计划购买食材</label>
+          <input id="inputPlannedName" class="input" type="text" maxlength="40" placeholder="如鸡胸肉" autocomplete="off">
+          <label class="sr-only" for="inputPlannedAmount">用量</label>
+          <input id="inputPlannedAmount" class="input amount" type="text" maxlength="30" placeholder="用量" autocomplete="off">
+          <button id="btnAddPlanned" class="btn soft" type="button">添加</button>
+        </div>
+        <div class="ingredient-form parse-form">
+          <label class="sr-only" for="inputParsePlanned">一句话录入计划购买食材</label>
+          <input id="inputParsePlanned" class="input" type="text" maxlength="500" placeholder="一句话录入：1条鲈鱼、500g西兰花" autocomplete="off">
+          <button id="btnParsePlanned" class="btn ghost" type="button">智能识别</button>
+        </div>
+        <p class="field-hint">今日菜谱只会使用：冰箱现有 + 计划购买 + 常见调料</p>
+        <div id="quickPlanned" class="quick-chips"></div>
+      </section>
+
+      <section class="card panel">
+        <h2>生成设置</h2>
+        <div class="field-grid">
+          <label class="field">
+            <span>每日餐数</span>
+            <select id="optMeals" class="select">
+              <option value="2">2 餐</option>
+              <option value="3" selected>3 餐</option>
+              <option value="4">3 餐 + 加餐</option>
+              <option value="5">5 餐</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>全家预算（元）</span>
+            <input id="optBudget" class="input" type="number" value="100" min="0" max="10000" step="10">
+          </label>
+          <label class="field">
+            <span>单餐最长（分钟）</span>
+            <input id="optMinutes" class="input" type="number" value="40" min="5" max="300" step="5">
+          </label>
+        </div>
+        <label class="field">
+          <span>额外要求</span>
+          <textarea id="optExtra" class="input textarea" maxlength="200" placeholder="例如：今天想清淡一点，孩子不爱吃胡萝卜"></textarea>
+        </label>
+        <label class="checkbox-row">
+          <input id="optForceDemo" type="checkbox">
+          <span>使用内置演示引擎（不消耗 API 额度）</span>
+        </label>
+      </section>
+
+      <button id="btnGenerate" class="btn primary big" type="button">
+        生成今日食谱
+        <span class="kbd">Ctrl ↵</span>
+      </button>
+      <p class="side-hint">生成结果会自动保存到历史记录</p>
+    </aside>
+
+    <section class="content" aria-label="食谱结果">
+      <nav class="tabs" role="tablist" aria-label="结果分类">
+        <button class="tab active" role="tab" aria-selected="true" aria-controls="panel-recipe" data-tab="recipe" type="button">今日食谱</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="panel-nutrition" data-tab="nutrition" type="button">营养分析</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="panel-shopping" data-tab="shopping" type="button">购物清单</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="panel-history" data-tab="history" type="button">历史记录</button>
+      </nav>
+
+      <div id="panel-recipe" class="tab-panel active" role="tabpanel">
+        <div id="recipeEmpty" class="empty-state">
+          <div class="empty-icon">🍳</div>
+          <h3>今天吃什么？</h3>
+          <p>选好家庭档案、补充冰箱食材，点击「生成今日食谱」即可获得三餐搭配、营养分析和购物清单。</p>
+          <div class="empty-tips">
+            <span>① 选择家庭</span><span>② 添加食材</span><span>③ 一键生成</span>
+          </div>
+        </div>
+        <div id="recipeResult" class="hidden"></div>
+      </div>
+
+      <div id="panel-nutrition" class="tab-panel" role="tabpanel">
+        <div id="nutritionEmpty" class="empty-state small">
+          <div class="empty-icon">📊</div>
+          <h3>暂无营养数据</h3>
+          <p>生成食谱后，这里会展示全家营养目标、实际摄入对比和分成员建议。</p>
+        </div>
+        <div id="nutritionResult" class="hidden"></div>
+      </div>
+
+      <div id="panel-shopping" class="tab-panel" role="tabpanel">
+        <div id="shoppingEmpty" class="empty-state small">
+          <div class="empty-icon">🛒</div>
+          <h3>购物清单为空</h3>
+          <p>生成食谱后，系统会对比冰箱食材，自动列出还需要购买的食材。</p>
+        </div>
+        <div id="shoppingResult" class="hidden"></div>
+      </div>
+
+      <div id="panel-history" class="tab-panel" role="tabpanel">
+        <div id="historyEmpty" class="empty-state small">
+          <div class="empty-icon">🗂️</div>
+          <h3>还没有历史记录</h3>
+          <p>每次生成的食谱都会保存在这里，方便回顾和复用。</p>
+        </div>
+        <div id="historyResult" class="hidden"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="loading" class="loading-overlay hidden" aria-live="polite" aria-busy="true">
+    <div class="loading-card">
+      <div class="spinner" aria-hidden="true"></div>
+      <h3>正在为全家搭配今日食谱</h3>
+      <p id="loadingTip">分析家庭成员营养目标…</p>
+      <div class="progress-track"><div class="progress-fill"></div></div>
+      <pre id="streamPreview" class="stream-preview hidden" aria-live="off"></pre>
+      <p class="loading-hint">真实模式可能需要数分钟；演示模式通常几秒完成。</p>
+      <button id="btnCancelGenerate" class="btn ghost small" type="button">取消生成</button>
+    </div>
+  </div>
+
+  <div id="familyModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-backdrop" data-close="familyModal"></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="familyModalTitle">
+      <header class="modal-head">
+        <div>
+          <h2 id="familyModalTitle">家庭档案</h2>
+          <p>成员的身体数据用于计算基础代谢与每日营养目标</p>
+        </div>
+        <button class="icon-btn" type="button" data-close="familyModal" aria-label="关闭">✕</button>
+      </header>
+      <form id="familyForm" class="modal-body">
+        <label class="field">
+          <span>档案名称</span>
+          <input id="familyName" class="input" type="text" maxlength="40" placeholder="例如：张家 / 三口之家">
+        </label>
+
+        <div class="section-head">
+          <h3>家庭成员</h3>
+          <button id="btnAddMember" class="btn soft small" type="button">+ 添加成员</button>
+        </div>
+        <div class="member-header" aria-hidden="true">
+          <span>称呼</span><span>年龄</span><span>性别</span><span>身高 cm</span><span>体重 kg</span><span>活动量</span><span></span>
+        </div>
+        <div id="memberRows" class="member-rows"></div>
+        <p class="field-hint">每位成员可单独设置过敏原、忌口、健康状况和口味偏好。</p>
+      </form>
+      <footer class="modal-foot">
+        <button id="btnDeleteFamily" class="btn danger ghost hidden" type="button">删除档案</button>
+        <div class="spacer"></div>
+        <button class="btn ghost" type="button" data-close="familyModal">取消</button>
+        <button id="btnSaveFamily" class="btn primary" type="button">保存档案</button>
+      </footer>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

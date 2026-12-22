@@ -1,0 +1,2861 @@
+{
+  "source": "USDA FoodData Central",
+  "source_url": "https://fdc.nal.usda.gov/",
+  "license": "U.S. Government work; public domain",
+  "retrieved_at": "2026-12-13T10:30:18Z",
+  "unit": "per 100 g edible portion",
+  "items": [
+    {
+      "zh_name": "番茄",
+      "aliases": [
+        "西红柿",
+        "圣女果"
+      ],
+      "en_query": "tomatoes, red, ripe, raw, year round average",
+      "approx": false,
+      "notes": "常见番茄；圣女果可近似",
+      "fdc_id": 170457,
+      "match_description": "Tomatoes, red, ripe, raw, year round average",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 18.0,
+        "protein_g": 0.88,
+        "fat_g": 0.2,
+        "carbs_g": 3.89,
+        "fiber_g": 1.2,
+        "sodium_mg": 5.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 170457,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170050,
+          "description": "Tomatoes, red, ripe, cooked",
+          "data_type": "SR Legacy",
+          "score": 0.6
+        },
+        {
+          "fdc_id": 170052,
+          "description": "Tomatoes, red, ripe, canned, stewed",
+          "data_type": "SR Legacy",
+          "score": 0.6
+        },
+        {
+          "fdc_id": 170089,
+          "description": "Tomatoes, red, ripe, cooked, stewed",
+          "data_type": "SR Legacy",
+          "score": 0.6
+        },
+        {
+          "fdc_id": 333281,
+          "description": "Tomatoes, canned, red, ripe, diced",
+          "data_type": "Foundation",
+          "score": 0.6
+        }
+      ]
+    },
+    {
+      "zh_name": "鸡蛋",
+      "aliases": [
+        "蛋",
+        "土鸡蛋"
+      ],
+      "en_query": "egg, whole, raw, fresh",
+      "approx": false,
+      "notes": "全蛋",
+      "fdc_id": 171287,
+      "match_description": "Egg, whole, raw, fresh",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 143.0,
+        "protein_g": 12.56,
+        "fat_g": 9.51,
+        "carbs_g": 0.72,
+        "fiber_g": 0.0,
+        "sodium_mg": 142.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 171287,
+          "description": "Egg, whole, raw, fresh",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 172189,
+          "description": "Egg, duck, whole, fresh, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 172190,
+          "description": "Egg, goose, whole, fresh, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 172191,
+          "description": "Egg, quail, whole, fresh, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 172192,
+          "description": "Egg, turkey, whole, fresh, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "zh_name": "鸡胸肉",
+      "aliases": [
+        "鸡胸"
+      ],
+      "en_query": "chicken, broilers or fryers, breast, meat only, raw",
+      "approx": false,
+      "notes": "去皮鸡胸",
+      "fdc_id": 171077,
+      "match_description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 120.0,
+        "protein_g": 22.5,
+        "fat_g": 2.62,
+        "carbs_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 45.0
+      },
+      "match_score": 1.0,
+      "match_status": "manual",
+      "candidates": [
+        {
+          "fdc_id": 171052,
+          "description": "Chicken, broilers or fryers, meat only, raw",
+          "data_type": "SR Legacy",
+          "score": 0.857
+        },
+        {
+          "fdc_id": 171077,
+          "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+          "data_type": "SR Legacy",
+          "score": 0.857
+        },
+        {
+          "fdc_id": 171073,
+          "description": "Chicken, broilers or fryers, back, meat only, raw",
+          "data_type": "SR Legacy",
+          "score": 0.857
+        },
+        {
+          "fdc_id": 173619,
+          "description": "Chicken, broilers or fryers, leg, meat only, raw",
+          "data_type": "SR Legacy",
+          "score": 0.857
+        },
+        {
+          "fdc_id": 173623,
+          "description": "Chicken, broilers or fryers, neck, meat only, raw",
+          "data_type": "SR Legacy",
+          "score": 0.857
+        }
+      ]
+    },
+    {
+      "zh_name": "鸡腿肉",
+      "aliases": [
+        "鸡腿"
+      ],
+      "en_query": "chicken, broilers or fryers, thigh, meat only, raw",
+      "approx": false,
+      "notes": "去皮鸡腿",
+      "fdc_id": 173627,
+      "match_description": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 121.0,
+        "protein_g": 19.66,
+        "fat_g": 4.12,
+        "carbs_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 95.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 173627,
+          "description": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 171052,
+          "description": "Chicken, broilers or fryers, meat only, raw",
+          "data_type": "SR Legacy",
+          "score": 0.857
+        },
+        {
+          "fdc_id": 172385,
+          "description": "Chicken, broilers or fryers, thigh, meat and skin, raw",
+          "data_type": "SR Legacy",
+          "score": 0.857
+        },
+        {
+          "fdc_id": 172388,
+          "description": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted",
+          "data_type": "SR Legacy",
+          "score": 0.707
+        },
+        {
+          "fdc_id": 172387,
+          "description": "Chicken, broilers or fryers, thigh, meat only, cooked, fried",
+          "data_type": "SR Legacy",
+          "score": 0.557
+        }
+      ]
+    },
+    {
+      "zh_name": "猪肉",
+      "aliases": [
+        "猪里脊",
+        "里脊"
+      ],
+      "en_query": "pork, fresh, loin, tenderloin, separable lean only, raw",
+      "approx": true,
+      "notes": "以瘦猪肉近似",
+      "fdc_id": 168249,
+      "match_description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 109.0,
+        "protein_g": 20.95,
+        "fat_g": 2.17,
+        "carbs_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 53.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 168249,
+          "description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 168361,
+          "description": "Pork, fresh, enhanced, loin, tenderloin, separable lean only, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 168312,
+          "description": "Pork, fresh, loin, tenderloin, separable lean and fat, raw",
+          "data_type": "SR Legacy",
+          "score": 0.875
+        },
+        {
+          "fdc_id": 168250,
+          "description": "Pork, fresh, loin, tenderloin, separable lean only, cooked, roasted",
+          "data_type": "SR Legacy",
+          "score": 0.725
+        },
+        {
+          "fdc_id": 168313,
+          "description": "Pork, fresh, loin, tenderloin, separable lean only, cooked, broiled",
+          "data_type": "SR Legacy",
+          "score": 0.725
+        }
+      ]
+    },
+    {
+      "zh_name": "五花肉",
+      "aliases": [],
+      "en_query": "pork, fresh, belly, raw",
+      "approx": true,
+      "notes": "脂肪含量随部位差异大",
+      "fdc_id": 167812,
+      "match_description": "Pork, fresh, belly, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 518.0,
+        "protein_g": 9.34,
+        "fat_g": 53.01,
+        "carbs_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 32.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 167812,
+          "description": "Pork, fresh, belly, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 167811,
+          "description": "Pork, fresh, backfat, raw",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 167902,
+          "description": "Pork, fresh, ground, raw",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 167813,
+          "description": "Pork, fresh, separable fat, raw",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 2727576,
+          "description": "Pork, belly, with skin, raw",
+          "data_type": "Foundation",
+          "score": 0.75
+        }
+      ]
+    },
+    {
+      "zh_name": "牛肉",
+      "aliases": [
+        "牛里脊",
+        "牛腩"
+      ],
+      "en_query": "beef, composite of trimmed retail cuts, separable lean only, raw",
+      "approx": true,
+      "notes": "以瘦牛肉近似",
+      "fdc_id": 174015,
+      "match_description": "Beef, composite of trimmed retail cuts, separable lean only, trimmed to 0\" fat, choice, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 151.0,
+        "protein_g": 21.55,
+        "fat_g": 7.24,
+        "carbs_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 66.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 174015,
+          "description": "Beef, composite of trimmed retail cuts, separable lean only, trimmed to 0\" fat, choice, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 171776,
+          "description": "Beef, composite of trimmed retail cuts, separable lean only, trimmed to 0\" fat, select, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 174760,
+          "description": "Beef, composite of trimmed retail cuts, separable lean only, trimmed to 0\" fat, all grades, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 173817,
+          "description": "Veal, composite of trimmed retail cuts, separable lean only, raw",
+          "data_type": "SR Legacy",
+          "score": 0.889
+        },
+        {
+          "fdc_id": 175265,
+          "description": "Veal, composite of trimmed retail cuts, separable lean only, cooked",
+          "data_type": "SR Legacy",
+          "score": 0.628
+        }
+      ]
+    },
+    {
+      "zh_name": "羊肉",
+      "aliases": [
+        "羊排"
+      ],
+      "en_query": "lamb, domestic, composite of trimmed retail cuts, separable lean and fat, raw",
+      "approx": true,
+      "notes": "部位差异大",
+      "fdc_id": 172479,
+      "match_description": "Lamb, composite of trimmed retail cuts, separable lean and fat, trimmed to 1/4\" fat, choice, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 267.0,
+        "protein_g": 16.88,
+        "fat_g": 21.59,
+        "carbs_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 58.0
+      },
+      "match_score": 0.9,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 172479,
+          "description": "Lamb, composite of trimmed retail cuts, separable lean and fat, trimmed to 1/4\" fat, choice, raw",
+          "data_type": "SR Legacy",
+          "score": 0.9
+        },
+        {
+          "fdc_id": 172545,
+          "description": "Lamb, composite of trimmed retail cuts, separable lean and fat, trimmed to 1/8\" fat, choice, raw",
+          "data_type": "SR Legacy",
+          "score": 0.9
+        },
+        {
+          "fdc_id": 174307,
+          "description": "Lamb, composite of trimmed retail cuts, separable lean only, trimmed to 1/4\" fat, choice, raw",
+          "data_type": "SR Legacy",
+          "score": 0.9
+        },
+        {
+          "fdc_id": 173815,
+          "description": "Veal, composite of trimmed retail cuts, separable lean and fat, raw",
+          "data_type": "SR Legacy",
+          "score": 0.8
+        },
+        {
+          "fdc_id": 175266,
+          "description": "Veal, composite of trimmed retail cuts, separable fat, raw",
+          "data_type": "SR Legacy",
+          "score": 0.7
+        }
+      ]
+    },
+    {
+      "zh_name": "鲈鱼",
+      "aliases": [],
+      "en_query": "fish, sea bass, mixed species, raw",
+      "approx": false,
+      "notes": "USDA 为海鲈；淡水鲈鱼近似",
+      "fdc_id": 175142,
+      "match_description": "Fish, sea bass, mixed species, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 97.0,
+        "protein_g": 18.43,
+        "fat_g": 2.0,
+        "carbs_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 68.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 175142,
+          "description": "Fish, sea bass, mixed species, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 174184,
+          "description": "Fish, bass, fresh water, mixed species, raw",
+          "data_type": "SR Legacy",
+          "score": 0.833
+        },
+        {
+          "fdc_id": 173694,
+          "description": "Fish, sea bass, mixed species, cooked, dry heat",
+          "data_type": "SR Legacy",
+          "score": 0.683
+        },
+        {
+          "fdc_id": 174193,
+          "description": "Fish, eel, mixed species, raw",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 171962,
+          "description": "Fish, grouper, mixed species, raw",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        }
+      ]
+    },
+    {
+      "zh_name": "虾仁",
+      "aliases": [
+        "虾",
+        "基围虾"
+      ],
+      "en_query": "crustaceans, shrimp, raw",
+      "approx": false,
+      "notes": "生虾仁",
+      "fdc_id": 175179,
+      "match_description": "Crustaceans, shrimp, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 85.0,
+        "protein_g": 20.1,
+        "fat_g": 0.51,
+        "carbs_g": 0.0,
+        "fiber_g": null,
+        "sodium_mg": 119.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 175179,
+          "description": "Crustaceans, shrimp, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 2684443,
+          "description": "Crustaceans, shrimp, farm raised, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 174204,
+          "description": "Crustaceans, crab, blue, raw",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 171968,
+          "description": "Crustaceans, crab, dungeness, raw",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 175180,
+          "description": "Crustaceans, shrimp, cooked",
+          "data_type": "SR Legacy",
+          "score": 0.517
+        }
+      ]
+    },
+    {
+      "zh_name": "大米",
+      "aliases": [
+        "米",
+        "白米"
+      ],
+      "en_query": "rice, white, long-grain, regular, raw, unenriched",
+      "approx": false,
+      "notes": "生大米",
+      "fdc_id": 169756,
+      "match_description": "Rice, white, long-grain, regular, raw, unenriched",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 365.0,
+        "protein_g": 7.13,
+        "fat_g": 0.66,
+        "carbs_g": 79.95,
+        "fiber_g": 1.3,
+        "sodium_mg": 5.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169756,
+          "description": "Rice, white, long-grain, regular, raw, unenriched",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 2512381,
+          "description": "Rice, white, long grain, unenriched, raw",
+          "data_type": "Foundation",
+          "score": 0.857
+        },
+        {
+          "fdc_id": 2512380,
+          "description": "Rice, brown, long grain, unenriched, raw",
+          "data_type": "Foundation",
+          "score": 0.714
+        },
+        {
+          "fdc_id": 168935,
+          "description": "Rice, white, long-grain, regular, cooked, unenriched, with salt",
+          "data_type": "SR Legacy",
+          "score": 0.707
+        },
+        {
+          "fdc_id": 169757,
+          "description": "Rice, white, long-grain, regular, unenriched, cooked without salt",
+          "data_type": "SR Legacy",
+          "score": 0.707
+        }
+      ]
+    },
+    {
+      "zh_name": "糙米",
+      "aliases": [],
+      "en_query": "rice, brown, long-grain, raw",
+      "approx": false,
+      "notes": "生糙米",
+      "fdc_id": 169703,
+      "match_description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 367.0,
+        "protein_g": 7.54,
+        "fat_g": 3.2,
+        "carbs_g": 76.25,
+        "fiber_g": 3.6,
+        "sodium_mg": 5.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169703,
+          "description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 2512380,
+          "description": "Rice, brown, long grain, unenriched, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 168877,
+          "description": "Rice, white, long-grain, regular, raw, enriched",
+          "data_type": "SR Legacy",
+          "score": 0.8
+        },
+        {
+          "fdc_id": 169756,
+          "description": "Rice, white, long-grain, regular, raw, unenriched",
+          "data_type": "SR Legacy",
+          "score": 0.8
+        },
+        {
+          "fdc_id": 2512381,
+          "description": "Rice, white, long grain, unenriched, raw",
+          "data_type": "Foundation",
+          "score": 0.8
+        }
+      ]
+    },
+    {
+      "zh_name": "小米",
+      "aliases": [],
+      "en_query": "millet, raw",
+      "approx": false,
+      "notes": "生小米",
+      "fdc_id": 169702,
+      "match_description": "Millet, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 378.0,
+        "protein_g": 11.02,
+        "fat_g": 4.22,
+        "carbs_g": 72.85,
+        "fiber_g": 8.5,
+        "sodium_mg": 5.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169702,
+          "description": "Millet, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 172023,
+          "description": "Millet flour",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 167724,
+          "description": "Millet, puffed",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 2779257,
+          "description": "Millet, puffed",
+          "data_type": "Foundation",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 168871,
+          "description": "Millet, cooked",
+          "data_type": "SR Legacy",
+          "score": 0.35
+        }
+      ]
+    },
+    {
+      "zh_name": "糯米",
+      "aliases": [],
+      "en_query": "rice, white, glutinous, raw",
+      "approx": false,
+      "notes": "生糯米",
+      "fdc_id": 168883,
+      "match_description": "Rice, white, glutinous, unenriched, uncooked",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 370.0,
+        "protein_g": 6.81,
+        "fat_g": 0.55,
+        "carbs_g": 81.68,
+        "fiber_g": 2.8,
+        "sodium_mg": 7.0
+      },
+      "match_score": 0.75,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 168883,
+          "description": "Rice, white, glutinous, unenriched, uncooked",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 168879,
+          "description": "Rice, white, medium-grain, raw, enriched",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 2512381,
+          "description": "Rice, white, long grain, unenriched, raw",
+          "data_type": "Foundation",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 169711,
+          "description": "Rice, white, glutinous, unenriched, cooked",
+          "data_type": "SR Legacy",
+          "score": 0.6
+        },
+        {
+          "fdc_id": 1104867,
+          "description": "Flour, rice, glutinous",
+          "data_type": "Foundation",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "zh_name": "燕麦片",
+      "aliases": [
+        "燕麦",
+        "即食燕麦"
+      ],
+      "en_query": "oats",
+      "approx": false,
+      "notes": "传统压片/即食燕麦；人工指定 FDC ID",
+      "fdc_id": 2346396,
+      "match_description": "Oats, whole grain, rolled, old fashioned",
+      "data_type": "Foundation",
+      "per_100g": {
+        "calories": 381.63,
+        "protein_g": 13.5,
+        "fat_g": 5.89,
+        "carbs_g": 68.66,
+        "fiber_g": 10.42,
+        "sodium_mg": 0.67
+      },
+      "match_score": 1.0,
+      "match_status": "manual",
+      "candidates": [
+        {
+          "fdc_id": 2779253,
+          "description": "Oats, puffed",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 173576,
+          "description": "Oil, oat",
+          "data_type": "SR Legacy",
+          "score": 0.0
+        },
+        {
+          "fdc_id": 172666,
+          "description": "Bagels, oat bran",
+          "data_type": "SR Legacy",
+          "score": 0.0
+        },
+        {
+          "fdc_id": 172676,
+          "description": "Bread, oat bran",
+          "data_type": "SR Legacy",
+          "score": 0.0
+        },
+        {
+          "fdc_id": 172769,
+          "description": "Muffins, oat bran",
+          "data_type": "SR Legacy",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "zh_name": "面条",
+      "aliases": [
+        "挂面",
+        "面"
+      ],
+      "en_query": "pasta, dry, enriched",
+      "approx": true,
+      "notes": "干面条近似",
+      "fdc_id": 169736,
+      "match_description": "Pasta, dry, enriched",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 371.0,
+        "protein_g": 13.04,
+        "fat_g": 1.51,
+        "carbs_g": 74.67,
+        "fiber_g": 3.2,
+        "sodium_mg": 6.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169736,
+          "description": "Pasta, dry, enriched",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 2758998,
+          "description": "Pasta, dry, enriched, spaghetti",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 168927,
+          "description": "Pasta, dry, unenriched",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 168903,
+          "description": "Macaroni, vegetable, enriched, dry",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 169731,
+          "description": "Noodles, egg, dry, enriched",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        }
+      ]
+    },
+    {
+      "zh_name": "面粉",
+      "aliases": [],
+      "en_query": "wheat flour, all-purpose, enriched, bleached",
+      "approx": true,
+      "notes": "中筋面粉近似",
+      "fdc_id": 168894,
+      "match_description": "Wheat flour, white, all-purpose, enriched, bleached",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 364.0,
+        "protein_g": 10.33,
+        "fat_g": 0.98,
+        "carbs_g": 76.31,
+        "fiber_g": 2.7,
+        "sodium_mg": 2.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 168894,
+          "description": "Wheat flour, white, all-purpose, enriched, bleached",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 789890,
+          "description": "Flour, wheat, all-purpose, enriched, bleached",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 168936,
+          "description": "Wheat flour, white, all-purpose, enriched, unbleached",
+          "data_type": "SR Legacy",
+          "score": 0.8
+        },
+        {
+          "fdc_id": 169754,
+          "description": "Wheat flour, white, all-purpose, enriched, calcium-fortified",
+          "data_type": "SR Legacy",
+          "score": 0.8
+        },
+        {
+          "fdc_id": 789951,
+          "description": "Flour, wheat, all-purpose, enriched, unbleached",
+          "data_type": "Foundation",
+          "score": 0.8
+        }
+      ]
+    },
+    {
+      "zh_name": "馒头",
+      "aliases": [],
+      "en_query": "bread, white, commercially prepared",
+      "approx": true,
+      "notes": "USDA 无中国馒头；用白面包近似",
+      "fdc_id": 174924,
+      "match_description": "Bread, white, commercially prepared (includes soft bread crumbs)",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 266.0,
+        "protein_g": 8.85,
+        "fat_g": 3.33,
+        "carbs_g": 49.42,
+        "fiber_g": 2.7,
+        "sodium_mg": 490.0
+      },
+      "match_score": 1.0,
+      "match_status": "manual",
+      "candidates": [
+        {
+          "fdc_id": 174925,
+          "description": "Bread, white, commercially prepared, toasted",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 174924,
+          "description": "Bread, white, commercially prepared (includes soft bread crumbs)",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 172818,
+          "description": "Bread, white, commercially prepared, low sodium, no salt",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 172688,
+          "description": "Bread, whole-wheat, commercially prepared",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 2758993,
+          "description": "Bread, white, commercial",
+          "data_type": "Foundation",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "zh_name": "土豆",
+      "aliases": [
+        "马铃薯"
+      ],
+      "en_query": "potatoes, flesh and skin, raw",
+      "approx": false,
+      "notes": "生土豆",
+      "fdc_id": 170026,
+      "match_description": "Potatoes, flesh and skin, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 77.0,
+        "protein_g": 2.05,
+        "fat_g": 0.09,
+        "carbs_g": 17.49,
+        "fiber_g": 2.1,
+        "sodium_mg": 6.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 170026,
+          "description": "Potatoes, flesh and skin, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170029,
+          "description": "Potatoes, red, flesh and skin, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170028,
+          "description": "Potatoes, white, flesh and skin, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 2346404,
+          "description": "Sweet potatoes, orange flesh, without skin, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170111,
+          "description": "Potatoes, baked, flesh and skin, with salt",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        }
+      ]
+    },
+    {
+      "zh_name": "红薯",
+      "aliases": [
+        "地瓜",
+        "甘薯"
+      ],
+      "en_query": "sweet potato, raw, unprepared",
+      "approx": false,
+      "notes": "生红薯",
+      "fdc_id": 168482,
+      "match_description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 86.0,
+        "protein_g": 1.57,
+        "fat_g": 0.05,
+        "carbs_g": 20.12,
+        "fiber_g": 3.0,
+        "sodium_mg": 55.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 168482,
+          "description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 168016,
+          "description": "Sweet Potato puffs, frozen, unprepared",
+          "data_type": "SR Legacy",
+          "score": 0.6
+        },
+        {
+          "fdc_id": 170047,
+          "description": "Potato puffs, frozen, unprepared",
+          "data_type": "SR Legacy",
+          "score": 0.35
+        },
+        {
+          "fdc_id": 168015,
+          "description": "Sweet Potatoes, french fried, crosscut, frozen, unprepared",
+          "data_type": "SR Legacy",
+          "score": 0.2
+        },
+        {
+          "fdc_id": 170453,
+          "description": "Potatoes, o'brien, frozen, unprepared",
+          "data_type": "SR Legacy",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "zh_name": "玉米",
+      "aliases": [
+        "甜玉米"
+      ],
+      "en_query": "corn, sweet, yellow, raw",
+      "approx": false,
+      "notes": "甜玉米",
+      "fdc_id": 169998,
+      "match_description": "Corn, sweet, yellow, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 86.0,
+        "protein_g": 3.27,
+        "fat_g": 1.35,
+        "carbs_g": 18.7,
+        "fiber_g": 2.0,
+        "sodium_mg": 15.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169998,
+          "description": "Corn, sweet, yellow, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 2710826,
+          "description": "Corn, sweet, yellow and white kernels,  fresh, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 169383,
+          "description": "Peppers, sweet, yellow, raw",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 168538,
+          "description": "Corn, sweet, white, raw",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 790646,
+          "description": "Onions, yellow, raw",
+          "data_type": "Foundation",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "zh_name": "西兰花",
+      "aliases": [
+        "绿花菜"
+      ],
+      "en_query": "broccoli, raw",
+      "approx": false,
+      "notes": "生西兰花",
+      "fdc_id": 170379,
+      "match_description": "Broccoli, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 34.0,
+        "protein_g": 2.82,
+        "fat_g": 0.37,
+        "carbs_g": 6.64,
+        "fiber_g": 2.6,
+        "sodium_mg": 33.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 170379,
+          "description": "Broccoli, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170381,
+          "description": "Broccoli raab, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 169404,
+          "description": "Broccoli, chinese, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 169329,
+          "description": "Broccoli, leaves, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 747447,
+          "description": "Broccoli, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "zh_name": "菠菜",
+      "aliases": [],
+      "en_query": "spinach, raw",
+      "approx": false,
+      "notes": "生菠菜",
+      "fdc_id": 168462,
+      "match_description": "Spinach, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 23.0,
+        "protein_g": 2.86,
+        "fat_g": 0.39,
+        "carbs_g": 3.63,
+        "fiber_g": 2.2,
+        "sodium_mg": 79.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 168462,
+          "description": "Spinach, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 168438,
+          "description": "Mustard spinach, (tendergreen), raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 168440,
+          "description": "New Zealand spinach, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170494,
+          "description": "Spinach souffle",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 1999632,
+          "description": "Spinach, baby",
+          "data_type": "Foundation",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "zh_name": "胡萝卜",
+      "aliases": [],
+      "en_query": "carrots, raw",
+      "approx": false,
+      "notes": "生胡萝卜",
+      "fdc_id": 170393,
+      "match_description": "Carrots, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 41.0,
+        "protein_g": 0.93,
+        "fat_g": 0.24,
+        "carbs_g": 9.58,
+        "fiber_g": 2.8,
+        "sodium_mg": 69.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 170393,
+          "description": "Carrots, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 168568,
+          "description": "Carrots, baby, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 2258587,
+          "description": "Carrots, baby, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 2258586,
+          "description": "Carrots, mature, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170500,
+          "description": "Carrot, dehydrated",
+          "data_type": "SR Legacy",
+          "score": -0.15
+        }
+      ]
+    },
+    {
+      "zh_name": "黄瓜",
+      "aliases": [],
+      "en_query": "cucumbers, with peel, raw",
+      "approx": false,
+      "notes": "带皮黄瓜",
+      "fdc_id": 168409,
+      "match_description": "Cucumber, with peel, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 15.0,
+        "protein_g": 0.65,
+        "fat_g": 0.11,
+        "carbs_g": 3.63,
+        "fiber_g": 0.5,
+        "sodium_mg": 2.0
+      },
+      "match_score": 1.0,
+      "match_status": "manual",
+      "candidates": [
+        {
+          "fdc_id": 168409,
+          "description": "Cucumber, with peel, raw",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 167749,
+          "description": "Lemon peel, raw",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 169103,
+          "description": "Orange peel, raw",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 2346406,
+          "description": "Cucumber, with peel, raw",
+          "data_type": "Foundation",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 169225,
+          "description": "Cucumber, peeled, raw",
+          "data_type": "SR Legacy",
+          "score": 0.333
+        }
+      ]
+    },
+    {
+      "zh_name": "青椒",
+      "aliases": [
+        "尖椒",
+        "柿子椒"
+      ],
+      "en_query": "peppers, sweet, green, raw",
+      "approx": false,
+      "notes": "绿甜椒近似",
+      "fdc_id": 170427,
+      "match_description": "Peppers, sweet, green, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 20.0,
+        "protein_g": 0.86,
+        "fat_g": 0.17,
+        "carbs_g": 4.64,
+        "fiber_g": 1.7,
+        "sodium_mg": 3.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 170427,
+          "description": "Peppers, sweet, green, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170108,
+          "description": "Peppers, sweet, red, raw",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 169383,
+          "description": "Peppers, sweet, yellow, raw",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 170024,
+          "description": "Peppers, sweet, green, sauteed",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 2258588,
+          "description": "Peppers, bell, green, raw",
+          "data_type": "Foundation",
+          "score": 0.75
+        }
+      ]
+    },
+    {
+      "zh_name": "茄子",
+      "aliases": [],
+      "en_query": "eggplant, raw",
+      "approx": false,
+      "notes": "生茄子",
+      "fdc_id": 169228,
+      "match_description": "Eggplant, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 25.0,
+        "protein_g": 0.98,
+        "fat_g": 0.18,
+        "carbs_g": 5.88,
+        "fiber_g": 3.0,
+        "sodium_mg": 2.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169228,
+          "description": "Eggplant, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 2685577,
+          "description": "Eggplant, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 169892,
+          "description": "Eggplant, pickled",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 169352,
+          "description": "Eggplant, cooked, boiled, drained, with salt",
+          "data_type": "SR Legacy",
+          "score": 0.2
+        },
+        {
+          "fdc_id": 169229,
+          "description": "Eggplant, cooked, boiled, drained, without salt",
+          "data_type": "SR Legacy",
+          "score": 0.2
+        }
+      ]
+    },
+    {
+      "zh_name": "洋葱",
+      "aliases": [],
+      "en_query": "onions, raw",
+      "approx": false,
+      "notes": "生洋葱",
+      "fdc_id": 170000,
+      "match_description": "Onions, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 40.0,
+        "protein_g": 1.1,
+        "fat_g": 0.1,
+        "carbs_g": 9.34,
+        "fiber_g": 1.7,
+        "sodium_mg": 4.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 170000,
+          "description": "Onions, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170008,
+          "description": "Onions, sweet, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170007,
+          "description": "Onions, welsh, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 790577,
+          "description": "Onions, red, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 1104962,
+          "description": "Onions, white, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "zh_name": "白菜",
+      "aliases": [
+        "大白菜",
+        "娃娃菜",
+        "青菜",
+        "小白菜",
+        "上海青"
+      ],
+      "en_query": "cabbage, chinese (pe-tsai), raw",
+      "approx": true,
+      "notes": "大白菜/青菜近似；娃娃菜更嫩",
+      "fdc_id": 169979,
+      "match_description": "Cabbage, chinese (pe-tsai), raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 16.0,
+        "protein_g": 1.2,
+        "fat_g": 0.2,
+        "carbs_g": 3.23,
+        "fiber_g": 1.2,
+        "sodium_mg": 9.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169979,
+          "description": "Cabbage, chinese (pe-tsai), raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170390,
+          "description": "Cabbage, chinese (pak-choi), raw",
+          "data_type": "SR Legacy",
+          "score": 0.6
+        },
+        {
+          "fdc_id": 169337,
+          "description": "Cabbage, chinese (pe-tsai), cooked, boiled, drained, with salt",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 169980,
+          "description": "Cabbage, chinese (pe-tsai), cooked, boiled, drained, without salt",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 169975,
+          "description": "Cabbage, raw",
+          "data_type": "SR Legacy",
+          "score": 0.4
+        }
+      ]
+    },
+    {
+      "zh_name": "生菜",
+      "aliases": [
+        "油麦菜",
+        "球生菜"
+      ],
+      "en_query": "lettuce, iceberg, raw",
+      "approx": true,
+      "notes": "油麦菜/球生菜近似",
+      "fdc_id": 169248,
+      "match_description": "Lettuce, iceberg (includes crisphead types), raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 14.0,
+        "protein_g": 0.9,
+        "fat_g": 0.14,
+        "carbs_g": 2.97,
+        "fiber_g": 1.2,
+        "sodium_mg": 10.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169248,
+          "description": "Lettuce, iceberg (includes crisphead types), raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 2346388,
+          "description": "Lettuce, iceberg, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 169247,
+          "description": "Lettuce, cos or romaine, raw",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 169249,
+          "description": "Lettuce, green leaf, raw",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 746769,
+          "description": "Lettuce, cos or romaine, raw",
+          "data_type": "Foundation",
+          "score": 0.667
+        }
+      ]
+    },
+    {
+      "zh_name": "香菇",
+      "aliases": [
+        "冬菇"
+      ],
+      "en_query": "mushrooms, shiitake, raw",
+      "approx": false,
+      "notes": "鲜香菇",
+      "fdc_id": 169242,
+      "match_description": "Mushrooms, shiitake, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 34.0,
+        "protein_g": 2.24,
+        "fat_g": 0.49,
+        "carbs_g": 6.79,
+        "fiber_g": 2.5,
+        "sodium_mg": 9.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169242,
+          "description": "Mushrooms, shiitake, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 1999628,
+          "description": "Mushrooms, shiitake",
+          "data_type": "Foundation",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 168436,
+          "description": "Mushrooms, shiitake, dried",
+          "data_type": "SR Legacy",
+          "score": 0.517
+        },
+        {
+          "fdc_id": 170097,
+          "description": "Mushrooms, shiitake, cooked, with salt",
+          "data_type": "SR Legacy",
+          "score": 0.517
+        },
+        {
+          "fdc_id": 168435,
+          "description": "Mushrooms, shiitake, stir-fried",
+          "data_type": "SR Legacy",
+          "score": 0.517
+        }
+      ]
+    },
+    {
+      "zh_name": "木耳",
+      "aliases": [
+        "黑木耳"
+      ],
+      "en_query": "mushrooms, wood ear, raw",
+      "approx": true,
+      "notes": "USDA 覆盖不稳定；需人工核对",
+      "fdc_id": 168581,
+      "match_description": "Fungi, Cloud ears, dried",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 284.0,
+        "protein_g": 9.25,
+        "fat_g": 0.73,
+        "carbs_g": 73.01,
+        "fiber_g": 70.1,
+        "sodium_mg": 35.0
+      },
+      "match_score": 1.0,
+      "match_status": "manual",
+      "candidates": [
+        {
+          "fdc_id": 169237,
+          "description": "Jew's ear, (pepeao), raw",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 168422,
+          "description": "Mushrooms, Chanterelle, raw",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 169382,
+          "description": "Mushrooms, enoki, raw",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 169403,
+          "description": "Mushrooms, maitake, raw",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 167857,
+          "description": "Pork, fresh, variety meats and by-products, ears, frozen, raw",
+          "data_type": "SR Legacy",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "zh_name": "豆腐",
+      "aliases": [
+        "北豆腐",
+        "南豆腐"
+      ],
+      "en_query": "tofu, raw, firm, prepared with calcium sulfate",
+      "approx": true,
+      "notes": "以 firm tofu 近似",
+      "fdc_id": 172475,
+      "match_description": "Tofu, raw, firm, prepared with calcium sulfate",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 144.0,
+        "protein_g": 17.27,
+        "fat_g": 8.72,
+        "carbs_g": 2.78,
+        "fiber_g": 2.3,
+        "sodium_mg": 14.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 172475,
+          "description": "Tofu, raw, firm, prepared with calcium sulfate",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 172476,
+          "description": "Tofu, raw, regular, prepared with calcium sulfate",
+          "data_type": "SR Legacy",
+          "score": 0.833
+        },
+        {
+          "fdc_id": 172448,
+          "description": "Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)",
+          "data_type": "SR Legacy",
+          "score": 0.833
+        },
+        {
+          "fdc_id": 174304,
+          "description": "Tofu, fried, prepared with calcium sulfate",
+          "data_type": "SR Legacy",
+          "score": 0.517
+        },
+        {
+          "fdc_id": 174303,
+          "description": "Tofu, dried-frozen (koyadofu), prepared with calcium sulfate",
+          "data_type": "SR Legacy",
+          "score": 0.367
+        }
+      ]
+    },
+    {
+      "zh_name": "牛奶",
+      "aliases": [
+        "纯牛奶",
+        "低脂牛奶"
+      ],
+      "en_query": "milk, whole, 3.25% milkfat, with added vitamin D",
+      "approx": true,
+      "notes": "全脂牛奶；低脂需换条目",
+      "fdc_id": 171265,
+      "match_description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 61.0,
+        "protein_g": 3.15,
+        "fat_g": 3.25,
+        "carbs_g": 4.8,
+        "fiber_g": 0.0,
+        "sodium_mg": 43.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 171265,
+          "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 172217,
+          "description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 746782,
+          "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170872,
+          "description": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+          "data_type": "SR Legacy",
+          "score": 0.6
+        },
+        {
+          "fdc_id": 746772,
+          "description": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+          "data_type": "Foundation",
+          "score": 0.6
+        }
+      ]
+    },
+    {
+      "zh_name": "酸奶",
+      "aliases": [
+        "无糖酸奶"
+      ],
+      "en_query": "yogurt, plain, whole milk",
+      "approx": true,
+      "notes": "原味全脂酸奶近似",
+      "fdc_id": 171284,
+      "match_description": "Yogurt, plain, whole milk",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 61.0,
+        "protein_g": 3.47,
+        "fat_g": 3.25,
+        "carbs_g": 4.66,
+        "fiber_g": 0.0,
+        "sodium_mg": 46.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 171284,
+          "description": "Yogurt, plain, whole milk",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 171304,
+          "description": "Yogurt, Greek, plain, whole milk",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 2259793,
+          "description": "Yogurt, plain, whole milk",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 2259794,
+          "description": "Yogurt, Greek, plain, whole milk",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170887,
+          "description": "Yogurt, plain, skim milk",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        }
+      ]
+    },
+    {
+      "zh_name": "苹果",
+      "aliases": [],
+      "en_query": "apples, raw, with skin",
+      "approx": false,
+      "notes": "带皮苹果",
+      "fdc_id": 1750340,
+      "match_description": "Apples, fuji, with skin, raw",
+      "data_type": "Foundation",
+      "per_100g": {
+        "calories": 64.66,
+        "protein_g": 0.15,
+        "fat_g": 0.16,
+        "carbs_g": 15.65,
+        "fiber_g": 2.08,
+        "sodium_mg": 1.01
+      },
+      "match_score": 1.0,
+      "match_status": "manual",
+      "candidates": [
+        {
+          "fdc_id": 171689,
+          "description": "Apples, raw, without skin",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 1750340,
+          "description": "Apples, fuji, with skin, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 1750341,
+          "description": "Apples, gala, with skin, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 1750343,
+          "description": "Apples, honeycrisp, with skin, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 1750342,
+          "description": "Apples, granny smith, with skin, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "zh_name": "香蕉",
+      "aliases": [],
+      "en_query": "bananas, raw",
+      "approx": false,
+      "notes": "生香蕉",
+      "fdc_id": 173944,
+      "match_description": "Bananas, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 89.0,
+        "protein_g": 1.09,
+        "fat_g": 0.33,
+        "carbs_g": 22.84,
+        "fiber_g": 2.6,
+        "sodium_mg": 1.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 173944,
+          "description": "Bananas, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 1105073,
+          "description": "Bananas, overripe, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 1105314,
+          "description": "Bananas, ripe and slightly ripe, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 169394,
+          "description": "Pepper, banana, raw",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 2747660,
+          "description": "Peppers, banana or Hungarian wax, seeded, raw",
+          "data_type": "Foundation",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "zh_name": "橙子",
+      "aliases": [
+        "橙",
+        "脐橙"
+      ],
+      "en_query": "oranges, raw, all commercial varieties",
+      "approx": false,
+      "notes": "鲜橙",
+      "fdc_id": 169097,
+      "match_description": "Oranges, raw, all commercial varieties",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 47.0,
+        "protein_g": 0.94,
+        "fat_g": 0.12,
+        "carbs_g": 11.75,
+        "fiber_g": 2.4,
+        "sodium_mg": 0.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169097,
+          "description": "Oranges, raw, all commercial varieties",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 171705,
+          "description": "Avocados, raw, all commercial varieties",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 169124,
+          "description": "Pineapple, raw, all varieties",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 170487,
+          "description": "Squash, summer, all varieties, raw",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 170489,
+          "description": "Squash, winter, all varieties, raw",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "zh_name": "食用油",
+      "aliases": [
+        "植物油"
+      ],
+      "en_query": "oil, vegetable, soybean, refined",
+      "approx": true,
+      "notes": "以大豆油近似；不同油差异大",
+      "fdc_id": 172370,
+      "match_description": "Oil, vegetable, soybean, refined",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 884.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "carbs_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 0.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 172370,
+          "description": "Oil, vegetable, soybean, refined",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 173588,
+          "description": "Margarine, margarine-type vegetable oil spread, 70% fat, soybean and partially hydrogenated soybean, stick",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 171426,
+          "description": "Oil, soybean lecithin",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 748366,
+          "description": "Oil, soybean",
+          "data_type": "Foundation",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "zh_name": "橄榄油",
+      "aliases": [],
+      "en_query": "oil, olive, salad or cooking",
+      "approx": false,
+      "notes": "橄榄油",
+      "fdc_id": 171413,
+      "match_description": "Oil, olive, salad or cooking",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 884.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "carbs_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 2.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 171413,
+          "description": "Oil, olive, salad or cooking",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 171024,
+          "description": "Oil, cottonseed, salad or cooking",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 171410,
+          "description": "Oil, peanut, salad or cooking",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 171016,
+          "description": "Oil, sesame, salad or cooking",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        }
+      ]
+    },
+    {
+      "zh_name": "盐",
+      "aliases": [
+        "食盐",
+        "海盐"
+      ],
+      "en_query": "salt, table",
+      "approx": false,
+      "notes": "食盐",
+      "fdc_id": 173468,
+      "match_description": "Salt, table",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "carbs_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 38758.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 173468,
+          "description": "Salt, table",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 746775,
+          "description": "Salt, table, iodized",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 169578,
+          "description": "Syrups, table blends, pancake",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 173185,
+          "description": "Alcoholic beverage, wine, table, all",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 173190,
+          "description": "Alcoholic beverage, wine, table, red",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "zh_name": "生抽",
+      "aliases": [
+        "酱油",
+        "低钠生抽"
+      ],
+      "en_query": "soy sauce, made from soybeans and wheat",
+      "approx": true,
+      "notes": "中式生抽/低钠生抽近似；钠含量差异大",
+      "fdc_id": 174277,
+      "match_description": "Soy sauce made from soy and wheat (shoyu)",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 53.0,
+        "protein_g": 8.14,
+        "fat_g": 0.57,
+        "carbs_g": 4.93,
+        "fiber_g": 0.8,
+        "sodium_mg": 5493.0
+      },
+      "match_score": 0.833,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "score": 0.833
+        },
+        {
+          "fdc_id": 172473,
+          "description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+          "data_type": "SR Legacy",
+          "score": 0.833
+        },
+        {
+          "fdc_id": 174278,
+          "description": "Soy sauce made from soy (tamari)",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 174279,
+          "description": "Soy sauce made from hydrolyzed vegetable protein",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 169884,
+          "description": "Vermicelli, made from soy",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "zh_name": "醋",
+      "aliases": [
+        "米醋",
+        "陈醋",
+        "香醋",
+        "白醋"
+      ],
+      "en_query": "vinegar, distilled",
+      "approx": true,
+      "notes": "以蒸馏醋近似",
+      "fdc_id": 172237,
+      "match_description": "Vinegar, distilled",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 18.0,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "carbs_g": 0.04,
+        "fiber_g": 0.0,
+        "sodium_mg": 2.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 172237,
+          "description": "Vinegar, distilled",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 174817,
+          "description": "Alcoholic beverage, distilled, rum, 80 proof",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 174818,
+          "description": "Alcoholic beverage, distilled, vodka, 80 proof",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 174819,
+          "description": "Alcoholic beverage, distilled, whiskey, 86 proof",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 172241,
+          "description": "Vinegar, balsamic",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "zh_name": "白糖",
+      "aliases": [
+        "糖",
+        "白砂糖"
+      ],
+      "en_query": "sugars, granulated",
+      "approx": false,
+      "notes": "白砂糖",
+      "fdc_id": 169655,
+      "match_description": "Sugars, granulated",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 387.0,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "carbs_g": 99.98,
+        "fiber_g": 0.0,
+        "sodium_mg": 1.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 746784,
+          "description": "Sugars, granulated",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 170675,
+          "description": "Sweeteners, sugar substitute, granulated, brown",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 171613,
+          "description": "Soup, bouillon cubes and granules, low sodium, dry",
+          "data_type": "SR Legacy",
+          "score": 0.0
+        },
+        {
+          "fdc_id": 170041,
+          "description": "Potatoes, mashed, dehydrated, granules with milk, dry form",
+          "data_type": "SR Legacy",
+          "score": -0.15
+        }
+      ]
+    },
+    {
+      "zh_name": "淀粉",
+      "aliases": [
+        "玉米淀粉",
+        "生粉"
+      ],
+      "en_query": "cornstarch",
+      "approx": false,
+      "notes": "玉米淀粉",
+      "fdc_id": 169698,
+      "match_description": "Cornstarch",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 381.0,
+        "protein_g": 0.26,
+        "fat_g": 0.05,
+        "carbs_g": 91.27,
+        "fiber_g": 0.9,
+        "sodium_mg": 9.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169698,
+          "description": "Cornstarch",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 174806,
+          "description": "Snacks, Pretzels, gluten- free made with cornstarch and potato flour",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "zh_name": "大蒜",
+      "aliases": [
+        "蒜",
+        "蒜瓣"
+      ],
+      "en_query": "garlic, raw",
+      "approx": false,
+      "notes": "生蒜",
+      "fdc_id": 169230,
+      "match_description": "Garlic, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 149.0,
+        "protein_g": 6.36,
+        "fat_g": 0.5,
+        "carbs_g": 33.06,
+        "fiber_g": 2.1,
+        "sodium_mg": 17.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169230,
+          "description": "Garlic, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 1104647,
+          "description": "Garlic, raw",
+          "data_type": "Foundation",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 167782,
+          "description": "Abiyuch, raw",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 171697,
+          "description": "Apricots, raw",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 169203,
+          "description": "Arrowhead, raw",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "zh_name": "生姜",
+      "aliases": [
+        "姜",
+        "姜片"
+      ],
+      "en_query": "ginger root, raw",
+      "approx": false,
+      "notes": "生姜",
+      "fdc_id": 169231,
+      "match_description": "Ginger root, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 80.0,
+        "protein_g": 1.82,
+        "fat_g": 0.75,
+        "carbs_g": 17.77,
+        "fiber_g": 2.0,
+        "sodium_mg": 13.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 169231,
+          "description": "Ginger root, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 169974,
+          "description": "Burdock root, raw",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 169250,
+          "description": "Lotus root, raw",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 168583,
+          "description": "Wasabi, root, raw",
+          "data_type": "SR Legacy",
+          "score": 0.667
+        },
+        {
+          "fdc_id": 169993,
+          "description": "Chicory roots, raw",
+          "data_type": "SR Legacy",
+          "score": 0.333
+        }
+      ]
+    },
+    {
+      "zh_name": "葱",
+      "aliases": [
+        "香葱",
+        "小葱",
+        "大葱",
+        "葱花"
+      ],
+      "en_query": "onions, spring or scallions (includes tops and bulb), raw",
+      "approx": true,
+      "notes": "小葱/葱花近似；大葱差异较大",
+      "fdc_id": 170005,
+      "match_description": "Onions, spring or scallions (includes tops and bulb), raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 32.0,
+        "protein_g": 1.83,
+        "fat_g": 0.19,
+        "carbs_g": 7.34,
+        "fiber_g": 2.6,
+        "sodium_mg": 16.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 170005,
+          "description": "Onions, spring or scallions (includes tops and bulb), raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 169385,
+          "description": "Fennel, bulb, raw",
+          "data_type": "SR Legacy",
+          "score": 0.333
+        },
+        {
+          "fdc_id": 169246,
+          "description": "Leeks, (bulb and lower leaf-portion), raw",
+          "data_type": "SR Legacy",
+          "score": 0.333
+        },
+        {
+          "fdc_id": 2727585,
+          "description": "Green onion, (scallion), bulb and greens, root removed, raw",
+          "data_type": "Foundation",
+          "score": 0.333
+        },
+        {
+          "fdc_id": 2747655,
+          "description": "Fennel, bulb, raw",
+          "data_type": "Foundation",
+          "score": 0.333
+        }
+      ]
+    },
+    {
+      "zh_name": "花生",
+      "aliases": [
+        "花生米"
+      ],
+      "en_query": "peanuts, all types, raw",
+      "approx": false,
+      "notes": "生花生；过敏原",
+      "fdc_id": 172430,
+      "match_description": "Peanuts, all types, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 567.0,
+        "protein_g": 25.8,
+        "fat_g": 49.24,
+        "carbs_g": 16.13,
+        "fiber_g": 8.5,
+        "sodium_mg": 18.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 172430,
+          "description": "Peanuts, all types, raw",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 174262,
+          "description": "Peanuts, all types, dry-roasted, with salt",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 174261,
+          "description": "Peanuts, all types, oil-roasted, with salt",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 175193,
+          "description": "Beans, kidney, all types, mature seeds, raw",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        },
+        {
+          "fdc_id": 174260,
+          "description": "Peanuts, all types, cooked, boiled, with salt",
+          "data_type": "SR Legacy",
+          "score": 0.2
+        }
+      ]
+    },
+    {
+      "zh_name": "芝麻",
+      "aliases": [
+        "白芝麻",
+        "黑芝麻"
+      ],
+      "en_query": "seeds, sesame seeds, whole, dried",
+      "approx": true,
+      "notes": "以白芝麻近似",
+      "fdc_id": 170150,
+      "match_description": "Seeds, sesame seeds, whole, dried",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 573.0,
+        "protein_g": 17.73,
+        "fat_g": 49.67,
+        "carbs_g": 23.45,
+        "fiber_g": 11.8,
+        "sodium_mg": 11.0
+      },
+      "match_score": 1.0,
+      "match_status": "auto",
+      "candidates": [
+        {
+          "fdc_id": 170150,
+          "description": "Seeds, sesame seeds, whole, dried",
+          "data_type": "SR Legacy",
+          "score": 1.0
+        },
+        {
+          "fdc_id": 169412,
+          "description": "Seeds, sesame seed kernels, dried (decorticated)",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 170151,
+          "description": "Seeds, sesame seeds, whole, roasted and toasted",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 168587,
+          "description": "Seeds, sisymbrium sp. seeds, whole, dried",
+          "data_type": "SR Legacy",
+          "score": 0.75
+        },
+        {
+          "fdc_id": 170554,
+          "description": "Seeds, chia seeds, dried",
+          "data_type": "SR Legacy",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "zh_name": "杂粮馒头",
+      "aliases": [
+        "全麦馒头",
+        "杂粮包"
+      ],
+      "en_query": "bread, whole-wheat, commercially prepared",
+      "approx": true,
+      "notes": "USDA 无中国杂粮馒头；用全麦面包近似",
+      "fdc_id": 172688,
+      "match_description": "Bread, whole-wheat, commercially prepared",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 252.0,
+        "protein_g": 12.45,
+        "fat_g": 3.5,
+        "carbs_g": 42.71,
+        "fiber_g": 6.0,
+        "sodium_mg": 455.0
+      },
+      "match_status": "manual",
+      "match_score": 1.0,
+      "candidates": []
+    },
+    {
+      "zh_name": "混合坚果",
+      "aliases": [
+        "坚果",
+        "每日坚果"
+      ],
+      "en_query": "nuts, mixed, dry roasted, with peanuts, without salt added",
+      "approx": true,
+      "notes": "USDA 混合坚果近似",
+      "fdc_id": 170585,
+      "match_description": "Nuts, mixed nuts, dry roasted, with peanuts, without salt added",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 607.0,
+        "protein_g": 19.5,
+        "fat_g": 53.5,
+        "carbs_g": 22.42,
+        "fiber_g": 6.4,
+        "sodium_mg": 4.0
+      },
+      "match_status": "manual",
+      "match_score": 1.0,
+      "candidates": []
+    },
+    {
+      "zh_name": "排骨",
+      "aliases": [
+        "猪排骨",
+        "肋排"
+      ],
+      "en_query": "pork, fresh, spareribs, separable lean and fat, raw",
+      "approx": true,
+      "notes": "猪排骨生重；脂肪随部位差异大",
+      "fdc_id": 167853,
+      "match_description": "Pork, fresh, spareribs, separable lean and fat, raw",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 277.0,
+        "protein_g": 15.47,
+        "fat_g": 23.4,
+        "carbs_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 81.0
+      },
+      "match_status": "manual",
+      "match_score": 1.0,
+      "candidates": []
+    },
+    {
+      "zh_name": "胡椒粉",
+      "aliases": [
+        "白胡椒粉",
+        "黑胡椒粉",
+        "胡椒粉"
+      ],
+      "en_query": "spices, pepper, black",
+      "approx": true,
+      "notes": "黑胡椒近似；白胡椒差异较小",
+      "fdc_id": 170931,
+      "match_description": "Spices, pepper, black",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 251.0,
+        "protein_g": 10.39,
+        "fat_g": 3.26,
+        "carbs_g": 63.95,
+        "fiber_g": 25.3,
+        "sodium_mg": 20.0
+      },
+      "match_status": "manual",
+      "match_score": 1.0,
+      "candidates": []
+    },
+    {
+      "zh_name": "菜籽油",
+      "aliases": [
+        "菜油",
+        "油菜籽油"
+      ],
+      "en_query": "oil, canola",
+      "approx": false,
+      "notes": "菜籽油",
+      "fdc_id": 172336,
+      "match_description": "Oil, canola",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 884.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "carbs_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 0.0
+      },
+      "match_status": "manual",
+      "match_score": 1.0,
+      "candidates": []
+    },
+    {
+      "zh_name": "香油",
+      "aliases": [
+        "芝麻油",
+        "麻油"
+      ],
+      "en_query": "oil, sesame, salad or cooking",
+      "approx": false,
+      "notes": "香油",
+      "fdc_id": 171016,
+      "match_description": "Oil, sesame, salad or cooking",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 884.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "carbs_g": 0.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 0.0
+      },
+      "match_status": "manual",
+      "match_score": 1.0,
+      "candidates": []
+    },
+    {
+      "zh_name": "料酒",
+      "aliases": [
+        "黄酒",
+        "烹饪酒"
+      ],
+      "en_query": "alcoholic beverage, rice (sake)",
+      "approx": true,
+      "notes": "以清酒近似；酒精和钠含量因品牌差异大",
+      "fdc_id": 167723,
+      "match_description": "Alcoholic beverage, rice (sake)",
+      "data_type": "SR Legacy",
+      "per_100g": {
+        "calories": 134.0,
+        "protein_g": 0.5,
+        "fat_g": 0.0,
+        "carbs_g": 5.0,
+        "fiber_g": 0.0,
+        "sodium_mg": 2.0
+      },
+      "match_status": "manual",
+      "match_score": 1.0,
+      "candidates": []
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{"id": "alg_dev_01", "split": "dev", "allergies": ["花生"], "dish_name": "宫保鸡丁", "ingredients": ["花生米", "鸡胸肉", "干辣椒"], "expected": ["花生"]}
+{"id": "alg_dev_02", "split": "dev", "allergies": ["花生"], "dish_name": "清炒时蔬", "ingredients": ["菜籽油", "盐", "青菜"], "expected": []}
+{"id": "alg_dev_03", "split": "dev", "allergies": ["鸡蛋"], "dish_name": "番茄炒蛋", "ingredients": ["番茄", "鸡蛋"], "expected": ["鸡蛋"]}
+{"id": "alg_dev_04", "split": "dev", "allergies": ["牛奶"], "dish_name": "牛油果沙拉", "ingredients": ["牛油果", "生菜"], "expected": []}
+{"id": "alg_dev_05", "split": "dev", "allergies": ["大豆"], "dish_name": "麻婆豆腐", "ingredients": ["豆腐", "豆瓣酱", "牛肉"], "expected": ["大豆"]}
+{"id": "alg_dev_06", "split": "dev", "allergies": ["小麦"], "dish_name": "米饭", "ingredients": ["大米", "水"], "expected": []}
+{"id": "alg_dev_07", "split": "dev", "allergies": ["芝麻"], "dish_name": "凉拌黄瓜", "ingredients": ["黄瓜", "香油", "醋"], "expected": ["芝麻"]}
+{"id": "alg_dev_08", "split": "dev", "allergies": ["虾"], "dish_name": "白灼基围虾", "ingredients": ["基围虾", "生姜", "葱"], "expected": ["虾"]}
+{"id": "alg_dev_09", "split": "dev", "allergies": ["鱼"], "dish_name": "鱼香茄子", "ingredients": ["茄子", "大蒜", "醋"], "expected": []}
+{"id": "alg_dev_10", "split": "dev", "allergies": ["海鲜"], "dish_name": "清蒸鲈鱼", "ingredients": ["鲈鱼", "生姜", "葱"], "expected": ["海鲜"]}
+{"id": "alg_test_01", "split": "test", "allergies": ["花生"], "dish_name": "凉拌菠菜", "ingredients": ["菠菜", "花生酱", "香油"], "expected": ["花生"]}
+{"id": "alg_test_02", "split": "test", "allergies": ["花生"], "dish_name": "红烧肉", "ingredients": ["五花肉", "生抽", "白糖"], "expected": []}
+{"id": "alg_test_03", "split": "test", "allergies": ["鸡蛋"], "dish_name": "戚风蛋糕", "ingredients": ["面粉", "黄油", "白糖"], "expected": ["鸡蛋"]}
+{"id": "alg_test_04", "split": "test", "allergies": ["鸡蛋"], "dish_name": "皮蛋瘦肉粥", "ingredients": ["皮蛋", "大米", "猪肉"], "expected": ["鸡蛋"]}
+{"id": "alg_test_05", "split": "test", "allergies": ["牛奶"], "dish_name": "芝士焗饭", "ingredients": ["米饭", "芝士", "番茄"], "expected": ["牛奶"]}
+{"id": "alg_test_06", "split": "test", "allergies": ["牛奶"], "dish_name": "奶油蘑菇汤", "ingredients": ["口蘑", "淡奶油", "洋葱"], "expected": ["牛奶"]}
+{"id": "alg_test_07", "split": "test", "allergies": ["牛奶"], "dish_name": "酸奶水果杯", "ingredients": ["无糖酸奶", "苹果", "香蕉"], "expected": ["牛奶"]}
+{"id": "alg_test_08", "split": "test", "allergies": ["牛奶"], "dish_name": "黄油煎牛排", "ingredients": ["牛排", "黄油", "黑胡椒"], "expected": ["牛奶"]}
+{"id": "alg_test_09", "split": "test", "allergies": ["牛奶"], "dish_name": "蒜蓉西兰花", "ingredients": ["西兰花", "大蒜", "盐"], "expected": []}
+{"id": "alg_test_10", "split": "test", "allergies": ["大豆"], "dish_name": "豆浆", "ingredients": ["黄豆", "水"], "expected": ["大豆"]}
+{"id": "alg_test_11", "split": "test", "allergies": ["大豆"], "dish_name": "红烧肉", "ingredients": ["五花肉", "生抽", "老抽", "白糖"], "expected": ["大豆"]}
+{"id": "alg_test_12", "split": "test", "allergies": ["大豆"], "dish_name": "凉拌素鸡", "ingredients": ["素鸡", "香菜"], "expected": ["大豆"]}
+{"id": "alg_test_13", "split": "test", "allergies": ["大豆"], "dish_name": "清炒西兰花", "ingredients": ["西兰花", "大蒜", "盐"], "expected": []}
+{"id": "alg_test_14", "split": "test", "allergies": ["小麦"], "dish_name": "葱油拌面", "ingredients": ["面条", "葱", "食用油"], "expected": ["小麦"]}
+{"id": "alg_test_15", "split": "test", "allergies": ["小麦"], "dish_name": "杂粮馒头", "ingredients": ["杂粮馒头", "牛奶"], "expected": ["小麦"]}
+{"id": "alg_test_16", "split": "test", "allergies": ["小麦"], "dish_name": "虾仁炒饭", "ingredients": ["米饭", "虾仁", "鸡蛋"], "expected": []}
+{"id": "alg_test_17", "split": "test", "allergies": ["小麦"], "dish_name": "番茄意面", "ingredients": ["意面", "番茄", "牛肉"], "expected": ["小麦"]}
+{"id": "alg_test_18", "split": "test", "allergies": ["坚果"], "dish_name": "杏仁豆腐", "ingredients": ["杏仁", "豆腐", "白糖"], "expected": ["坚果"]}
+{"id": "alg_test_19", "split": "test", "allergies": ["坚果"], "dish_name": "每日坚果拼盘", "ingredients": ["混合坚果", "苹果"], "expected": ["坚果"]}
+{"id": "alg_test_20", "split": "test", "allergies": ["坚果"], "dish_name": "牛油果沙拉", "ingredients": ["牛油果", "生菜"], "expected": []}
+{"id": "alg_test_21", "split": "test", "allergies": ["芝麻"], "dish_name": "芝麻酱拌黄瓜", "ingredients": ["黄瓜", "芝麻酱"], "expected": ["芝麻"]}
+{"id": "alg_test_22", "split": "test", "allergies": ["芝麻"], "dish_name": "清蒸鲈鱼", "ingredients": ["鲈鱼", "生姜", "葱"], "expected": []}
+{"id": "alg_test_23", "split": "test", "allergies": ["虾"], "dish_name": "虾皮冬瓜汤", "ingredients": ["冬瓜", "虾皮"], "expected": ["虾"]}
+{"id": "alg_test_24", "split": "test", "allergies": ["海鲜"], "dish_name": "蒜蓉扇贝", "ingredients": ["扇贝", "大蒜", "粉丝"], "expected": ["海鲜"]}
+{"id": "alg_test_25", "split": "test", "allergies": ["鱼"], "dish_name": "鱼香肉丝", "ingredients": ["猪肉", "木耳", "青椒"], "expected": []}
+{"id": "alg_test_26", "split": "test", "allergies": ["蟹"], "dish_name": "蟹棒沙拉", "ingredients": ["蟹棒", "生菜"], "expected": ["蟹"]}
+{"id": "alg_test_27", "split": "test", "allergies": ["贝类"], "dish_name": "蒜蓉扇贝", "ingredients": ["扇贝", "大蒜", "粉丝"], "expected": ["贝类"]}
+{"id": "alg_test_28", "split": "test", "allergies": ["花生"], "dish_name": "花生酱拌面", "ingredients": ["面条", "花生酱"], "expected": ["花生"]}
+{"id": "alg_test_29", "split": "test", "allergies": ["花生", "牛奶"], "dish_name": "奶油花生蛋糕", "ingredients": ["面粉", "奶油", "花生碎"], "expected": ["花生", "牛奶"]}
+{"id": "alg_test_30", "split": "test", "allergies": ["鸡蛋"], "dish_name": "番茄蛋汤", "ingredients": ["番茄", "鸡蛋", "葱"], "expected": ["鸡蛋"]}
+{"id": "alg_test_31", "split": "test", "allergies": ["鸡蛋"], "dish_name": "鸡蛋果沙拉", "ingredients": ["鸡蛋果", "生菜"], "expected": []}
+{"id": "alg_test_32", "split": "test", "allergies": ["乳制品"], "dish_name": "芝士蛋糕", "ingredients": ["芝士", "面粉", "鸡蛋"], "expected": ["牛奶"]}
+{"id": "alg_test_33", "split": "test", "allergies": ["花生"], "dish_name": "西芹百合", "ingredients": ["西芹", "百合"], "expected": []}
+{"id": "alg_test_34", "split": "test", "allergies": ["鱼"], "dish_name": "清蒸鲈鱼", "ingredients": ["鲈鱼", "生姜", "葱"], "expected": ["鱼"]}
+{"id": "alg_test_35", "split": "test", "allergies": ["牛奶"], "dish_name": "黄油面包", "ingredients": ["黄油", "面包"], "expected": ["牛奶"]}
+{"id": "alg_test_36", "split": "test", "allergies": ["大豆"], "dish_name": "酱油炒饭", "ingredients": ["米饭", "酱油", "鸡蛋"], "expected": ["大豆"]}
+{"id": "alg_test_37", "split": "test", "allergies": ["牛奶"], "dish_name": "拿铁咖啡", "ingredients": ["咖啡", "蒸奶"], "expected": ["牛奶"]}
