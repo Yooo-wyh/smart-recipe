@@ -18,6 +18,10 @@ const QUICK_PLANNED = [
   "豆腐", "香菇", "苹果", "酸奶", "排骨", "胡萝卜",
 ];
 
+const QUICK_PANTRY = [
+  "大米", "面粉", "面条", "小米", "燕麦片", "鸡蛋", "牛奶", "苹果", "香蕉",
+];
+
 const LOADING_TIPS = [
   "分析家庭成员营养目标…",
   "汇总冰箱与计划购买食材…",
@@ -32,6 +36,7 @@ const state = {
   currentFamilyId: null,
   ingredients: [],
   planned_ingredients: [],
+  pantry_ingredients: [],
   result: null,
   history: [],
   editingFamilyId: null,
@@ -130,10 +135,13 @@ document.addEventListener("DOMContentLoaded", function () {
   activateTab(state.activeTab);
   loadIngredients();
   loadPlanned();
+  loadPantry();
   renderQuickIngredients();
   renderQuickPlanned();
+  renderQuickPantry();
   renderIngredients();
   renderPlanned();
+  renderPantry();
   init();
 });
 
@@ -437,6 +445,94 @@ function removePlanned(index) {
   state.planned_ingredients.splice(index, 1);
   savePlanned();
   renderPlanned();
+}
+
+/* ---------- 家中常备食材 ---------- */
+
+function loadPantry() {
+  try {
+    const raw = localStorage.getItem("sr_pantry");
+    if (raw === null) {
+      state.pantry_ingredients = QUICK_PANTRY.map(function (name) {
+        return { name: name, amount: "适量" };
+      });
+      savePantry();
+      return;
+    }
+    const parsed = JSON.parse(raw || "[]");
+    if (Array.isArray(parsed)) {
+      state.pantry_ingredients = parsed
+        .filter((item) => item && typeof item.name === "string" && item.name.trim())
+        .slice(0, 50)
+        .map((item) => ({ name: item.name.trim().slice(0, 40), amount: String(item.amount || "").slice(0, 30) }));
+    }
+  } catch (error) {
+    state.pantry_ingredients = [];
+  }
+}
+
+function savePantry() {
+  try {
+    localStorage.setItem("sr_pantry", JSON.stringify(state.pantry_ingredients));
+  } catch (error) {
+    /* 忽略配额异常 */
+  }
+}
+
+function renderPantry() {
+  const box = document.getElementById("pantryList");
+  if (!box) return;
+  box.innerHTML = state.pantry_ingredients
+    .map(function (item, index) {
+      return (
+        '<span class="ingredient-tag pantry">' +
+        esc(item.name) +
+        (item.amount ? '<span class="amount">' + esc(item.amount) + "</span>" : "") +
+        '<button class="tag-remove" type="button" data-pantry-index="' + index + '" aria-label="移除 ' + esc(item.name) + '">✕</button>' +
+        "</span>"
+      );
+    })
+    .join("");
+  document.getElementById("pantryCount").textContent = state.pantry_ingredients.length + " 项";
+  renderQuickPantry();
+}
+
+function renderQuickPantry() {
+  const box = document.getElementById("quickPantry");
+  if (!box) return;
+  const names = state.pantry_ingredients.map((item) => item.name);
+  box.innerHTML = QUICK_PANTRY.map(function (name) {
+    const added = names.indexOf(name) !== -1;
+    return '<button type="button" class="chip' + (added ? " added" : "") + '" data-pantry-name="' + esc(name) + '">' + esc(name) + "</button>";
+  }).join("");
+}
+
+function addPantry(name, amount) {
+  const cleanName = String(name || "").trim().slice(0, 40);
+  if (!cleanName) {
+    toast("请先填写家中常备食材名称。", "error", 2400);
+    return false;
+  }
+  const cleanAmount = String(amount || "").trim().slice(0, 30) || "适量";
+  const existing = state.pantry_ingredients.find((item) => item.name === cleanName);
+  if (existing) {
+    existing.amount = cleanAmount;
+  } else {
+    if (state.pantry_ingredients.length >= 50) {
+      toast("家中常备最多 50 种食材。", "error", 2400);
+      return false;
+    }
+    state.pantry_ingredients.push({ name: cleanName, amount: cleanAmount });
+  }
+  savePantry();
+  renderPantry();
+  return true;
+}
+
+function removePantry(index) {
+  state.pantry_ingredients.splice(index, 1);
+  savePantry();
+  renderPantry();
 }
 
 /* ---------- 模态框 ---------- */
@@ -778,6 +874,7 @@ async function generateRecipe() {
     family_id: state.currentFamilyId,
     ingredients: state.ingredients,
     planned_ingredients: state.planned_ingredients,
+    pantry_ingredients: state.pantry_ingredients,
     options: {
       meals_per_day: Number(document.getElementById("optMeals").value),
       budget_yuan: Number(document.getElementById("optBudget").value) || 0,
@@ -1415,6 +1512,41 @@ function bindEvents() {
       removePlanned(existingIndex);
     } else {
       addPlanned(name, "");
+    }
+  });
+
+  document.getElementById("btnAddPantry").addEventListener("click", function () {
+    const nameInput = document.getElementById("inputPantryName");
+    const amountInput = document.getElementById("inputPantryAmount");
+    if (addPantry(nameInput.value, amountInput.value)) {
+      nameInput.value = "";
+      amountInput.value = "";
+      nameInput.focus();
+    }
+  });
+  ["inputPantryName", "inputPantryAmount"].forEach(function (id) {
+    document.getElementById(id).addEventListener("keydown", function (event) {
+      if (event.key === "Enter") {
+        event.preventDefault();
+        document.getElementById("btnAddPantry").click();
+      }
+    });
+  });
+
+  document.getElementById("pantryList").addEventListener("click", function (event) {
+    const button = event.target.closest(".tag-remove");
+    if (button) removePantry(Number(button.dataset.pantryIndex));
+  });
+
+  document.getElementById("quickPantry").addEventListener("click", function (event) {
+    const chip = event.target.closest(".chip");
+    if (!chip) return;
+    const name = chip.dataset.pantryName;
+    const existingIndex = state.pantry_ingredients.findIndex(function (item) { return item.name === name; });
+    if (existingIndex !== -1) {
+      removePantry(existingIndex);
+    } else {
+      addPantry(name, "");
     }
   });
 

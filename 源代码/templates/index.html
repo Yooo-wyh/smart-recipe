@@ -74,8 +74,25 @@
           <input id="inputParsePlanned" class="input" type="text" maxlength="500" placeholder="一句话录入：1条鲈鱼、500g西兰花" autocomplete="off">
           <button id="btnParsePlanned" class="btn ghost" type="button">智能识别</button>
         </div>
-        <p class="field-hint">今日菜谱只会使用：冰箱现有 + 计划购买 + 常见调料</p>
+        <p class="field-hint">今日菜谱只会使用：冰箱现有 + 计划购买 + 家中常备 + 常见调料</p>
         <div id="quickPlanned" class="quick-chips"></div>
+      </section>
+
+      <section class="card panel">
+        <div class="panel-head">
+          <h2>家中常备食材</h2>
+          <span id="pantryCount" class="count-pill">0 项</span>
+        </div>
+        <div id="pantryList" class="tag-list"></div>
+        <div class="ingredient-form">
+          <label class="sr-only" for="inputPantryName">家中常备食材名称</label>
+          <input id="inputPantryName" class="input" type="text" maxlength="40" placeholder="如大米" autocomplete="off">
+          <label class="sr-only" for="inputPantryAmount">家中常备食材用量</label>
+          <input id="inputPantryAmount" class="input amount" type="text" maxlength="30" placeholder="用量" autocomplete="off">
+          <button id="btnAddPantry" class="btn soft" type="button">添加</button>
+        </div>
+        <p class="field-hint">家中常备默认可用，不计入计划购买；可增删常用主食、蛋奶与水果</p>
+        <div id="quickPantry" class="quick-chips"></div>
       </section>
 
       <section class="card panel">

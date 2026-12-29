@@ -16,9 +16,11 @@
 | `walkthrough_summary.json` | 5 人 × 5 任务形成性走查与快速问卷汇总（任务用时、提示次数、各题均分、反馈） | `python scripts/build_walkthrough_summary.py`（读取 `期中材料/走查记录表.csv` 与 `走查可用性问卷.csv`） |
 | `demo_plan_detail.json` | 演示引擎 20 条样本逐条明细 | 同上 |
 | `test_run_log.txt` | pytest、flake8、compileall、离线评测、稳定性检查与提交前检查输出 | 2026-12-30 本地运行 |
-| `llm_eval_summary.json` | 2026-12-30 当前版本 DeepSeek-V4.1-Flash 20 条真实复测汇总（15 真实调用、5 降级、严格不合格 6、严格合格率 60.0%；9 条有效方案 JSON 首次合法率 100%、约束满足率 55.6%、耗时达标率 55.6%、平均能量偏差 27.3%、钠偏差 65.6%） | `python scripts/evaluate.py --n 20 --out results/llm_eval_summary.json --detail results/llm_eval_detail.json` |
+| `llm_eval_summary.json` | 2026-12-30 提示词 v1.3 + DeepSeek-V4.1-Flash 20 条真实复测汇总（15 真实调用、5 降级、严格不合格 6、严格合格率 60.0%；9 条有效方案 JSON 首次合法率 100%、约束满足率 55.6%、耗时达标率 55.6%、平均能量偏差 27.3%、钠偏差 65.6%） | `python scripts/evaluate.py --n 20 --out results/llm_eval_summary.json --detail results/llm_eval_detail.json` |
 | `llm_eval_detail.json` | 2026-12-30 真实复测 20 条逐条明细（复核字段、餐次耗时、过敏原警告、USDA 对比；含严格拒绝与降级标记） | 同上 |
-| `llm_eval_run.log` | 真实复测运行日志（20 次请求耗时中位数 161.9 秒、平均 285.9 秒、最长 759.7 秒；含 request_id、严格白名单拒绝与降级原因） | 同上（重定向标准输出，已转为 UTF-8） |
+| `llm_eval_run.log` | 真实复测运行日志（v1.3 20 次请求耗时中位数 161.9 秒、平均 285.9 秒、最长 759.7 秒；含 request_id、严格白名单拒绝与降级原因） | 同上（重定向标准输出，UTF-8） |
+| `llm_eval_v14_n5_summary.json` / `_detail.json` / `_run.log` | 2026-12-30 提示词 v1.4 + 家中常备白名单 5 条试跑汇总、逐条明细（含 model、prompt_version、constraint_retry_reasons、llm_calls、request_elapsed_ms）与日志：4 条真实调用全部严格合格、约束满足/耗时达标率 100%、平均能量偏差 6.9%、钠偏差 69.7%，1 条超时降级 | `python scripts/evaluate.py --n 5 --out results/llm_eval_v14_n5_summary.json --detail results/llm_eval_v14_n5_detail.json` |
+| `archive_v13/` | v1.3 的 20 条原始汇总/明细/日志备份（与主结果相同） | 复制自 `llm_eval_summary.json` 等 |
 | `historical_llm_eval.json` | 2026-12-13 DeepSeek-V4.1-Flash 20 条评测的文档记录汇总（原始逐条文件未随包，仅作历史背景） | 根据 `期中材料/课程设计.md` 6.5 与 `期中材料/需求分析.md` 5.8 转录 |
 
 复现命令：

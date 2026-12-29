@@ -450,6 +450,9 @@ def test_seasoning_detection_does_not_swallow_vegetables():
         assert is_seasoning(name) is True, name
     for name in ["食盐", "海盐", "白砂糖", "细砂糖", "胡椒", "葱姜蒜"]:
         assert is_seasoning(name) is True, name
+    for name in ["姜、蒜", "姜蒜", "葱/姜/蒜", "蒜末、姜片", "葱和姜"]:
+        assert is_seasoning(name) is True, name
+    assert is_seasoning("姜、牛肉") is False
 
 
 def test_shopping_includes_leafy_vegetable():
@@ -477,6 +480,45 @@ def test_shopping_includes_leafy_vegetable():
     assert "油麦菜" in names
     assert "大蒜" not in names
     assert "油麦菜" in result["out_of_list_ingredients"]
+
+
+def test_pantry_ingredients_are_allowed_and_not_in_shopping():
+    """家中常备食材可进入白名单，但不进入计划购买清单。"""
+    family = {
+        "name": "测试家庭",
+        "members": [
+            {"name": "甲", "age": 30, "gender": "male", "height_cm": 175, "weight_kg": 70,
+             "activity": "moderate", "allergies": [], "dislikes": [], "conditions": [], "taste": "不限"}
+        ],
+        "preferences": {},
+    }
+    raw = _single_meal_raw([
+        {
+            "name": "米饭配蛋",
+            "ingredients": [
+                {"name": "大米", "amount": "100 g"},
+                {"name": "鸡蛋", "amount": "1 个"},
+                {"name": "番茄", "amount": "1 个"},
+            ],
+            "steps": ["蒸煮"],
+            "nutrition": {"calories": 300},
+            "cooking_time_min": 15,
+            "tips": "",
+        }
+    ])
+    result = normalize_plan(
+        raw,
+        family,
+        [],
+        {"meals_per_day": 1},
+        planned_ingredients=[{"name": "番茄", "amount": "2 个"}],
+        pantry_ingredients=[{"name": "大米", "amount": "适量"}, {"name": "鸡蛋", "amount": "适量"}],
+    )
+    assert "大米" not in result["out_of_list_ingredients"]
+    assert "鸡蛋" not in result["out_of_list_ingredients"]
+    shopping_names = [item["name"] for item in result["shopping_list"]]
+    assert "番茄" in shopping_names
+    assert "大米" not in shopping_names and "鸡蛋" not in shopping_names
 
 
 def test_generate_echoes_request_options(client):

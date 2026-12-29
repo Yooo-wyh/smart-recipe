@@ -43,6 +43,18 @@ PLANNED_SETS = [
     [],
 ]
 
+PANTRY_SET = [
+    {"name": "大米", "amount": "适量"},
+    {"name": "面粉", "amount": "适量"},
+    {"name": "面条", "amount": "适量"},
+    {"name": "小米", "amount": "适量"},
+    {"name": "燕麦片", "amount": "适量"},
+    {"name": "鸡蛋", "amount": "适量"},
+    {"name": "牛奶", "amount": "适量"},
+    {"name": "苹果", "amount": "适量"},
+    {"name": "香蕉", "amount": "适量"},
+]
+
 MEAL_CHOICES = [3, 2, 3, 4, 3]
 MINUTE_CHOICES = [45, 30, 60, 40, 50]
 BUDGET_CHOICES = [120, 100, 150, 80, 200]
@@ -56,6 +68,7 @@ def build_payloads(family_id, n):
                 "family_id": family_id,
                 "ingredients": FRIDGE_SETS[index % len(FRIDGE_SETS)],
                 "planned_ingredients": PLANNED_SETS[index % len(PLANNED_SETS)],
+                "pantry_ingredients": PANTRY_SET,
                 "options": {
                     "meals_per_day": MEAL_CHOICES[index % len(MEAL_CHOICES)],
                     "budget_yuan": BUDGET_CHOICES[index % len(BUDGET_CHOICES)],
@@ -235,7 +248,9 @@ def main():
     for index, payload in enumerate(build_payloads(family_id, args.n), start=1):
         if args.demo:
             payload["force_demo"] = True
+        request_started = time.time()
         response = client.post("/api/generate", json=payload)
+        request_elapsed_ms = int((time.time() - request_started) * 1000)
         data = response.get_json()
         if not data or not data.get("ok"):
             error = (data or {}).get("error") or {}
@@ -252,13 +267,27 @@ def main():
                 details.append(
                     {
                         "index": index,
+                        "status": "strict_reject",
                         "demo": False,
                         "strict_reject": True,
+                        "requested_meals": payload["options"]["meals_per_day"],
+                        "max_minutes": payload["options"]["max_minutes"],
+                        "elapsed_ms": request_elapsed_ms,
                         "error": error,
                     }
                 )
                 print("[{}/{}] 严格不合格：{}".format(index, args.n, error.get("message")))
             else:
+                details.append(
+                    {
+                        "index": index,
+                        "status": "request_failed",
+                        "demo": False,
+                        "strict_reject": False,
+                        "elapsed_ms": request_elapsed_ms,
+                        "error": error,
+                    }
+                )
                 print("[{}/{}] 请求失败：{}".format(index, args.n, error or "未知错误"))
             if not args.demo:
                 time.sleep(3)
@@ -290,9 +319,16 @@ def main():
         details.append(
             {
                 "index": index,
+                "status": "demo" if meta.get("demo") else "ok",
                 "demo": bool(meta.get("demo")),
                 "json_first_pass": bool(meta.get("json_first_pass")),
                 "constraint_retry": bool(meta.get("constraint_retry")),
+                "constraint_retry_reasons": meta.get("constraint_retry_reasons") or [],
+                "model": meta.get("model"),
+                "prompt_version": meta.get("prompt_version"),
+                "request_elapsed_ms": request_elapsed_ms,
+                "meta_elapsed_ms": meta.get("elapsed_ms"),
+                "llm_calls": meta.get("llm_calls") or [],
                 "checks": checks,
                 "out_of_list": result.get("out_of_list_ingredients") or [],
                 "requested_meals": meta.get("requested_meals"),

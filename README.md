@@ -1,6 +1,6 @@
 # 家庭智能食谱生成器
 
-面向中国家庭的智能食谱生成 Demo：录入家庭成员的年龄、身高、体重与饮食限制，结合冰箱现有食材与计划购买食材，通过硅基流动接口调用 DeepSeek-V4.1-Flash 生成一日三餐、营养分析、过敏原提示与分类购物清单。
+面向中国家庭的智能食谱生成 Demo：录入家庭成员的年龄、身高、体重与饮食限制，结合冰箱现有食材、计划购买食材与家中常备食材，通过硅基流动接口调用 DeepSeek-V4.1-Flash 生成一日三餐、营养分析、过敏原提示与分类购物清单。
 
 项目同时实现了可单独评测的 NLP 处理链路：食材文本归一化与结构化抽取、中文别名规范、USDA 食物成分检索排序（编辑距离 + 字符 n-gram TF-IDF）、过敏原同义词组检测、任务范围分类，以及基于固定评测集的离线对照评测与图表。
 
@@ -14,7 +14,8 @@
 - 过敏原复核：同义词组扩展（牛奶→芝士/黄油/奶油，大豆→豆腐/豆浆/生抽）+ 固定搭配屏蔽（鱼香茄子、牛油果、鸡蛋果），输出命中词与证据
 - 范围分类：入口识别疾病用药、极端节食、非烹饪任务、违法有害四类拒答请求（忽略空格/标点干扰）
 - 智能生成：DeepSeek-V4.1-Flash 结构化 JSON 输出，后端校验、重试、过敏原复核
-- 严格白名单：除调料外，菜品只能使用冰箱现有 + 计划购买食材；两次仍出现清单外食材则拒绝返回方案
+- 严格白名单：除调料外，菜品只能使用冰箱现有 + 计划购买 + 家中常备食材；两次仍出现清单外食材则拒绝返回方案
+- 家中常备食材：前端默认预置大米、面粉、面条、小米、燕麦片、鸡蛋、牛奶、苹果、香蕉（可增删），默认可用且不计入计划购买清单
 - 流式输出：`/api/generate/stream` 通过 SSE 推送模型 token、阶段状态与心跳，前端实时预览并支持取消生成
 - 生成后复核：餐数、单餐耗时、忌口、过敏原、能量与白名单；首次违规自动回传模型修正一次
 - 结果展示：三餐菜品、步骤、营养、全家摄入对比、购物清单，并回显本次预算与时限
@@ -85,7 +86,7 @@ smart-recipe/
 ├── templates/index.html
 ├── static/css/style.css
 ├── static/js/app.js
-├── tests/                     # 66 项 pytest（含 test_nlp.py）
+├── tests/                     # 67 项 pytest（含 test_nlp.py）
 ├── scripts/
 │   ├── eval_nlp.py            # 离线 NLP 组件评测（基线 vs 改进后）
 │   ├── check_stability.py     # 两次独立复跑的指标/错例/预测一致性检查
@@ -125,6 +126,7 @@ smart-recipe/
 {
   "family_id": 1,
   "ingredients": [{"name": "番茄", "amount": "3 个"}, {"name": "鸡蛋", "amount": "6 个"}],
+  "pantry_ingredients": [{"name": "大米", "amount": "适量"}],
   "options": {"meals_per_day": 3, "budget_yuan": 100, "max_minutes": 40, "extra": "清淡少盐"},
   "force_demo": false
 }
@@ -138,7 +140,7 @@ pytest -q
 flake8 app.py config.py backend scripts tests
 ```
 
-测试使用临时 SQLite 与演示模式，不消耗 API 额度；当前共 66 项。最近一次运行记录见 `results/test_run_log.txt`。
+测试使用临时 SQLite 与演示模式，不消耗 API 额度；当前共 67 项。最近一次运行记录见 `results/test_run_log.txt`。
 
 提交包自检：
 
@@ -168,7 +170,7 @@ python scripts/generate_figures.py
 $env:EVAL_API_KEY="你的硅基流动Key"; python scripts/evaluate.py --n 20 --out results/llm_eval_summary.json --detail results/llm_eval_detail.json
 ```
 
-2026-12-30 已用有效 Key 完成 20 条复测：15 条真实调用（9 条有效方案、6 条因两次使用清单外食材被严格白名单拒绝）、5 条超时/网络降级；9 条有效方案 JSON 首次合法率 100%、单餐耗时达标率 55.6%、平均能量偏差 27.3%、钠偏差 65.6%，逐条明细与日志见 `results/llm_eval_detail.json`、`results/llm_eval_run.log`。
+2026-12-30 已用有效 Key 完成提示词 v1.3 的 20 条复测：15 条真实调用（9 条有效方案、6 条因两次使用清单外食材被严格白名单拒绝）、5 条超时/网络降级；9 条有效方案 JSON 首次合法率 100%、单餐耗时达标率 55.6%、平均能量偏差 27.3%、钠偏差 65.6%，逐条明细与日志见 `results/llm_eval_detail.json`、`results/llm_eval_run.log`。加入“家中常备食材”白名单与提示词 v1.4 后先完成 5 条试跑（`results/llm_eval_v14_n5_summary.json`）：4 条真实调用全部严格合格、约束满足/耗时达标率 100%、平均能量偏差 6.9%，1 条超时降级；v1.4 20 条完整复测待外部接口恢复后复跑。
 
 ## 日志与重试
 

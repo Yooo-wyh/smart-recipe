@@ -1522,6 +1522,25 @@ textarea:focus-visible,
   background: rgba(47, 100, 148, 0.22);
 }
 
+.ingredient-tag.pantry {
+  background: var(--green-soft);
+  border-color: #cfe6da;
+  color: #255f45;
+}
+
+.ingredient-tag.pantry .amount {
+  color: #4a7a63;
+}
+
+.ingredient-tag.pantry .tag-remove {
+  background: rgba(47, 125, 91, 0.10);
+  color: #255f45;
+}
+
+.ingredient-tag.pantry .tag-remove:hover {
+  background: rgba(47, 125, 91, 0.22);
+}
+
 .modal-foot {
   display: flex;
   align-items: center;

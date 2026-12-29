@@ -32,7 +32,11 @@ def classify_refusal(text, method="full"):
 def scan_payload_texts(payload):
     """收集需要做范围检查的文本：额外要求、食材名与用量。"""
     texts = [((payload.get("options") or {}).get("extra"))]
-    for item in (payload.get("ingredients") or []) + (payload.get("planned_ingredients") or []):
+    for item in (
+        (payload.get("ingredients") or [])
+        + (payload.get("planned_ingredients") or [])
+        + (payload.get("pantry_ingredients") or [])
+    ):
         if isinstance(item, dict):
             texts.append(item.get("name"))
             texts.append(item.get("amount"))

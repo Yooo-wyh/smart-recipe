@@ -171,6 +171,22 @@ def validate_generate_payload(payload):
         if name:
             planned_ingredients.append({"name": name, "amount": amount})
 
+    raw_pantry = payload.get("pantry_ingredients") or []
+    if not isinstance(raw_pantry, list) or len(raw_pantry) > 50:
+        raise ValidationError("家中常备食材必须为数组，且不超过 50 项。")
+    pantry_ingredients = []
+    for item in raw_pantry:
+        if isinstance(item, str):
+            name = _clean_text(item, 40, "家中常备食材名称", required=False)
+            amount = ""
+        elif isinstance(item, dict):
+            name = _clean_text(item.get("name"), 40, "家中常备食材名称", required=False)
+            amount = _clean_text(item.get("amount"), 30, "家中常备食材用量", required=False)
+        else:
+            continue
+        if name:
+            pantry_ingredients.append({"name": name, "amount": amount})
+
     options = payload.get("options") or {}
     if not isinstance(options, dict):
         raise ValidationError("生成选项必须是 JSON 对象。")
@@ -192,6 +208,7 @@ def validate_generate_payload(payload):
         "family_id": family_id,
         "ingredients": ingredients,
         "planned_ingredients": planned_ingredients,
+        "pantry_ingredients": pantry_ingredients,
         "options": {
             "meals_per_day": meals,
             "budget_yuan": int(budget),
@@ -364,6 +381,7 @@ def create_app(overrides=None):
                 payload["ingredients"],
                 payload["options"],
                 planned_ingredients=payload["planned_ingredients"],
+                pantry_ingredients=payload["pantry_ingredients"],
                 force_demo=payload["force_demo"],
                 on_token=on_token,
                 on_status=on_status,
@@ -385,6 +403,7 @@ def create_app(overrides=None):
                     payload["ingredients"],
                     payload["options"],
                     planned_ingredients=payload["planned_ingredients"],
+                    pantry_ingredients=payload["pantry_ingredients"],
                     force_demo=True,
                     on_status=on_status,
                 )
@@ -406,6 +425,7 @@ def create_app(overrides=None):
                 "family_id": family["id"],
                 "ingredients": payload["ingredients"],
                 "planned_ingredients": payload["planned_ingredients"],
+                "pantry_ingredients": payload["pantry_ingredients"],
                 "options": payload["options"],
             },
             result,
