@@ -140,8 +140,8 @@ test,food_matching,fm_test_51,巧克力,null,,True
 test,food_matching,fm_test_52,咖啡,null,,True
 test,food_matching,fm_test_53,杏仁露,null,,True
 test,food_matching,fm_test_54,牛油果,null,,True
-test,food_matching,fm_test_55,鸡蛋果,null,鸡蛋,False
-test,food_matching,fm_test_56,西红柿炒蛋,null,番茄,False
+test,food_matching,fm_test_55,鸡蛋果,null,,True
+test,food_matching,fm_test_56,西红柿炒蛋,null,,True
 test,allergen_detection,alg_test_01,凉拌菠菜,"[""花生""]","[""花生""]",True
 test,allergen_detection,alg_test_02,红烧肉,[],[],True
 test,allergen_detection,alg_test_03,戚风蛋糕,"[""鸡蛋""]","[""鸡蛋""]",True

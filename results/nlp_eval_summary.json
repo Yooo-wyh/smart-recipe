@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 14:10:19",
+  "generated_at": "2026-12-30 02:08:55",
   "evaluation_type": "offline deterministic component evaluation",
   "model_api_called": false,
   "headline_split": "test",
@@ -250,7 +250,7 @@
           "top3_recall_positive": 1.0,
           "mrr_positive": 1.0,
           "negative_cases": 8,
-          "negative_false_accept_rate": 0.25,
+          "negative_false_accept_rate": 0.0,
           "positive_cases": 48,
           "cases": 56
         }
@@ -343,7 +343,7 @@
       }
     }
   },
-  "error_count_test": 7,
+  "error_count_test": 5,
   "metric_definitions": {
     "ingredient_extraction": "按 (食材规范名, 规范化用量) 计 TP/FP/FN；exact_match_rate 为整条样本完全一致比例",
     "food_matching": "top1_accuracy_all 含阴性样本；top3/mrr 仅在正例上计算；阴性样本预测非空计误接受",
@@ -354,28 +354,28 @@
   "performance": {
     "ingredient_extraction_full": {
       "iterations": 200,
-      "total_ms": 5.52,
-      "ms_per_call": 0.0276
+      "total_ms": 5.39,
+      "ms_per_call": 0.027
     },
     "ingredient_extraction_baseline": {
       "iterations": 200,
-      "total_ms": 0.96,
-      "ms_per_call": 0.0048
+      "total_ms": 0.97,
+      "ms_per_call": 0.0049
     },
     "food_matching_full": {
       "iterations": 200,
-      "total_ms": 184.82,
-      "ms_per_call": 0.9241
+      "total_ms": 176.79,
+      "ms_per_call": 0.8839
     },
     "food_matching_baseline": {
       "iterations": 200,
-      "total_ms": 0.27,
+      "total_ms": 0.25,
       "ms_per_call": 0.0013
     },
     "allergen_detection_full": {
       "iterations": 200,
-      "total_ms": 7.21,
-      "ms_per_call": 0.0361
+      "total_ms": 7.97,
+      "ms_per_call": 0.0398
     },
     "allergen_detection_baseline": {
       "iterations": 200,
@@ -384,18 +384,18 @@
     },
     "scope_classification_full": {
       "iterations": 200,
-      "total_ms": 11.2,
-      "ms_per_call": 0.056
+      "total_ms": 10.33,
+      "ms_per_call": 0.0516
     },
     "scope_classification_baseline": {
       "iterations": 200,
-      "total_ms": 0.29,
-      "ms_per_call": 0.0015
+      "total_ms": 0.23,
+      "ms_per_call": 0.0011
     },
     "usda_estimate_dish_full": {
       "iterations": 100,
-      "total_ms": 3.86,
-      "ms_per_call": 0.0386
+      "total_ms": 3.91,
+      "ms_per_call": 0.0391
     }
   }
 }

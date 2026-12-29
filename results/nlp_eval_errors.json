@@ -37,24 +37,6 @@
     ]
   },
   {
-    "component": "food_matching",
-    "id": "fm_test_55",
-    "input": "鸡蛋果",
-    "expected": null,
-    "predicted": "鸡蛋",
-    "score": 0.6667,
-    "method": "edit_fuzzy"
-  },
-  {
-    "component": "food_matching",
-    "id": "fm_test_56",
-    "input": "西红柿炒蛋",
-    "expected": null,
-    "predicted": "番茄",
-    "score": 0.6,
-    "method": "edit_fuzzy"
-  },
-  {
     "component": "allergen_detection",
     "id": "alg_test_37",
     "input": {

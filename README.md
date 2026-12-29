@@ -35,8 +35,7 @@ python app.py
 
 打开 <http://127.0.0.1:5000>。不填 API Key 也能运行：页面右上角显示「演示模式」，点击生成会返回内置示例食谱。
 
-> 若 `python` 命令指向 Windows 应用商店的占位程序（执行时报 9009），请改用 Anaconda 的完整路径，例如
-> `C:\ProgramData\anaconda3\python.exe app.py`，或先打开 Anaconda Prompt 再执行。
+> 若 `python` 命令指向 Windows 应用商店的占位程序（执行时报 9009），请先打开 Anaconda Prompt，或改用本机 Anaconda 环境中的 `python.exe` 完整路径执行。
 
 ### 配置说明（.env）
 
@@ -71,8 +70,8 @@ smart-recipe/
 │   ├── food_composition_usda.json
 │   ├── eval/                  # 5 个离线评测集与标注口径
 │   └── recipe.db              # 首次运行自动生成（不提交）
+├── 标注复评/                  # 独立标注操作指南、空白表与候选清单（待第二标注人填写）
 ├── 期中材料/                  # 期中需求分析、课程设计、人机交互报告、走查记录、图片
-├── 改进要求/                  # 课程提供的评分标准、提交规范与模板
 ├── app.py                     # Flask 入口与 API 路由（运行入口）
 ├── config.py
 ├── backend/
@@ -89,6 +88,9 @@ smart-recipe/
 ├── tests/                     # 66 项 pytest（含 test_nlp.py）
 ├── scripts/
 │   ├── eval_nlp.py            # 离线 NLP 组件评测（基线 vs 改进后）
+│   ├── check_stability.py     # 两次独立复跑的指标/错例/预测一致性检查
+│   ├── prepare_annotation_sheet.py      # 生成独立标注（复评）空白表
+│   ├── compute_annotation_agreement.py  # 计算第二标注一致率与 Cohen's Kappa
 │   ├── evaluate.py            # 20 条生成请求评测
 │   ├── generate_figures.py    # 根据 results/ 生成 13 张图表
 │   ├── build_walkthrough_summary.py  # 从走查 CSV 生成汇总 JSON
@@ -152,18 +154,21 @@ python scripts/check_submission.py
 
 ```bash
 python scripts/eval_nlp.py
+python scripts/check_stability.py
 python scripts/build_walkthrough_summary.py
 python scripts/evaluate.py --demo --n 20 --out results/demo_plan_summary.json --detail results/demo_plan_detail.json
 python scripts/generate_figures.py
 ```
 
-`scripts/eval_nlp.py` 在 `data/eval/` 的 221 条样本（dev 57 / test 164）上输出 5 个 NLP 组件的基线 vs 改进后指标、逐条预测与错例，写入 `results/nlp_eval_summary.json`、`nlp_eval_predictions.csv`、`nlp_eval_errors.json`、`nlp_eval.log`、`performance.json`、`data_version.json`。当前测试集主要结果：食材抽取 F1 0.9801（基线 0.2238）、检索正例 Top-1 1.0000（基线 0.7708，阴性误接受率 0.25 未达标）、过敏原 micro F1 0.9825（基线 0.4500）、范围分类准确率 0.9333（基线 0.7667）、约束字段准确率 1.0000（基线 0.9242）。
+`scripts/eval_nlp.py` 在 `data/eval/` 的 221 条样本（dev 57 / test 164）上输出 5 个 NLP 组件的基线 vs 改进后指标、逐条预测与错例，写入 `results/nlp_eval_summary.json`、`nlp_eval_predictions.csv`、`nlp_eval_errors.json`、`nlp_eval.log`、`performance.json`、`data_version.json`；`scripts/check_stability.py` 连续两次独立复跑并核对指标、错例与预测一致，写入 `results/stability_check.json`。当前测试集主要结果：食材抽取 F1 0.9801（基线 0.2238）、检索正例 Top-1 1.0000 且阴性误接受率 0.00（0/8；基线 Top-1 0.7708，首轮阴性误接受 0.25 已由通用复合词包含边界修复）、过敏原 micro F1 0.9825（基线 0.4500）、范围分类准确率 0.9333（基线 0.7667）、约束字段准确率 1.0000（基线 0.9242）；测试集剩余错例 5 条。
 
 真实模型评测（可选，需要 Key）：
 
 ```powershell
-$env:EVAL_API_KEY="你的硅基流动Key"; python scripts/evaluate.py --n 20
+$env:EVAL_API_KEY="你的硅基流动Key"; python scripts/evaluate.py --n 20 --out results/llm_eval_summary.json --detail results/llm_eval_detail.json
 ```
+
+2026-12-30 已用有效 Key 完成 20 条复测：15 条真实调用（9 条有效方案、6 条因两次使用清单外食材被严格白名单拒绝）、5 条超时/网络降级；9 条有效方案 JSON 首次合法率 100%、单餐耗时达标率 55.6%、平均能量偏差 27.3%、钠偏差 65.6%，逐条明细与日志见 `results/llm_eval_detail.json`、`results/llm_eval_run.log`。
 
 ## 日志与重试
 

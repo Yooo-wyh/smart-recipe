@@ -744,7 +744,11 @@ def main():
     log_text = "\n".join(lines) + "\n"
     (out_dir / "nlp_eval.log").write_text(log_text, encoding="utf-8")
     print(log_text)
-    print("已写入: {}".format(out_dir))
+    try:
+        shown_dir = out_dir.resolve().relative_to(ROOT).as_posix()
+    except ValueError:
+        shown_dir = str(out_dir)
+    print("已写入: {}".format(shown_dir))
 
 
 if __name__ == "__main__":

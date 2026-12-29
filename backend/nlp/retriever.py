@@ -122,6 +122,10 @@ class FoodRetriever:
         for surface, name in self.surfaces:
             if abs(len(surface) - len(query)) > 2:
                 continue
+            # 复合菜名边界：查询里完整包含某个食材/别名（如“鸡蛋果”含“鸡蛋”、
+            # “西红柿炒蛋”含“西红柿”）时，不把它当成该食材的错别字变体。
+            if surface != query and surface in query:
+                continue
             distance = edit_distance(query, surface)
             max_length = max(len(query), len(surface), 1)
             if distance == 0:

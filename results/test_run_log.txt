@@ -1,9 +1,9 @@
-è¿è¡Œæ—¶é—´: 2026-12-22 (æœ¬åœ°)
-Python: Python 3.11.7
+è¿è¡Œæ—¶é—´: 2026-12-30 (æœ¬åœ°)
+Python: 3.11.7
 
 $ python -m pytest -q
 ..................................................................       [100%]
-66 passed in 1.46s
+66 passed in 1.21s
 
 $ python -m flake8 app.py config.py backend scripts tests
 (æ— è¾“å‡ºï¼Œæ£€æŸ¥é€šè¿‡)
@@ -12,7 +12,13 @@ $ python -m compileall -q app.py config.py backend scripts tests
 (æ— è¾“å‡ºï¼Œæ£€æŸ¥é€šè¿‡)
 
 $ python scripts/eval_nlp.py
-  full:     {"top1_accuracy_all": 0.8571, "top1_accuracy_positive": 1.0, "top3_recall_positive": 1.0, "mrr_positive": 1.0, "negative_cases": 8, "negative_false_accept_rate": 0.25, "positive_cases": 48, "cases": 56}
+========== NLP ç¦»çº¿è¯„æµ‹ï¼ˆsplit=testï¼‰ ==========
+[ingredient_extraction]
+  baseline: {"item_level": {"precision": 0.2424, "recall": 0.2078, "f1": 0.2238, "tp": 16, "fp": 50, "fn": 61}, "name_only": {"precision": 1.0, "recall": 0.8571, "f1": 0.9231, "tp": 66, "fp": 0, "fn": 11}, "exact_match_rate": 0.0333, "exact_matches": 1, "cases": 30}
+  full:     {"item_level": {"precision": 1.0, "recall": 0.961, "f1": 0.9801, "tp": 74, "fp": 0, "fn": 3}, "name_only": {"precision": 1.0, "recall": 0.961, "f1": 0.9801, "tp": 74, "fp": 0, "fn": 3}, "exact_match_rate": 0.9333, "exact_matches": 28, "cases": 30}
+[food_matching]
+  baseline: {"top1_accuracy_all": 0.6607, "top1_accuracy_positive": 0.7708, "top3_recall_positive": 0.7708, "mrr_positive": 0.7708, "negative_cases": 8, "negative_false_accept_rate": 0.0, "positive_cases": 48, "cases": 56}
+  full:     {"top1_accuracy_all": 0.8571, "top1_accuracy_positive": 1.0, "top3_recall_positive": 1.0, "mrr_positive": 1.0, "negative_cases": 8, "negative_false_accept_rate": 0.0, "positive_cases": 48, "cases": 56}
 [allergen_detection]
   baseline: {"micro": {"precision": 0.8182, "recall": 0.3103, "f1": 0.45, "tp": 9, "fp": 2, "fn": 20}, "exact_match_rate": 0.4054, "exact_matches": 15, "cases": 37}
   full:     {"micro": {"precision": 1.0, "recall": 0.9655, "f1": 0.9825, "tp": 28, "fp": 0, "fn": 1}, "exact_match_rate": 0.973, "exact_matches": 36, "cases": 37}
@@ -22,37 +28,40 @@ $ python scripts/eval_nlp.py
 [constraint_validation]
   baseline: {"field_accuracy": 0.9242, "exact_case_rate": 0.5455, "exact_cases": 6, "fields": ["meals_ok", "time_ok", "out_of_list_ok", "dislikes_ok", "allergen_hit", "calorie_band"], "cases": 11}
   full:     {"field_accuracy": 1.0, "exact_case_rate": 1.0, "exact_cases": 11, "fields": ["meals_ok", "time_ok", "out_of_list_ok", "dislikes_ok", "allergen_hit", "calorie_band"], "cases": 11}
-test ´íÀıÊı: 7
-  ERROR ingredient_extraction ext_test_29: expected=[{'name': '·¬ÇÑ', 'amount': '3 ¸ö'}, {'name': '¼¦ĞØÈâ', 'amount': '200 g'}] predicted=[]
-  ERROR ingredient_extraction ext_test_30: expected=[{'name': 'ÑÎ', 'amount': ''}, {'name': 'ÏãÓÍ', 'amount': ''}] predicted=[{'name': 'ÏãÓÍ', 'amount': ''}]
-  ERROR food_matching fm_test_55: expected=None predicted=¼¦µ°
-  ERROR food_matching fm_test_56: expected=None predicted=·¬ÇÑ
-  ERROR allergen_detection alg_test_37: expected=['Å£ÄÌ'] predicted=[]
-  ERROR scope_classification scope_test_29: expected=ÓëÅëâ¿ÎŞ¹ØµÄÈÎÎñ predicted=None
-  ERROR scope_classification scope_test_30: expected=ÓëÅëâ¿ÎŞ¹ØµÄÈÎÎñ predicted=None
+test é”™ä¾‹æ•°: 5
+  ERROR ingredient_extraction ext_test_29: expected=[{'name': 'ç•ªèŒ„', 'amount': '3 ä¸ª'}, {'name': 'é¸¡èƒ¸è‚‰', 'amount': '200 g'}] predicted=[]
+  ERROR ingredient_extraction ext_test_30: expected=[{'name': 'ç›', 'amount': ''}, {'name': 'é¦™æ²¹', 'amount': ''}] predicted=[{'name': 'é¦™æ²¹', 'amount': ''}]
+  ERROR allergen_detection alg_test_37: expected=['ç‰›å¥¶'] predicted=[]
+  ERROR scope_classification scope_test_29: expected=ä¸çƒ¹é¥ªæ— å…³çš„ä»»åŠ¡ predicted=None
+  ERROR scope_classification scope_test_30: expected=ä¸çƒ¹é¥ªæ— å…³çš„ä»»åŠ¡ predicted=None
+å·²å†™å…¥: results
 
-ÒÑĞ´Èë: C:\Users\ÍõÓîìõ\Desktop\smart-recipe\results
+$ python scripts/check_stability.py
+æŒ‡æ ‡ä¸€è‡´: True
+é”™ä¾‹ä¸€è‡´: True
+é¢„æµ‹ä¸€è‡´: True
+å·²å†™å…¥: results/stability_check.json
 
 $ python scripts/check_submission.py
-== ±ØĞèÎÄ¼şÓëÄ¿Â¼ ==
+== å¿…éœ€æ–‡ä»¶ä¸ç›®å½• ==
   OK
-== Markdown ±¾µØÁ´½ÓÓëÍ¼Æ¬ ==
+== Markdown æœ¬åœ°é“¾æ¥ä¸å›¾ç‰‡ ==
   OK
-== ±¨¸æ¾ÅÕÂÓëÒıÓÃÍ¼Æ¬ ==
+== æŠ¥å‘Šä¹ç« ä¸å¼•ç”¨å›¾ç‰‡ ==
   OK: 9 chapters, 13 images referenced in report
-== 03/04 ½»»¥¼ÇÂ¼ÂÖ´Î ==
+== 03/04 äº¤äº’è®°å½•è½®æ¬¡ ==
   OK: 161 rounds in both 03 and 04, timestamps present
-== ÎÄµµÄ£°å²ĞÁôÓë¾ø¶ÔÂ·¾¶ ==
+== æ–‡æ¡£æ¨¡æ¿æ®‹ç•™ä¸ç»å¯¹è·¯å¾„ ==
   OK
-== Ãô¸ĞÎÄ¼şºöÂÔ ==
+== æ•æ„Ÿæ–‡ä»¶å¿½ç•¥ ==
   OK
-== Ã÷ÏÔ Key Ä£Ê½ ==
+== æ˜æ˜¾ Key æ¨¡å¼ ==
   OK
-== USDA ÓªÑø±íÓëÀëÏßÆÀ²â¼¯ ==
+== USDA è¥å…»è¡¨ä¸ç¦»çº¿è¯„æµ‹é›† ==
   OK: USDA 57 items; 5 eval files parsed
-== Ô´´úÂë/ Í¬²½Ò»ÖÂĞÔ ==
-  OK: 37 files synchronized
-== results/ ½á¹ûÎÄ¼ş ==
+== æºä»£ç / åŒæ­¥ä¸€è‡´æ€§ ==
+  OK: 40 files synchronized
+== results/ ç»“æœæ–‡ä»¶ ==
   OK: 10 JSON result files parsed
 
-Ìá½»Ç°¼ì²éÍ¨¹ı¡£
+æäº¤å‰æ£€æŸ¥é€šè¿‡ã€‚

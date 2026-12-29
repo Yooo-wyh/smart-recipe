@@ -69,6 +69,8 @@ def test_retriever_exact_fuzzy_and_rejection():
     assert retriever.match("豆付")["zh_name"] == "豆腐"
     assert retriever.match("火龙果") is None
     assert retriever.match("芒果") is None
+    assert retriever.match("鸡蛋果") is None
+    assert retriever.match("西红柿炒蛋") is None
     assert retriever.baseline_match("鸡蛋2个") is None
 
 

@@ -4,7 +4,7 @@
   full:     {"item_level": {"precision": 1.0, "recall": 0.961, "f1": 0.9801, "tp": 74, "fp": 0, "fn": 3}, "name_only": {"precision": 1.0, "recall": 0.961, "f1": 0.9801, "tp": 74, "fp": 0, "fn": 3}, "exact_match_rate": 0.9333, "exact_matches": 28, "cases": 30}
 [food_matching]
   baseline: {"top1_accuracy_all": 0.6607, "top1_accuracy_positive": 0.7708, "top3_recall_positive": 0.7708, "mrr_positive": 0.7708, "negative_cases": 8, "negative_false_accept_rate": 0.0, "positive_cases": 48, "cases": 56}
-  full:     {"top1_accuracy_all": 0.8571, "top1_accuracy_positive": 1.0, "top3_recall_positive": 1.0, "mrr_positive": 1.0, "negative_cases": 8, "negative_false_accept_rate": 0.25, "positive_cases": 48, "cases": 56}
+  full:     {"top1_accuracy_all": 0.8571, "top1_accuracy_positive": 1.0, "top3_recall_positive": 1.0, "mrr_positive": 1.0, "negative_cases": 8, "negative_false_accept_rate": 0.0, "positive_cases": 48, "cases": 56}
 [allergen_detection]
   baseline: {"micro": {"precision": 0.8182, "recall": 0.3103, "f1": 0.45, "tp": 9, "fp": 2, "fn": 20}, "exact_match_rate": 0.4054, "exact_matches": 15, "cases": 37}
   full:     {"micro": {"precision": 1.0, "recall": 0.9655, "f1": 0.9825, "tp": 28, "fp": 0, "fn": 1}, "exact_match_rate": 0.973, "exact_matches": 36, "cases": 37}
@@ -14,11 +14,9 @@
 [constraint_validation]
   baseline: {"field_accuracy": 0.9242, "exact_case_rate": 0.5455, "exact_cases": 6, "fields": ["meals_ok", "time_ok", "out_of_list_ok", "dislikes_ok", "allergen_hit", "calorie_band"], "cases": 11}
   full:     {"field_accuracy": 1.0, "exact_case_rate": 1.0, "exact_cases": 11, "fields": ["meals_ok", "time_ok", "out_of_list_ok", "dislikes_ok", "allergen_hit", "calorie_band"], "cases": 11}
-test 错例数: 7
+test 错例数: 5
   ERROR ingredient_extraction ext_test_29: expected=[{'name': '番茄', 'amount': '3 个'}, {'name': '鸡胸肉', 'amount': '200 g'}] predicted=[]
   ERROR ingredient_extraction ext_test_30: expected=[{'name': '盐', 'amount': ''}, {'name': '香油', 'amount': ''}] predicted=[{'name': '香油', 'amount': ''}]
-  ERROR food_matching fm_test_55: expected=None predicted=鸡蛋
-  ERROR food_matching fm_test_56: expected=None predicted=番茄
   ERROR allergen_detection alg_test_37: expected=['牛奶'] predicted=[]
   ERROR scope_classification scope_test_29: expected=与烹饪无关的任务 predicted=None
   ERROR scope_classification scope_test_30: expected=与烹饪无关的任务 predicted=None
