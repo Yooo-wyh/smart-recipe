@@ -1,0 +1,82 @@
+[2026-12-30 14:51:07,423] INFO in app: GET /api/families -> 200 1ms request_id=4aa6b0f34a44
+[2026-12-30 14:53:40,871] INFO in app: POST /api/generate -> 200 153446ms request_id=a5c76f7cbec5
+[2026-12-30 14:56:20,303] INFO in app: POST /api/generate -> 200 156430ms request_id=ae93c146d87d
+[2026-12-30 14:58:17,847] INFO in app: POST /api/generate -> 200 114543ms request_id=906d08dcbabe
+[2026-12-30 15:01:09,372] INFO in app: POST /api/generate -> 200 168522ms request_id=bb8582b5abf3
+[2026-12-30 15:03:46,888] INFO in app: POST /api/generate -> 200 154514ms request_id=cc02a1cc5ff5
+[2026-12-30 15:13:51,391] WARNING in app: LLM call failed, falling back to demo request_id=3b8cfd2a5184: 大模型响应超时，请稍后重试或减少生成餐数。
+[2026-12-30 15:13:51,407] INFO in app: POST /api/generate -> 200 601517ms request_id=3b8cfd2a5184
+[2026-12-30 15:23:55,494] WARNING in app: LLM call failed, falling back to demo request_id=557acd69d7f6: 大模型响应超时，请稍后重试或减少生成餐数。
+[2026-12-30 15:23:55,510] INFO in app: POST /api/generate -> 200 601101ms request_id=557acd69d7f6
+[2026-12-30 15:28:15,516] INFO in app: POST /api/generate -> 200 257004ms request_id=e09c8f74c95e
+[2026-12-30 15:38:19,717] WARNING in app: LLM call failed, falling back to demo request_id=701397b5c5ce: 大模型响应超时，请稍后重试或减少生成餐数。
+[2026-12-30 15:38:19,736] INFO in app: POST /api/generate -> 200 601218ms request_id=701397b5c5ce
+[2026-12-30 15:40:20,470] INFO in app: POST /api/generate -> 200 117732ms request_id=8dd0be2f4682
+[2026-12-30 15:42:18,775] INFO in app: POST /api/generate -> 200 115304ms request_id=fb24de79d124
+[2026-12-30 15:52:22,872] WARNING in app: LLM call failed, falling back to demo request_id=eb033dc1f8dc: 大模型响应超时，请稍后重试或减少生成餐数。
+[2026-12-30 15:52:22,887] INFO in app: POST /api/generate -> 200 601110ms request_id=eb033dc1f8dc
+[2026-12-30 15:55:27,698] INFO in app: POST /api/generate -> 200 181809ms request_id=63d4e9b4672e
+[2026-12-30 16:05:31,738] WARNING in app: LLM call failed, falling back to demo request_id=d4709a9294ae: 大模型响应超时，请稍后重试或减少生成餐数。
+[2026-12-30 16:05:31,754] INFO in app: POST /api/generate -> 200 601054ms request_id=d4709a9294ae
+[2026-12-30 16:08:31,635] INFO in app: POST /api/generate -> 200 176879ms request_id=476bfb85cbb7
+[2026-12-30 16:10:46,972] INFO in app: POST /api/generate -> 200 132335ms request_id=fd757d9c42f3
+[2026-12-30 16:13:09,003] INFO in app: POST /api/generate -> 200 139030ms request_id=fb463aa2ff3d
+[2026-12-30 16:15:47,199] INFO in app: POST /api/generate -> 200 155194ms request_id=a4618d897772
+[2026-12-30 16:18:21,647] INFO in app: POST /api/generate -> 200 151445ms request_id=4cc367d6e12a
+[2026-12-30 16:21:00,147] INFO in app: POST /api/generate -> 200 155499ms request_id=85112028c3da
+[1/20] 首次合法 | 餐数 3 | 过敏提示 3 | 能量比 0.824 | 钠比 0.348
+[2/20] 首次合法 | 餐数 2 | 过敏提示 3 | 能量比 0.816 | 钠比 0.328
+[3/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.952 | 钠比 0.334
+[4/20] 首次合法 | 餐数 4 | 过敏提示 3 | 能量比 0.896 | 钠比 0.438
+[5/20] 首次合法 | 餐数 3 | 过敏提示 1 | 能量比 1.001 | 钠比 0.128
+[6/20] 演示 | 餐数 3 | 过敏提示 0 | 能量比 0.95 | 钠比 0.815
+[7/20] 演示 | 餐数 2 | 过敏提示 0 | 能量比 0.897 | 钠比 0.74
+[8/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.972 | 钠比 0.505
+[9/20] 演示 | 餐数 4 | 过敏提示 0 | 能量比 0.95 | 钠比 0.787
+[10/20] 首次合法 | 餐数 3 | 过敏提示 1 | 能量比 0.886 | 钠比 0.358
+[11/20] 首次合法 | 餐数 3 | 过敏提示 3 | 能量比 0.861 | 钠比 0.457
+[12/20] 演示 | 餐数 2 | 过敏提示 0 | 能量比 0.897 | 钠比 0.74
+[13/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 1.05 | 钠比 0.3
+[14/20] 演示 | 餐数 4 | 过敏提示 0 | 能量比 0.95 | 钠比 0.787
+[15/20] 首次合法 | 餐数 3 | 过敏提示 3 | 能量比 0.913 | 钠比 0.39
+[16/20] 首次合法 | 餐数 3 | 过敏提示 1 | 能量比 0.914 | 钠比 0.255
+[17/20] 首次合法 | 餐数 2 | 过敏提示 2 | 能量比 0.894 | 钠比 0.647
+[18/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.951 | 钠比 0.247
+[19/20] 首次合法 | 餐数 4 | 过敏提示 2 | 能量比 0.983 | 钠比 0.407
+[20/20] 首次合法 | 餐数 3 | 过敏提示 3 | 能量比 0.982 | 钠比 0.237
+
+========== 评测汇总 ==========
+样本总数: 20
+真实调用: 15
+降级演示: 5
+严格不合格: 0
+严格合格率: 100.0
+JSON首次合法率: 100.0
+约束修正重试: 1
+过敏原关键词命中率: 0.0
+约束满足率: 100.0
+餐数达标率: 100.0
+耗时达标率: 100.0
+清单外合规率: 100.0
+忌口合规率: 100.0
+平均能量偏差: 8.0
+平均钠偏差: 64.1
+能量样本数: 15
+演示样本数: 5
+演示约束满足率: 0.0
+演示餐数达标率: 100.0
+演示耗时达标率: 0.0
+演示清单外合规率: 0.0
+演示忌口合规率: 100.0
+演示平均能量偏差: 7.1
+演示平均钠偏差: 22.6
+USDA可用样本: 15
+USDA部分估算样本: 7
+USDA近似用量样本: 15
+USDA未匹配食材数: 0
+模型vsUSDA能量偏差(全部): 5.3
+模型vsUSDA能量偏差(非部分): 4.9
+USDA非部分样本: 8
+USDA能量样本数: 15
+已写入 results/llm_eval_v14_run2_summary.json
+已写入明细 results/llm_eval_v14_run2_detail.json

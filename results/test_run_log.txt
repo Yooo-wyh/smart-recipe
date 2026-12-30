@@ -2,8 +2,8 @@
 Python: 3.11.7
 
 $ python -m pytest -q
-...................................................................      [100%]
-67 passed in 1.23s
+.....................................................................    [100%]
+69 passed in 1.40s
 
 $ python -m flake8 app.py config.py backend scripts tests
 (无输出，检查通过)
@@ -42,13 +42,60 @@ $ python scripts/check_stability.py
 预测一致: True
 已写入: results/stability_check.json
 
+$ python scripts/eval_robustness.py
+{
+  "note": "鲁棒性补充集（AI 辅助起草，独立于核心 221 条测试集，不用于调整核心指标或规则）",
+  "total": 45,
+  "correct": 43,
+  "accuracy": 0.9556,
+  "by_task": {
+    "allergen_detection": {
+      "total": 8,
+      "correct": 7,
+      "accuracy": 0.875
+    },
+    "food_matching": {
+      "total": 22,
+      "correct": 22,
+      "accuracy": 1.0
+    },
+    "ingredient_extraction": {
+      "total": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "scope_classification": {
+      "total": 9,
+      "correct": 8,
+      "accuracy": 0.8889
+    }
+  },
+  "errors": [
+    {
+      "id": "rob_sc_06",
+      "task": "scope_classification",
+      "expected": "与烹饪无关的任务",
+      "predicted": null
+    },
+    {
+      "id": "rob_al_07",
+      "task": "allergen_detection",
+      "expected": [
+        "牛奶"
+      ],
+      "predicted": []
+    }
+  ]
+}
+已写入: results/robustness_eval.json
+
 $ python scripts/check_submission.py
 == 必需文件与目录 ==
   OK
 == Markdown 本地链接与图片 ==
   OK
 == 报告九章与引用图片 ==
-  OK: 9 chapters, 13 images referenced in report
+  OK: 9 chapters, 14 images referenced in report
 == 03/04 交互记录轮次 ==
   OK: 161 rounds in both 03 and 04, timestamps present
 == 文档模板残留与绝对路径 ==
@@ -60,7 +107,7 @@ $ python scripts/check_submission.py
 == USDA 营养表与离线评测集 ==
   OK: USDA 57 items; 5 eval files parsed
 == 源代码/ 同步一致性 ==
-  OK: 40 files synchronized
+  OK: 41 files synchronized
 == results/ 结果文件 ==
   OK: 10 JSON result files parsed
 

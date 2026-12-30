@@ -21,6 +21,8 @@
 | `llm_eval_run.log` | 真实复测运行日志（v1.4 20 次请求耗时中位数 146.8 秒、平均 178.9 秒、最长 601.1 秒；含 request_id 与 1 次超时降级原因） | 同上（重定向标准输出，UTF-8） |
 | `llm_eval_v14_n5_summary.json` / `_detail.json` / `_run.log` | 2026-12-30 提示词 v1.4 + 家中常备白名单 5 条试跑（已被 20 条主结果取代，保留作过程证据）：4 条真实调用全部严格合格、约束满足/耗时达标率 100%、平均能量偏差 6.9%、钠偏差 69.7%，1 条超时降级 | `python scripts/evaluate.py --n 5 --out results/llm_eval_v14_n5_summary.json --detail results/llm_eval_v14_n5_detail.json` |
 | `archive_v13/` | 提示词 v1.3 的 20 条对照原始汇总/明细/日志（15 条真实调用、5 条降级、严格合格率 60.0%、耗时达标率 55.6%、能量偏差 27.3%） | 2026-12-30 复测时备份 |
+| `llm_eval_v14_run2_summary.json` / `_detail.json` / `_run.log` | 2026-12-30 同配置第二次 20 条重复验证：15 条真实调用全部有效、5 条 600 秒超时降级；严格合格率/约束满足率/耗时达标率 100%、能量偏差 8.0%、钠偏差 64.1%、模型 vs USDA 5.3% | `python scripts/evaluate.py --n 20 --out results/llm_eval_v14_run2_summary.json --detail results/llm_eval_v14_run2_detail.json` |
+| `robustness_eval.json` | 独立鲁棒性补充集 45 条评测结果（43/45 正确；2 条错例） | `python scripts/eval_robustness.py` |
 | `historical_llm_eval.json` | 2026-12-13 DeepSeek-V4.1-Flash 20 条评测的文档记录汇总（原始逐条文件未随包，仅作历史背景） | 根据 `期中材料/课程设计.md` 6.5 与 `期中材料/需求分析.md` 5.8 转录 |
 
 复现命令：

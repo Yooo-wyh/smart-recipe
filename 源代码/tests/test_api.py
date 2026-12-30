@@ -7,7 +7,9 @@ import app as app_module
 from app import create_app
 from backend.nutrition import family_targets
 from backend.recipe_service import (
+    PROMPT_VERSION,
     RecipeConstraintError,
+    build_messages,
     generate_plan,
     is_seasoning,
     normalize_plan,
@@ -519,6 +521,61 @@ def test_pantry_ingredients_are_allowed_and_not_in_shopping():
     shopping_names = [item["name"] for item in result["shopping_list"]]
     assert "番茄" in shopping_names
     assert "大米" not in shopping_names and "鸡蛋" not in shopping_names
+
+
+def test_prompt_v14_includes_pantry_and_time_rules():
+    """提示词 v1.4 应包含家中常备清单、单餐时间预算与每餐能量规则。"""
+    assert PROMPT_VERSION == "v1.4"
+    family = {
+        "name": "测试家庭",
+        "members": [
+            {"name": "甲", "age": 30, "gender": "male", "height_cm": 175, "weight_kg": 70,
+             "activity": "moderate", "allergies": [], "dislikes": [], "conditions": [], "taste": "不限"}
+        ],
+        "preferences": {},
+    }
+    messages = build_messages(
+        family,
+        [{"name": "番茄", "amount": "2 个"}],
+        [{"name": "鸡胸肉", "amount": "300 g"}],
+        {"meals_per_day": 3, "max_minutes": 30, "budget_yuan": 100, "extra": ""},
+        {"total": {"calories": 1800, "sodium_mg": 1800}},
+        pantry_ingredients=[{"name": "大米", "amount": "适量"}],
+    )
+    system_prompt = messages[0]["content"]
+    user_prompt = messages[1]["content"]
+    assert "家中常备" in system_prompt
+    assert "单餐最长耗时" in system_prompt
+    assert "cooking_time_min" in system_prompt
+    assert "家中常备食材" in user_prompt and "大米" in user_prompt
+
+
+def test_pantry_payload_validation_and_demo_generation(client):
+    """pantry_ingredients 需做数组/长度校验，合法时可用于演示生成。"""
+    family_id = client.get("/api/families").get_json()["data"][0]["id"]
+    bad = client.post(
+        "/api/generate",
+        json={"family_id": family_id, "pantry_ingredients": "大米", "options": {"meals_per_day": 3}},
+    )
+    assert bad.status_code == 400
+    too_many = [{"name": "食材{}".format(i), "amount": "适量"} for i in range(51)]
+    bad2 = client.post(
+        "/api/generate",
+        json={"family_id": family_id, "pantry_ingredients": too_many, "options": {"meals_per_day": 3}},
+    )
+    assert bad2.status_code == 400
+    good = client.post(
+        "/api/generate",
+        json={
+            "family_id": family_id,
+            "ingredients": [{"name": "番茄", "amount": "2 个"}],
+            "pantry_ingredients": [{"name": "大米", "amount": "适量"}],
+            "options": {"meals_per_day": 3},
+            "force_demo": True,
+        },
+    )
+    assert good.status_code == 200
+    assert good.get_json()["ok"] is True
 
 
 def test_generate_echoes_request_options(client):

@@ -1,0 +1,44 @@
+{
+  "note": "鲁棒性补充集（AI 辅助起草，独立于核心 221 条测试集，不用于调整核心指标或规则）",
+  "total": 45,
+  "correct": 43,
+  "accuracy": 0.9556,
+  "by_task": {
+    "allergen_detection": {
+      "total": 8,
+      "correct": 7,
+      "accuracy": 0.875
+    },
+    "food_matching": {
+      "total": 22,
+      "correct": 22,
+      "accuracy": 1.0
+    },
+    "ingredient_extraction": {
+      "total": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "scope_classification": {
+      "total": 9,
+      "correct": 8,
+      "accuracy": 0.8889
+    }
+  },
+  "errors": [
+    {
+      "id": "rob_sc_06",
+      "task": "scope_classification",
+      "expected": "与烹饪无关的任务",
+      "predicted": null
+    },
+    {
+      "id": "rob_al_07",
+      "task": "allergen_detection",
+      "expected": [
+        "牛奶"
+      ],
+      "predicted": []
+    }
+  ]
+}

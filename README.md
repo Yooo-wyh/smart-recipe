@@ -65,7 +65,7 @@ smart-recipe/
 ├── 09_诚信声明.md
 ├── 源代码/                    # 按提交规范同步的源代码归档副本（与根目录一致，见 _manifest.json）
 ├── results/                   # 离线评测指标、逐条预测、错例、性能、走查汇总、日志、测试记录
-├── figures/                   # 13 张评测/走查图表 + figures/screenshots/ 12 张界面截图
+├── figures/                   # 14 张评测/走查图表 + figures/screenshots/ 14 张界面截图
 ├── data/
 │   ├── food_mapping_zh_en.csv
 │   ├── food_composition_usda.json
@@ -86,14 +86,15 @@ smart-recipe/
 ├── templates/index.html
 ├── static/css/style.css
 ├── static/js/app.js
-├── tests/                     # 67 项 pytest（含 test_nlp.py）
+├── tests/                     # 69 项 pytest（含 test_nlp.py）
 ├── scripts/
 │   ├── eval_nlp.py            # 离线 NLP 组件评测（基线 vs 改进后）
 │   ├── check_stability.py     # 两次独立复跑的指标/错例/预测一致性检查
 │   ├── prepare_annotation_sheet.py      # 生成独立标注（复评）空白表
 │   ├── compute_annotation_agreement.py  # 计算第二标注一致率与 Cohen's Kappa
 │   ├── evaluate.py            # 20 条生成请求评测
-│   ├── generate_figures.py    # 根据 results/ 生成 13 张图表
+│   ├── generate_figures.py    # 根据 results/ 生成 14 张图表（含 fig_14 真实模型复测图）
+│   ├── eval_robustness.py     # 独立鲁棒性补充集 45 条评测
 │   ├── build_walkthrough_summary.py  # 从走查 CSV 生成汇总 JSON
 │   ├── build_usda_food_table.py
 │   ├── build_interaction_exports.py
@@ -140,7 +141,7 @@ pytest -q
 flake8 app.py config.py backend scripts tests
 ```
 
-测试使用临时 SQLite 与演示模式，不消耗 API 额度；当前共 67 项。最近一次运行记录见 `results/test_run_log.txt`。
+测试使用临时 SQLite 与演示模式，不消耗 API 额度；当前共 69 项。最近一次运行记录见 `results/test_run_log.txt`。
 
 提交包自检：
 
@@ -162,7 +163,7 @@ python scripts/evaluate.py --demo --n 20 --out results/demo_plan_summary.json --
 python scripts/generate_figures.py
 ```
 
-`scripts/eval_nlp.py` 在 `data/eval/` 的 221 条样本（dev 57 / test 164）上输出 5 个 NLP 组件的基线 vs 改进后指标、逐条预测与错例，写入 `results/nlp_eval_summary.json`、`nlp_eval_predictions.csv`、`nlp_eval_errors.json`、`nlp_eval.log`、`performance.json`、`data_version.json`；`scripts/check_stability.py` 连续两次独立复跑并核对指标、错例与预测一致，写入 `results/stability_check.json`。当前测试集主要结果：食材抽取 F1 0.9801（基线 0.2238）、检索正例 Top-1 1.0000 且阴性误接受率 0.00（0/8；基线 Top-1 0.7708，首轮阴性误接受 0.25 已由通用复合词包含边界修复）、过敏原 micro F1 0.9825（基线 0.4500）、范围分类准确率 0.9333（基线 0.7667）、约束字段准确率 1.0000（基线 0.9242）；测试集剩余错例 5 条。
+`scripts/eval_nlp.py` 在 `data/eval/` 的核心 221 条样本（dev 57 / test 164）上输出 5 个 NLP 组件的基线 vs 改进后指标、逐条预测与错例；另有独立鲁棒性补充集 45 条由 `scripts/eval_robustness.py` 评测（43/45 正确，`results/robustness_eval.json`），写入 `results/nlp_eval_summary.json`、`nlp_eval_predictions.csv`、`nlp_eval_errors.json`、`nlp_eval.log`、`performance.json`、`data_version.json`；`scripts/check_stability.py` 连续两次独立复跑并核对指标、错例与预测一致，写入 `results/stability_check.json`。当前测试集主要结果：食材抽取 F1 0.9801（基线 0.2238）、检索正例 Top-1 1.0000 且阴性误接受率 0.00（0/8；基线 Top-1 0.7708，首轮阴性误接受 0.25 已由通用复合词包含边界修复）、过敏原 micro F1 0.9825（基线 0.4500）、范围分类准确率 0.9333（基线 0.7667）、约束字段准确率 1.0000（基线 0.9242）；测试集剩余错例 5 条。
 
 真实模型评测（可选，需要 Key）：
 
@@ -170,7 +171,7 @@ python scripts/generate_figures.py
 $env:EVAL_API_KEY="你的硅基流动Key"; python scripts/evaluate.py --n 20 --out results/llm_eval_summary.json --detail results/llm_eval_detail.json
 ```
 
-2026-12-30 已用有效 Key 完成提示词 v1.4 + 家中常备白名单的 20 条复测：19 条真实调用全部返回有效方案（1 条 600 秒超时降级）；严格合格率 100%、JSON 首次合法率 100%、餐数/耗时/清单外/忌口达标率均 100%、平均能量偏差 7.6%、平均钠偏差 70.3%、模型 vs USDA 能量偏差 5.3%，逐条明细（含调用元数据）与日志见 `results/llm_eval_detail.json`、`results/llm_eval_run.log`。提示词 v1.3 的 20 条对照（严格合格率 60.0%、耗时达标率 55.6%、能量偏差 27.3%）归档在 `results/archive_v13/`；同配置 5 条试跑见 `results/llm_eval_v14_n5_summary.json`。
+2026-12-30 已用有效 Key 完成提示词 v1.4 + 家中常备白名单的 20 条复测：19 条真实调用全部返回有效方案（1 条 600 秒超时降级）；严格合格率 100%、JSON 首次合法率 100%、餐数/耗时/清单外/忌口达标率均 100%、平均能量偏差 7.6%、平均钠偏差 70.3%、模型 vs USDA 能量偏差 5.3%，逐条明细（含调用元数据）与日志见 `results/llm_eval_detail.json`、`results/llm_eval_run.log`。提示词 v1.3 的 20 条对照（严格合格率 60.0%、耗时达标率 55.6%、能量偏差 27.3%）归档在 `results/archive_v13/`；同配置 5 条试跑见 `results/llm_eval_v14_n5_summary.json`；同配置第二次 20 条重复验证见 `results/llm_eval_v14_run2_summary.json`（15 条真实调用全部合格、5 条超时降级，能量偏差 8.0%、钠偏差 64.1%）。
 
 ## 日志与重试
 
@@ -196,6 +197,7 @@ $env:EVAL_API_KEY="你的硅基流动Key"; python scripts/evaluate.py --n 20 --o
 - [评测报告](07_评测报告.md)
 - [演示说明](08_演示说明.md)
 - [诚信声明](09_诚信声明.md)
+- 答辩自测（非规范必交）：[10_答辩自测.md](10_答辩自测.md)
 - 期中材料：[需求分析](期中材料/需求分析.md)、[课程设计](期中材料/课程设计.md)、[人机交互报告](期中材料/人机交互报告.md)、[项目界面截图](期中材料/项目界面截图.md)、[USDA 食物成分映射方案](期中材料/USDA食物成分映射方案.md)、[食物成分数据授权与接入清单](期中材料/食物成分数据授权与接入清单.md)、[走查清单](期中材料/走查清单.md)
 
 ## 安全与隐私

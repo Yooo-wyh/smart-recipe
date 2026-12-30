@@ -426,6 +426,51 @@ def fig_walkthrough():
     save(fig, "fig_13_walkthrough.png")
 
 
+def fig_llm_eval():
+    """真实模型 v1.4 20 条复测：请求状态与有效方案能量/钠比值。"""
+    summary = load_json(RESULTS / "llm_eval_summary.json")
+    detail = load_json(RESULTS / "llm_eval_detail.json")
+    real = [item for item in detail if item.get("status") == "ok" and not item.get("demo")]
+    demo = [item for item in detail if item.get("demo")]
+    strict_reject = [item for item in detail if item.get("strict_reject")]
+    fig, axes = plt.subplots(1, 2, figsize=(11.5, 4.4), gridspec_kw={"width_ratios": [1, 1.5]})
+
+    ax = axes[0]
+    labels = ["真实有效", "超时/网络降级", "白名单拒绝"]
+    values = [len(real), len(demo), len(strict_reject)]
+    colors = [BLUE, ORANGE, "#b23a2b"]
+    bars = ax.bar(labels, values, color=colors, width=0.55)
+    ax.set_ylim(0, max(20, max(values) + 3))
+    ax.set_ylabel("样本数")
+    ax.set_title("20 条请求结果分布", loc="left", fontsize=11.5, weight="bold")
+    for bar, value in zip(bars, values):
+        ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.25,
+                str(value), ha="center", va="bottom", fontsize=9)
+    ax.text(0.02, 0.93, "严格合格率 {:.1f}% | 约束满足率 {:.1f}%".format(
+        summary["严格合格率"], summary["约束满足率"]),
+        transform=ax.transAxes, fontsize=8.5, color=MUTED)
+    clean_axes(ax, "y")
+
+    ax = axes[1]
+    indices = [item["index"] for item in real]
+    calories = [item["checks"]["calorie_ratio"] for item in real]
+    sodium = [item["checks"]["sodium_ratio"] for item in real]
+    ax.axhspan(0.8, 1.2, color=BLUE, alpha=0.08)
+    ax.axhline(1.0, color=MUTED, linestyle="--", linewidth=1)
+    ax.plot(indices, calories, marker="o", color=BLUE, linewidth=1.4, label="能量比")
+    ax.plot(indices, sodium, marker="s", color=ORANGE, linewidth=1.4, label="钠比")
+    ax.set_ylim(0, 1.35)
+    ax.set_xlabel("样本编号")
+    ax.set_ylabel("实测 ÷ 家庭目标")
+    ax.set_title("19 条有效方案的能量比与钠比（阴影为 0.8–1.2）", loc="left", fontsize=11.5, weight="bold")
+    ax.text(0.02, 0.93, "平均能量偏差 {:.1f}% | 平均钠偏差 {:.1f}%".format(
+        summary["平均能量偏差"], summary["平均钠偏差"]),
+        transform=ax.transAxes, fontsize=8.5, color=MUTED)
+    ax.legend(frameon=False, loc="lower right", ncol=2)
+    clean_axes(ax, "y")
+    save(fig, "fig_14_llm_eval.png")
+
+
 def main():
     summary = load_json(RESULTS / "nlp_eval_summary.json")
     fig_pipeline()
@@ -470,6 +515,7 @@ def main():
     fig_error_categories()
     fig_nutrient_ratio()
     fig_walkthrough()
+    fig_llm_eval()
 
 
 if __name__ == "__main__":
