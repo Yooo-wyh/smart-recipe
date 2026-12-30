@@ -105,6 +105,8 @@ def summarize(results):
 
     calorie_dev = [abs(item["calorie_ratio"] - 1) for item in checks if item.get("calorie_ratio")]
     sodium_dev = [abs(item["sodium_ratio"] - 1) for item in checks if item.get("sodium_ratio")]
+    sodium_ratios = [item["sodium_ratio"] for item in checks if item.get("sodium_ratio") is not None]
+    sodium_excess_dev = [max(0.0, ratio - 1.0) for ratio in sodium_ratios]
     usda_items = [
         item.get("usda") or {}
         for item in valid
@@ -180,6 +182,14 @@ def summarize(results):
         "忌口合规率": pass_rate("dislikes_ok"),
         "平均能量偏差": round(statistics.mean(calorie_dev) * 100, 1) if calorie_dev else None,
         "平均钠偏差": round(statistics.mean(sodium_dev) * 100, 1) if sodium_dev else None,
+        "钠不超目标率": round(
+            sum(1 for ratio in sodium_ratios if ratio <= 1.0) / len(sodium_ratios) * 100, 1
+        )
+        if sodium_ratios
+        else None,
+        "平均钠超标偏差": round(statistics.mean(sodium_excess_dev) * 100, 1)
+        if sodium_excess_dev
+        else None,
         "能量样本数": len(calorie_dev),
         "演示样本数": len(demo_items),
         "演示约束满足率": demo_satisfied,

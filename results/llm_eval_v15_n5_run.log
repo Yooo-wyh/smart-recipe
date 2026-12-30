@@ -1,0 +1,49 @@
+[2026-12-30 16:44:12,118] INFO in app: GET /api/families -> 200 1ms request_id=dda6ff2855ba
+[2026-12-30 16:47:27,896] INFO in app: POST /api/generate -> 200 195776ms request_id=49dc4a5d3c3f
+[2026-12-30 16:49:50,341] INFO in app: POST /api/generate -> 200 139444ms request_id=39c6ca61c4c2
+[2026-12-30 16:54:37,487] INFO in app: POST /api/generate -> 200 284143ms request_id=51708dd645c3
+[2026-12-30 17:04:41,656] WARNING in app: LLM call failed, falling back to demo request_id=b231a95a6e97: 大模型响应超时，请稍后重试或减少生成餐数。
+[2026-12-30 17:04:41,674] INFO in app: POST /api/generate -> 200 601185ms request_id=b231a95a6e97
+[2026-12-30 17:14:45,770] WARNING in app: LLM call failed, falling back to demo request_id=f09ea15a57f4: 大模型响应超时，请稍后重试或减少生成餐数。
+[2026-12-30 17:14:45,787] INFO in app: POST /api/generate -> 200 601112ms request_id=f09ea15a57f4
+[1/5] 首次合法 | 餐数 3 | 过敏提示 3 | 能量比 0.93 | 钠比 0.82
+[2/5] 首次合法 | 餐数 2 | 过敏提示 2 | 能量比 0.814 | 钠比 0.848
+[3/5] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.992 | 钠比 0.803
+[4/5] 演示 | 餐数 4 | 过敏提示 0 | 能量比 0.95 | 钠比 0.787
+[5/5] 演示 | 餐数 3 | 过敏提示 0 | 能量比 0.95 | 钠比 0.815
+
+========== 评测汇总 ==========
+样本总数: 5
+真实调用: 3
+降级演示: 2
+严格不合格: 0
+严格合格率: 100.0
+JSON首次合法率: 100.0
+约束修正重试: 1
+过敏原关键词命中率: 0.0
+约束满足率: 100.0
+餐数达标率: 100.0
+耗时达标率: 100.0
+清单外合规率: 100.0
+忌口合规率: 100.0
+平均能量偏差: 8.8
+平均钠偏差: 17.6
+能量样本数: 3
+演示样本数: 2
+演示约束满足率: 0.0
+演示餐数达标率: 100.0
+演示耗时达标率: 0.0
+演示清单外合规率: 0.0
+演示忌口合规率: 100.0
+演示平均能量偏差: 5.0
+演示平均钠偏差: 19.9
+USDA可用样本: 3
+USDA部分估算样本: 1
+USDA近似用量样本: 3
+USDA未匹配食材数: 0
+模型vsUSDA能量偏差(全部): 6.0
+模型vsUSDA能量偏差(非部分): 6.3
+USDA非部分样本: 2
+USDA能量样本数: 3
+已写入 results/llm_eval_v15_n5_summary.json
+已写入明细 results/llm_eval_v15_n5_detail.json
