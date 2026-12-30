@@ -74,7 +74,7 @@ def build_raw_export(rounds):
         "# 原始对话导出",
         "",
         "对应文件：`03_人机交互记录.md`",
-        "导出日期：2026-12-30（期末提交版 v1.6 整理）",
+        "导出日期：2026-12-31（期末提交版 v1.7 整理）",
         "轮次范围：1–{}（连续编号，共 {} 轮）".format(rounds[-1]["number"], len(rounds)),
         "",
         "说明：",
@@ -133,7 +133,7 @@ def build_record(text, rounds):
     )
     record = record.replace(
         "| 记录版本 | 2026-12-14 合并版（第一阶段 + 第二阶段 + 附录 A） |",
-        "| 记录版本 | 2026-12-31 期末提交版 v1.6（保留 2026-12-14 合并版第 1–161 轮原文与附录 A） |",
+        "| 记录版本 | 2026-12-31 期末提交版 v1.7（保留 2026-12-14 合并版第 1–161 轮原文、附录 A，并追加附录 B 期末补充交互 B1–B23） |",
     )
     old_note = (
         "注：第二阶段对话原文中出现的旧文件名（如 `家庭智能食谱生成器人机交互报告.md`、"
@@ -266,6 +266,10 @@ def build_record(text, rounds):
         "与原始导出的对应关系：本文件第 1–81 轮（第一阶段表格）与第 82–161 轮（第二阶段逐轮标题）均按轮次编号与 `04_原始对话导出.md` 的同号轮次一一对应；04 中两个平台的导出片段边界分别位于轮次 1 之前与轮次 82 之前。\n\n"
     )
     record = record.replace("## 八、真实性声明", failure_index + "## 八、真实性声明", 1)
+    record = record.replace(
+        "| 对话轮次 | 161 轮（人 + 机；第一阶段 81 轮 + 第二阶段 80 轮） |",
+        "| 对话轮次 | 原 161 轮（人 + 机；第一阶段 81 轮 + 第二阶段 80 轮）；另附录 B 收录 2026-12-30 至 12-31 期末补充交互 23 轮（B1–B23，不计入原 161 轮） |",
+    )
     return record
 
 
@@ -278,13 +282,19 @@ def main():
         raise SystemExit("轮次编号不连续: {}".format(numbers[:10]))
     if any(not item["time"] for item in rounds):
         raise SystemExit("存在缺少时间戳的轮次")
-    (ROOT / "03_人机交互记录.md").write_text(
-        build_record(text, rounds), encoding="utf-8"
-    )
-    (ROOT / "04_原始对话导出.md").write_text(
-        build_raw_export(rounds), encoding="utf-8"
-    )
-    print("已生成 03_人机交互记录.md 与 04_原始对话导出.md，共 {} 轮。".format(len(rounds)))
+    record = build_record(text, rounds)
+    raw = build_raw_export(rounds)
+    supplement_path = ROOT / "补充交互_2026-12-30至31.md"
+    if supplement_path.exists():
+        supplement = supplement_path.read_text(encoding="utf-8").strip()
+        record = record.rstrip() + "\n\n---\n\n" + supplement + "\n"
+        raw = raw.rstrip() + "\n\n---\n\n" + supplement + "\n"
+    (ROOT / "03_人机交互记录.md").write_text(record, encoding="utf-8")
+    (ROOT / "04_原始对话导出.md").write_text(raw, encoding="utf-8")
+    print("已生成 03_人机交互记录.md 与 04_原始对话导出.md，共 {} 轮{}。".format(
+        len(rounds),
+        "（含附录 B 补充交互）" if supplement_path.exists() else "",
+    ))
 
 
 if __name__ == "__main__":

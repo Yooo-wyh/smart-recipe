@@ -26,7 +26,7 @@
     "templates/index.html": "556bbd01ab993729ceaa54660a83bbce153b0c13df856922ba548b5f657ef4a5",
     "static/css/style.css": "c3e57a86517651cd2e68654ed4f6492d9e606fc8d5c2be6a919eaddd81cc9d13",
     "static/js/app.js": "c1393fb21a2d837b538d3d908b64025e17c0e24e631ed332ef5b835dd3f167d1",
-    "scripts/build_interaction_exports.py": "2ab2fefa66e786016940d124a8e7a0ea758ecf6e284133590992b34fae4d9ed2",
+    "scripts/build_interaction_exports.py": "60b0930ffe3a81d1a3dc0ba61664ba9f86f3adcba2d6fb2269e6246eacb9b443",
     "scripts/build_usda_food_table.py": "1812cf071d616a705d07270c70228213b922f927b7e4d74f8187fcb95a652fd0",
     "scripts/build_walkthrough_summary.py": "0e384d43cdc8e37f0cbb084fce4c95cbaaba6db37efac8b4387e47c943a3dcd4",
     "scripts/check_stability.py": "2b520e547f74de40008a5a6b271e982ced5b50527291001af131a3e36e549437",
