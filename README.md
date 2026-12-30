@@ -170,7 +170,7 @@ python scripts/generate_figures.py
 $env:EVAL_API_KEY="你的硅基流动Key"; python scripts/evaluate.py --n 20 --out results/llm_eval_summary.json --detail results/llm_eval_detail.json
 ```
 
-2026-12-30 已用有效 Key 完成提示词 v1.3 的 20 条复测：15 条真实调用（9 条有效方案、6 条因两次使用清单外食材被严格白名单拒绝）、5 条超时/网络降级；9 条有效方案 JSON 首次合法率 100%、单餐耗时达标率 55.6%、平均能量偏差 27.3%、钠偏差 65.6%，逐条明细与日志见 `results/llm_eval_detail.json`、`results/llm_eval_run.log`。加入“家中常备食材”白名单与提示词 v1.4 后先完成 5 条试跑（`results/llm_eval_v14_n5_summary.json`）：4 条真实调用全部严格合格、约束满足/耗时达标率 100%、平均能量偏差 6.9%，1 条超时降级；v1.4 20 条完整复测待外部接口恢复后复跑。
+2026-12-30 已用有效 Key 完成提示词 v1.4 + 家中常备白名单的 20 条复测：19 条真实调用全部返回有效方案（1 条 600 秒超时降级）；严格合格率 100%、JSON 首次合法率 100%、餐数/耗时/清单外/忌口达标率均 100%、平均能量偏差 7.6%、平均钠偏差 70.3%、模型 vs USDA 能量偏差 5.3%，逐条明细（含调用元数据）与日志见 `results/llm_eval_detail.json`、`results/llm_eval_run.log`。提示词 v1.3 的 20 条对照（严格合格率 60.0%、耗时达标率 55.6%、能量偏差 27.3%）归档在 `results/archive_v13/`；同配置 5 条试跑见 `results/llm_eval_v14_n5_summary.json`。
 
 ## 日志与重试
 

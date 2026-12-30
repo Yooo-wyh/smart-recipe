@@ -1,88 +1,78 @@
-[2026-12-30 02:09:14,690] INFO in app: GET /api/families -> 200 1ms request_id=e29d73de7cdb
-[2026-12-30 02:11:17,615] INFO in app: POST /api/generate -> 200 122923ms request_id=1f83f2a25216
-[2026-12-30 02:13:23,378] INFO in app: POST /api/generate -> 200 122761ms request_id=7f9a09e7e50e
-[2026-12-30 02:15:26,448] WARNING in app: LLM violated strict whitelist request_id=5bc7b43fd1e9: 模型连续两次使用了白名单外食材（大米、燕麦片、鸡蛋、红薯、番茄、青菜），已拒绝该方案。请调整冰箱/计划购买食材后重试。
-[2026-12-30 02:15:26,448] INFO in app: POST /api/generate -> 502 120068ms request_id=5bc7b43fd1e9
-[2026-12-30 02:20:23,805] WARNING in app: LLM violated strict whitelist request_id=f1a553ca324f: 模型连续两次使用了白名单外食材（燕麦、红薯、番茄、大米、西兰花、胡萝卜、苹果），已拒绝该方案。请调整冰箱/计划购买食材后重试。
-[2026-12-30 02:20:23,805] INFO in app: POST /api/generate -> 502 294355ms request_id=f1a553ca324f
-[2026-12-30 02:23:07,047] WARNING in app: LLM violated strict whitelist request_id=dbc532b91b52: 模型连续两次使用了白名单外食材（牛奶、燕麦片、小米、鸡蛋、红薯、黄瓜、大米、番茄、豆腐、粉条），已拒绝该方案。请调整冰箱/计划购买食材后重试。
-[2026-12-30 02:23:07,047] INFO in app: POST /api/generate -> 502 160240ms request_id=dbc532b91b52
-[2026-12-30 02:25:53,596] INFO in app: POST /api/generate -> 200 163546ms request_id=f17fa90f779f
-[2026-12-30 02:29:03,859] INFO in app: POST /api/generate -> 200 187261ms request_id=bd1761a5e4d4
-[2026-12-30 02:31:13,988] INFO in app: POST /api/generate -> 200 127128ms request_id=74f3f3629d08
-[2026-12-30 02:34:48,570] INFO in app: POST /api/generate -> 200 211580ms request_id=b281703afe1b
-[2026-12-30 02:43:00,714] WARNING in app: LLM call failed, falling back to demo request_id=c056bc35b5e1: 无法连接大模型服务：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-[2026-12-30 02:43:00,804] INFO in app: POST /api/generate -> 200 489232ms request_id=c056bc35b5e1
-[2026-12-30 02:43:03,811] WARNING in app: LLM call failed, falling back to demo request_id=117c0596db64: 无法连接大模型服务：HTTPSConnectionPool(host='api.siliconflow.cn', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001F2C0864F90>: Failed to resolve 'api.siliconflow.cn' ([Errno 11001] getaddrinfo failed)"))
-[2026-12-30 02:43:03,832] INFO in app: POST /api/generate -> 200 26ms request_id=117c0596db64
-[2026-12-30 02:53:08,183] WARNING in app: LLM call failed, falling back to demo request_id=a069e74ba34f: 大模型响应超时，请稍后重试或减少生成餐数。
-[2026-12-30 02:53:08,198] INFO in app: POST /api/generate -> 200 601364ms request_id=a069e74ba34f
-[2026-12-30 02:54:46,874] INFO in app: POST /api/generate -> 200 95674ms request_id=f882d6f0599a
-[2026-12-30 03:04:50,877] WARNING in app: LLM call failed, falling back to demo request_id=80bd2757ebac: 大模型响应超时，请稍后重试或减少生成餐数。
-[2026-12-30 03:04:50,893] INFO in app: POST /api/generate -> 200 601016ms request_id=80bd2757ebac
-[2026-12-30 03:15:53,189] WARNING in app: LLM violated strict whitelist request_id=8d58b93f448a: 模型连续两次使用了白名单外食材（牛奶、燕麦片、香蕉、鸡蛋、玉米、红薯、姜、蒜、西兰花、鲜香菇、番茄），已拒绝该方案。请调整冰箱/计划购买食材后重试。
-[2026-12-30 03:15:53,190] INFO in app: POST /api/generate -> 502 659295ms request_id=8d58b93f448a
-[2026-12-30 03:18:16,625] INFO in app: POST /api/generate -> 200 140434ms request_id=545e85aedff1
-[2026-12-30 03:20:38,034] INFO in app: POST /api/generate -> 200 138407ms request_id=e262a7b693da
-[2026-12-30 03:22:42,923] WARNING in app: LLM violated strict whitelist request_id=f6e38a2767b3: 模型连续两次使用了白名单外食材（红薯、燕麦片、牛奶、鸡蛋、全麦馒头、大米、小米、西红柿、嫩豆腐、小油菜），已拒绝该方案。请调整冰箱/计划购买食材后重试。
-[2026-12-30 03:22:42,923] INFO in app: POST /api/generate -> 502 121888ms request_id=f6e38a2767b3
-[2026-12-30 03:35:25,661] WARNING in app: LLM violated strict whitelist request_id=d100bfb6a2cc: 模型连续两次使用了白名单外食材（燕麦片、西红柿、鸡胸肉、西兰花、胡萝卜、大米、猪瘦肉、土豆、苹果、面粉），已拒绝该方案。请调整冰箱/计划购买食材后重试。
-[2026-12-30 03:35:25,661] INFO in app: POST /api/generate -> 502 759736ms request_id=d100bfb6a2cc
-[2026-12-30 03:45:29,747] WARNING in app: LLM call failed, falling back to demo request_id=d14a84b18556: 大模型响应超时，请稍后重试或减少生成餐数。
-[2026-12-30 03:45:29,763] INFO in app: POST /api/generate -> 200 601101ms request_id=d14a84b18556
-[1/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.818 | 钠比 0.462
-[2/20] 首次合法 | 餐数 2 | 过敏提示 2 | 能量比 1.05 | 钠比 0.24
-[3/20] 严格不合格：模型连续两次使用了白名单外食材（大米、燕麦片、鸡蛋、红薯、番茄、青菜），已拒绝该方案。请调整冰箱/计划购买食材后重试。
-[4/20] 严格不合格：模型连续两次使用了白名单外食材（燕麦、红薯、番茄、大米、西兰花、胡萝卜、苹果），已拒绝该方案。请调整冰箱/计划购买食材后重试。
-[5/20] 严格不合格：模型连续两次使用了白名单外食材（牛奶、燕麦片、小米、鸡蛋、红薯、黄瓜、大米、番茄、豆腐、粉条），已拒绝该方案。请调整冰箱/计划购买食材后重试。
-[6/20] 首次合法 | 餐数 3 | 过敏提示 3 | 能量比 0.987 | 钠比 0.344
-[7/20] 首次合法 | 餐数 2 | 过敏提示 3 | 能量比 1.059 | 钠比 0.469
-[8/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.36 | 钠比 0.18
-[9/20] 首次合法 | 餐数 4 | 过敏提示 2 | 能量比 0.318 | 钠比 0.394
-[10/20] 演示 | 餐数 3 | 过敏提示 0 | 能量比 0.95 | 钠比 0.815
-[11/20] 演示 | 餐数 3 | 过敏提示 0 | 能量比 0.95 | 钠比 0.815
-[12/20] 演示 | 餐数 2 | 过敏提示 0 | 能量比 0.897 | 钠比 0.74
-[13/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.341 | 钠比 0.271
-[14/20] 演示 | 餐数 4 | 过敏提示 0 | 能量比 0.95 | 钠比 0.787
-[15/20] 严格不合格：模型连续两次使用了白名单外食材（牛奶、燕麦片、香蕉、鸡蛋、玉米、红薯、姜、蒜、西兰花、鲜香菇、番茄），已拒绝该方案。请调整冰箱/计划购买食材后重试。
-[16/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.842 | 钠比 0.364
-[17/20] 首次合法 | 餐数 2 | 过敏提示 2 | 能量比 0.99 | 钠比 0.37
-[18/20] 严格不合格：模型连续两次使用了白名单外食材（红薯、燕麦片、牛奶、鸡蛋、全麦馒头、大米、小米、西红柿、嫩豆腐、小油菜），已拒绝该方案。请调整冰箱/计划购买食材后重试。
-[19/20] 严格不合格：模型连续两次使用了白名单外食材（燕麦片、西红柿、鸡胸肉、西兰花、胡萝卜、大米、猪瘦肉、土豆、苹果、面粉），已拒绝该方案。请调整冰箱/计划购买食材后重试。
-[20/20] 演示 | 餐数 3 | 过敏提示 0 | 能量比 0.95 | 钠比 0.815
-
-========== 评测汇总 ==========
-样本总数: 20
-真实调用: 15
-降级演示: 5
-严格不合格: 6
-严格合格率: 60.0
-JSON首次合法率: 100.0
-约束修正重试: 15
-过敏原关键词命中率: 0.0
-约束满足率: 55.6
-餐数达标率: 100.0
-耗时达标率: 55.6
-清单外合规率: 100.0
-忌口合规率: 100.0
-平均能量偏差: 27.3
-平均钠偏差: 65.6
-能量样本数: 9
-演示样本数: 5
-演示约束满足率: 0.0
-演示餐数达标率: 100.0
-演示耗时达标率: 0.0
-演示清单外合规率: 0.0
-演示忌口合规率: 100.0
-演示平均能量偏差: 6.1
-演示平均钠偏差: 20.6
-USDA可用样本: 9
-USDA部分估算样本: 6
-USDA近似用量样本: 9
-USDA未匹配食材数: 1
-模型vsUSDA能量偏差(全部): 4.0
-模型vsUSDA能量偏差(非部分): 2.2
-USDA非部分样本: 3
-USDA能量样本数: 9
-已写入 results/llm_eval_summary.json
-已写入明细 results/llm_eval_detail.json
+[2026-12-30 13:15:51,016] INFO in app: GET /api/families -> 200 1ms request_id=48f4b1abbadd
+[2026-12-30 13:25:52,095] WARNING in app: LLM call failed, falling back to demo request_id=706a255c7ef7: 大模型响应超时，请稍后重试或减少生成餐数。
+[2026-12-30 13:25:52,112] INFO in app: POST /api/generate -> 200 601094ms request_id=706a255c7ef7
+[2026-12-30 13:28:59,522] INFO in app: POST /api/generate -> 200 184407ms request_id=06cf25a68034
+[2026-12-30 13:32:49,457] INFO in app: POST /api/generate -> 200 226934ms request_id=f13728012d14
+[2026-12-30 13:34:48,003] INFO in app: POST /api/generate -> 200 115543ms request_id=93fd3cca3ec5
+[2026-12-30 13:37:26,088] INFO in app: POST /api/generate -> 200 155084ms request_id=56dc5a4ea292
+[2026-12-30 13:40:13,772] INFO in app: POST /api/generate -> 200 164682ms request_id=bb2c761bbf8e
+[2026-12-30 13:42:27,501] INFO in app: POST /api/generate -> 200 130727ms request_id=ee3e4f6216e3
+[2026-12-30 13:44:31,935] INFO in app: POST /api/generate -> 200 121432ms request_id=8172c7b66584
+[2026-12-30 13:47:54,127] INFO in app: POST /api/generate -> 200 199191ms request_id=998c6902ab5c
+[2026-12-30 13:50:00,339] INFO in app: POST /api/generate -> 200 123209ms request_id=5022f527f9c7
+[2026-12-30 13:52:23,277] INFO in app: POST /api/generate -> 200 139937ms request_id=a8db8b95715b
+[2026-12-30 13:54:11,810] INFO in app: POST /api/generate -> 200 105531ms request_id=180db11b9d72
+[2026-12-30 13:57:57,926] INFO in app: POST /api/generate -> 200 223114ms request_id=8d58a9ee89f1
+[2026-12-30 14:02:54,193] INFO in app: POST /api/generate -> 200 293265ms request_id=30010393ca45
+[2026-12-30 14:05:19,209] INFO in app: POST /api/generate -> 200 142016ms request_id=0891c198377c
+[2026-12-30 14:07:10,627] INFO in app: POST /api/generate -> 200 108415ms request_id=ad5218fbd6e6
+[2026-12-30 14:09:45,225] INFO in app: POST /api/generate -> 200 151597ms request_id=398061b24582
+[2026-12-30 14:11:25,865] INFO in app: POST /api/generate -> 200 97639ms request_id=ce022f6bfd27
+[2026-12-30 14:13:41,098] INFO in app: POST /api/generate -> 200 132231ms request_id=7c28b48710a7
+[2026-12-30 14:16:26,076] INFO in app: POST /api/generate -> 200 161976ms request_id=afa09c662af3
+[1/20] 演示 | 餐数 3 | 过敏提示 0 | 能量比 0.95 | 钠比 0.815
+[2/20] 首次合法 | 餐数 2 | 过敏提示 3 | 能量比 0.999 | 钠比 0.237
+[3/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.993 | 钠比 0.197
+[4/20] 首次合法 | 餐数 4 | 过敏提示 2 | 能量比 0.884 | 钠比 0.413
+[5/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.907 | 钠比 0.304
+[6/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.898 | 钠比 0.202
+[7/20] 首次合法 | 餐数 2 | 过敏提示 3 | 能量比 0.828 | 钠比 0.274
+[8/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.935 | 钠比 0.233
+[9/20] 首次合法 | 餐数 4 | 过敏提示 2 | 能量比 0.894 | 钠比 0.199
+[10/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.91 | 钠比 0.269
+[11/20] 首次合法 | 餐数 3 | 过敏提示 3 | 能量比 0.972 | 钠比 0.233
+[12/20] 首次合法 | 餐数 2 | 过敏提示 2 | 能量比 0.962 | 钠比 0.431
+[13/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.943 | 钠比 0.241
+[14/20] 首次合法 | 餐数 4 | 过敏提示 2 | 能量比 1.032 | 钠比 0.333
+[15/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.828 | 钠比 0.215
+[16/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.937 | 钠比 0.469
+[17/20] 首次合法 | 餐数 2 | 过敏提示 3 | 能量比 0.995 | 钠比 0.388
+[18/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.922 | 钠比 0.35
+[19/20] 首次合法 | 餐数 4 | 过敏提示 3 | 能量比 0.952 | 钠比 0.431
+[20/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.836 | 钠比 0.233
+
+========== 评测汇总 ==========
+样本总数: 20
+真实调用: 19
+降级演示: 1
+严格不合格: 0
+严格合格率: 100.0
+JSON首次合法率: 100.0
+约束修正重试: 2
+过敏原关键词命中率: 0.0
+约束满足率: 100.0
+餐数达标率: 100.0
+耗时达标率: 100.0
+清单外合规率: 100.0
+忌口合规率: 100.0
+平均能量偏差: 7.6
+平均钠偏差: 70.3
+能量样本数: 19
+演示样本数: 1
+演示约束满足率: 0.0
+演示餐数达标率: 100.0
+演示耗时达标率: 0.0
+演示清单外合规率: 0.0
+演示忌口合规率: 100.0
+演示平均能量偏差: 5.0
+演示平均钠偏差: 18.5
+USDA可用样本: 19
+USDA部分估算样本: 5
+USDA近似用量样本: 19
+USDA未匹配食材数: 0
+模型vsUSDA能量偏差(全部): 5.3
+模型vsUSDA能量偏差(非部分): 5.1
+USDA非部分样本: 14
+USDA能量样本数: 19
+已写入 results/llm_eval_summary.json
+已写入明细 results/llm_eval_detail.json
