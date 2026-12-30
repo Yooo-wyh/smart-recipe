@@ -101,6 +101,8 @@ def is_seasoning(name):
     从购物清单中消失。
     """
     text = str(name or "").strip()
+    # 去掉括号补充说明，如“植物油（非花生油）”按“植物油”判定。
+    text = re.sub(r"[（(][^）)]*[）)]", "", text).strip()
     if not text or text in SEASONING_EXCEPTIONS:
         return False
     if text in COMMON_SEASONINGS or text in SEASONING_ALIASES:

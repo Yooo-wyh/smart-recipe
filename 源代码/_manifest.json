@@ -22,7 +22,7 @@
     "backend/nlp/scope.py": "937b1601ba146cf485e68b7f565e66c099c1a95e7b3cd0fb815c74353be3b5f0",
     "backend/nlp/text_norm.py": "5e3869e82f7d16eef5c8d76ec980648c34ae0b7fbce2abef8a1aa109718814eb",
     "backend/nutrition.py": "23132793cb3a74b21e3284d0e3b85292607cb23112405f0c7c5fd842a91ff23c",
-    "backend/recipe_service.py": "896ad28593b3cef6b03fde8b62de60f5d946c08b5666e494fc72648cc7ca7aab",
+    "backend/recipe_service.py": "b7e68bd030295112049e8bd34f746155f68cdf62d2970f7809bf63c98cc5eb4c",
     "templates/index.html": "556bbd01ab993729ceaa54660a83bbce153b0c13df856922ba548b5f657ef4a5",
     "static/css/style.css": "c3e57a86517651cd2e68654ed4f6492d9e606fc8d5c2be6a919eaddd81cc9d13",
     "static/js/app.js": "c1393fb21a2d837b538d3d908b64025e17c0e24e631ed332ef5b835dd3f167d1",
@@ -38,7 +38,7 @@
     "scripts/generate_figures.py": "0a862fe4579c08ae5fe999fb79dc4a0e984655a080ac22ef04ebcee7477c7756",
     "scripts/prepare_annotation_sheet.py": "8f37c07207aadf2f89252b227230e767b6bf785a4ada8b68559f1e60bac189a0",
     "scripts/sync_source.py": "476b50c42e23da708cd121c850818656c866e575ae180ec1c9b8aec68a0269ed",
-    "tests/test_api.py": "949447220b2ed9d5e036fff2eb713fa0c7caa3e53602d8b3fd73b7bc43a59224",
+    "tests/test_api.py": "f51ac2fa518e381260df5eaaa6d32315753622e8e1d9e0694d54f0c8a3dd2c2f",
     "tests/test_food_data.py": "2ff43f789b04c0bf4de01189d1dbeed975ba7f743e9ad52bb1748174941dd148",
     "tests/test_llm_client.py": "e26bf937b9ca20c63f73df4a748ad38fdc1cad71ec15070e821bbff28fc251e5",
     "tests/test_nlp.py": "bf2ae835f88e6f2316797f87578046f87e51fdf1595a4134af814ce5a8459b56"

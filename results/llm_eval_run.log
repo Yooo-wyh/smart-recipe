@@ -1,50 +1,54 @@
-[2026-12-30 13:15:51,016] INFO in app: GET /api/families -> 200 1ms request_id=48f4b1abbadd
-[2026-12-30 13:25:52,095] WARNING in app: LLM call failed, falling back to demo request_id=706a255c7ef7: 大模型响应超时，请稍后重试或减少生成餐数。
-[2026-12-30 13:25:52,112] INFO in app: POST /api/generate -> 200 601094ms request_id=706a255c7ef7
-[2026-12-30 13:28:59,522] INFO in app: POST /api/generate -> 200 184407ms request_id=06cf25a68034
-[2026-12-30 13:32:49,457] INFO in app: POST /api/generate -> 200 226934ms request_id=f13728012d14
-[2026-12-30 13:34:48,003] INFO in app: POST /api/generate -> 200 115543ms request_id=93fd3cca3ec5
-[2026-12-30 13:37:26,088] INFO in app: POST /api/generate -> 200 155084ms request_id=56dc5a4ea292
-[2026-12-30 13:40:13,772] INFO in app: POST /api/generate -> 200 164682ms request_id=bb2c761bbf8e
-[2026-12-30 13:42:27,501] INFO in app: POST /api/generate -> 200 130727ms request_id=ee3e4f6216e3
-[2026-12-30 13:44:31,935] INFO in app: POST /api/generate -> 200 121432ms request_id=8172c7b66584
-[2026-12-30 13:47:54,127] INFO in app: POST /api/generate -> 200 199191ms request_id=998c6902ab5c
-[2026-12-30 13:50:00,339] INFO in app: POST /api/generate -> 200 123209ms request_id=5022f527f9c7
-[2026-12-30 13:52:23,277] INFO in app: POST /api/generate -> 200 139937ms request_id=a8db8b95715b
-[2026-12-30 13:54:11,810] INFO in app: POST /api/generate -> 200 105531ms request_id=180db11b9d72
-[2026-12-30 13:57:57,926] INFO in app: POST /api/generate -> 200 223114ms request_id=8d58a9ee89f1
-[2026-12-30 14:02:54,193] INFO in app: POST /api/generate -> 200 293265ms request_id=30010393ca45
-[2026-12-30 14:05:19,209] INFO in app: POST /api/generate -> 200 142016ms request_id=0891c198377c
-[2026-12-30 14:07:10,627] INFO in app: POST /api/generate -> 200 108415ms request_id=ad5218fbd6e6
-[2026-12-30 14:09:45,225] INFO in app: POST /api/generate -> 200 151597ms request_id=398061b24582
-[2026-12-30 14:11:25,865] INFO in app: POST /api/generate -> 200 97639ms request_id=ce022f6bfd27
-[2026-12-30 14:13:41,098] INFO in app: POST /api/generate -> 200 132231ms request_id=7c28b48710a7
-[2026-12-30 14:16:26,076] INFO in app: POST /api/generate -> 200 161976ms request_id=afa09c662af3
-[1/20] 演示 | 餐数 3 | 过敏提示 0 | 能量比 0.95 | 钠比 0.815
-[2/20] 首次合法 | 餐数 2 | 过敏提示 3 | 能量比 0.999 | 钠比 0.237
-[3/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.993 | 钠比 0.197
-[4/20] 首次合法 | 餐数 4 | 过敏提示 2 | 能量比 0.884 | 钠比 0.413
-[5/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.907 | 钠比 0.304
-[6/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.898 | 钠比 0.202
-[7/20] 首次合法 | 餐数 2 | 过敏提示 3 | 能量比 0.828 | 钠比 0.274
-[8/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.935 | 钠比 0.233
-[9/20] 首次合法 | 餐数 4 | 过敏提示 2 | 能量比 0.894 | 钠比 0.199
-[10/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.91 | 钠比 0.269
-[11/20] 首次合法 | 餐数 3 | 过敏提示 3 | 能量比 0.972 | 钠比 0.233
-[12/20] 首次合法 | 餐数 2 | 过敏提示 2 | 能量比 0.962 | 钠比 0.431
-[13/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.943 | 钠比 0.241
-[14/20] 首次合法 | 餐数 4 | 过敏提示 2 | 能量比 1.032 | 钠比 0.333
-[15/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.828 | 钠比 0.215
-[16/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.937 | 钠比 0.469
-[17/20] 首次合法 | 餐数 2 | 过敏提示 3 | 能量比 0.995 | 钠比 0.388
-[18/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.922 | 钠比 0.35
-[19/20] 首次合法 | 餐数 4 | 过敏提示 3 | 能量比 0.952 | 钠比 0.431
-[20/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.836 | 钠比 0.233
+[2026-12-30 19:24:22,991] INFO in app: GET /api/families -> 200 1ms request_id=f1e73e850b88
+[2026-12-30 19:26:28,576] INFO in app: POST /api/generate -> 200 125583ms request_id=2fa2d3764531
+[2026-12-30 19:28:46,457] INFO in app: POST /api/generate -> 200 134879ms request_id=256741e86667
+[2026-12-30 19:38:50,450] WARNING in app: LLM call failed, falling back to demo request_id=89c73d22ee21: 大模型响应超时，请稍后重试或减少生成餐数。
+[2026-12-30 19:38:50,468] INFO in app: POST /api/generate -> 200 601009ms request_id=89c73d22ee21
+[2026-12-30 19:40:47,302] INFO in app: POST /api/generate -> 200 113833ms request_id=47ae1f4dcf84
+[2026-12-30 19:50:51,399] WARNING in app: LLM call failed, falling back to demo request_id=cb9f4d586f5e: 大模型响应超时，请稍后重试或减少生成餐数。
+[2026-12-30 19:50:51,415] INFO in app: POST /api/generate -> 200 601111ms request_id=cb9f4d586f5e
+[2026-12-30 20:00:55,512] WARNING in app: LLM call failed, falling back to demo request_id=ca037815349e: 大模型响应超时，请稍后重试或减少生成餐数。
+[2026-12-30 20:00:55,528] INFO in app: POST /api/generate -> 200 601111ms request_id=ca037815349e
+[2026-12-30 20:03:49,955] INFO in app: POST /api/generate -> 200 171426ms request_id=fdb828540171
+[2026-12-30 20:10:08,538] INFO in app: POST /api/generate -> 200 375582ms request_id=11d66e4567c4
+[2026-12-30 20:12:17,668] INFO in app: POST /api/generate -> 200 126127ms request_id=6049d6ce26e5
+[2026-12-30 20:15:08,679] INFO in app: POST /api/generate -> 200 168009ms request_id=06324078a61c
+[2026-12-30 20:17:15,264] INFO in app: POST /api/generate -> 200 123584ms request_id=5fa2b536de90
+[2026-12-30 20:27:19,318] WARNING in app: LLM call failed, falling back to demo request_id=780bbc51c841: 大模型响应超时，请稍后重试或减少生成餐数。
+[2026-12-30 20:27:19,333] INFO in app: POST /api/generate -> 200 601067ms request_id=780bbc51c841
+[2026-12-30 20:30:56,194] INFO in app: POST /api/generate -> 200 213859ms request_id=991e9ebf794f
+[2026-12-30 20:33:48,684] INFO in app: POST /api/generate -> 200 169488ms request_id=bf4f76f668bc
+[2026-12-30 20:36:42,555] INFO in app: POST /api/generate -> 200 170869ms request_id=16ad1c857b81
+[2026-12-30 20:46:46,632] WARNING in app: LLM call failed, falling back to demo request_id=62f7752c9232: 大模型响应超时，请稍后重试或减少生成餐数。
+[2026-12-30 20:46:46,650] INFO in app: POST /api/generate -> 200 601093ms request_id=62f7752c9232
+[2026-12-30 20:48:50,441] INFO in app: POST /api/generate -> 200 120790ms request_id=e1be348629cb
+[2026-12-30 20:52:02,773] INFO in app: POST /api/generate -> 200 189329ms request_id=229c221fc557
+[2026-12-30 20:57:32,098] INFO in app: POST /api/generate -> 200 326324ms request_id=c50fa5cd85dd
+[2026-12-30 20:59:54,716] INFO in app: POST /api/generate -> 200 139617ms request_id=2740a1fcb1d3
+[1/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.965 | 钠比 0.815
+[2/20] 首次合法 | 餐数 2 | 过敏提示 3 | 能量比 0.876 | 钠比 0.817
+[3/20] 演示 | 餐数 3 | 过敏提示 0 | 能量比 0.95 | 钠比 0.815
+[4/20] 首次合法 | 餐数 4 | 过敏提示 2 | 能量比 0.936 | 钠比 0.811
+[5/20] 演示 | 餐数 3 | 过敏提示 0 | 能量比 0.95 | 钠比 0.815
+[6/20] 演示 | 餐数 3 | 过敏提示 0 | 能量比 0.95 | 钠比 0.815
+[7/20] 首次合法 | 餐数 2 | 过敏提示 2 | 能量比 1.035 | 钠比 0.851
+[8/20] 首次合法 | 餐数 3 | 过敏提示 1 | 能量比 0.952 | 钠比 0.81
+[9/20] 首次合法 | 餐数 4 | 过敏提示 2 | 能量比 0.984 | 钠比 0.817
+[10/20] 首次合法 | 餐数 3 | 过敏提示 3 | 能量比 0.842 | 钠比 0.839
+[11/20] 首次合法 | 餐数 3 | 过敏提示 4 | 能量比 0.886 | 钠比 0.817
+[12/20] 演示 | 餐数 2 | 过敏提示 0 | 能量比 0.897 | 钠比 0.74
+[13/20] 首次合法 | 餐数 3 | 过敏提示 3 | 能量比 0.92 | 钠比 0.95
+[14/20] 首次合法 | 餐数 4 | 过敏提示 3 | 能量比 0.924 | 钠比 0.869
+[15/20] 首次合法 | 餐数 3 | 过敏提示 4 | 能量比 0.952 | 钠比 0.855
+[16/20] 演示 | 餐数 3 | 过敏提示 0 | 能量比 0.95 | 钠比 0.815
+[17/20] 首次合法 | 餐数 2 | 过敏提示 3 | 能量比 0.956 | 钠比 0.823
+[18/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 0.882 | 钠比 0.813
+[19/20] 首次合法 | 餐数 4 | 过敏提示 3 | 能量比 0.905 | 钠比 0.827
+[20/20] 首次合法 | 餐数 3 | 过敏提示 2 | 能量比 1.019 | 钠比 0.808
 
 ========== 评测汇总 ==========
 样本总数: 20
-真实调用: 19
-降级演示: 1
+真实调用: 15
+降级演示: 5
 严格不合格: 0
 严格合格率: 100.0
 JSON首次合法率: 100.0
@@ -55,24 +59,26 @@ JSON首次合法率: 100.0
 耗时达标率: 100.0
 清单外合规率: 100.0
 忌口合规率: 100.0
-平均能量偏差: 7.6
-平均钠偏差: 70.3
-能量样本数: 19
-演示样本数: 1
+平均能量偏差: 7.2
+平均钠偏差: 16.5
+钠不超目标率: 100.0
+平均钠超标偏差: 0.0
+能量样本数: 15
+演示样本数: 5
 演示约束满足率: 0.0
 演示餐数达标率: 100.0
 演示耗时达标率: 0.0
 演示清单外合规率: 0.0
 演示忌口合规率: 100.0
-演示平均能量偏差: 5.0
-演示平均钠偏差: 18.5
-USDA可用样本: 19
+演示平均能量偏差: 6.1
+演示平均钠偏差: 20.0
+USDA可用样本: 15
 USDA部分估算样本: 5
-USDA近似用量样本: 19
-USDA未匹配食材数: 0
+USDA近似用量样本: 15
+USDA未匹配食材数: 2
 模型vsUSDA能量偏差(全部): 5.3
-模型vsUSDA能量偏差(非部分): 5.1
-USDA非部分样本: 14
-USDA能量样本数: 19
+模型vsUSDA能量偏差(非部分): 5.8
+USDA非部分样本: 10
+USDA能量样本数: 15
 已写入 results/llm_eval_summary.json
 已写入明细 results/llm_eval_detail.json

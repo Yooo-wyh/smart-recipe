@@ -446,7 +446,7 @@ def test_seasoning_detection_does_not_swallow_vegetables():
     """单字调料不能靠子串匹配，否则油麦菜、蒜苔等蔬菜会从购物清单消失。"""
     for name in ["油麦菜", "蒜苔", "蒜薹", "蒜苗", "牛油果", "花椒芽", "芝麻菜"]:
         assert is_seasoning(name) is False, name
-    for name in ["食用油", "花生油", "蒜末", "姜片", "葱花", "黑胡椒粉", "陈醋", "食醋"]:
+    for name in ["食用油", "花生油", "蒜末", "姜片", "葱花", "黑胡椒粉", "陈醋", "食醋", "植物油（非花生油）"]:
         assert is_seasoning(name) is True, name
     for name in ["水", "温水", "清水", "热水"]:
         assert is_seasoning(name) is True, name
