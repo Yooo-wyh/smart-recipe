@@ -203,6 +203,13 @@ def test_water_is_zero_without_table():
     assert result["nutrition"]["calories"] == 0.0
 
 
+def test_compound_aromatics_zero_without_table():
+    for name in ["姜葱蒜", "姜蒜葱"]:
+        result = estimate_dish({"ingredients": [{"name": name, "amount": "适量"}]}, {})
+        assert result["unmapped"] == []
+        assert result["nutrition"]["calories"] == 0.0
+
+
 def test_estimate_plan_attaches_daily_nutrition(tmp_path):
     index = load_table(_write_table(tmp_path / "table.json"))
     result = {

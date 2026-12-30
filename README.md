@@ -71,7 +71,7 @@ smart-recipe/
 │   ├── food_composition_usda.json
 │   ├── eval/                  # 5 个离线评测集与标注口径
 │   └── recipe.db              # 首次运行自动生成（不提交）
-├── 标注复评/                  # 独立标注操作指南、空白表与候选清单（待第二标注人填写）
+├── 标注复评/                  # 独立标注操作指南、候选清单与第二标注人已填写的 5 个 CSV
 ├── 期中材料/                  # 期中需求分析、课程设计、人机交互报告、走查记录、图片
 ├── app.py                     # Flask 入口与 API 路由（运行入口）
 ├── config.py
@@ -86,7 +86,7 @@ smart-recipe/
 ├── templates/index.html
 ├── static/css/style.css
 ├── static/js/app.js
-├── tests/                     # 69 项 pytest（含 test_nlp.py）
+├── tests/                     # 70 项 pytest（含 test_nlp.py）
 ├── scripts/
 │   ├── eval_nlp.py            # 离线 NLP 组件评测（基线 vs 改进后）
 │   ├── check_stability.py     # 两次独立复跑的指标/错例/预测一致性检查
@@ -141,7 +141,7 @@ pytest -q
 flake8 app.py config.py backend scripts tests
 ```
 
-测试使用临时 SQLite 与演示模式，不消耗 API 额度；当前共 69 项。最近一次运行记录见 `results/test_run_log.txt`。
+测试使用临时 SQLite 与演示模式，不消耗 API 额度；当前共 70 项。最近一次运行记录见 `results/test_run_log.txt`。
 
 提交包自检：
 
@@ -171,7 +171,7 @@ python scripts/generate_figures.py
 $env:EVAL_API_KEY="你的硅基流动Key"; python scripts/evaluate.py --n 20 --out results/llm_eval_summary.json --detail results/llm_eval_detail.json
 ```
 
-2026-12-30 已用有效 Key 完成提示词 v1.5 + 家中常备白名单的 20 条复测：15 条真实调用全部返回有效方案（5 条 600 秒超时降级）；严格合格率 100%、JSON 首次合法率 100%、餐数/耗时/清单外/忌口达标率均 100%、平均能量偏差 7.2%、平均钠偏差 16.5%、钠不超目标率 100%、模型 vs USDA 能量偏差 5.3%，逐条明细（含调用元数据）与日志见 `results/llm_eval_detail.json`、`results/llm_eval_run.log`。提示词 v1.4 的两次 20 条对照（严格合格率 100%、能量偏差 7.6%/8.0%、钠绝对偏差 70.3%/64.1%）归档在 `results/archive_v14/` 与 `llm_eval_v14_run2_*`；提示词 v1.3 对照（严格合格率 60.0%、耗时达标率 55.6%、能量偏差 27.3%）归档在 `results/archive_v13/`；v1.5 5 条先导试跑见 `results/llm_eval_v15_n5_summary.json`。
+2026-12-30 已用有效 Key 完成提示词 v1.5 + 家中常备白名单的 20 条复测：15 条真实调用全部返回有效方案（5 条 600 秒超时降级）；严格合格率 100%、JSON 首次合法率 100%、餐数/耗时/清单外/忌口达标率均 100%、平均能量偏差 7.2%、平均钠偏差 16.5%、钠不超目标率 100%、模型 vs USDA 能量偏差 5.3%，逐条明细（含调用元数据）与日志见 `results/llm_eval_detail.json`、`results/llm_eval_run.log`。提示词 v1.4 的两次 20 条对照（严格合格率 100%、能量偏差 7.6%/8.0%、钠绝对偏差 70.3%/64.1%）归档在 `results/archive_v14/` 与 `llm_eval_v14_run2_*`；提示词 v1.3 对照（严格合格率 60.0%、耗时达标率 55.6%、能量偏差 27.3%）归档在 `results/archive_v13/`；v1.5 5 条先导试跑见 `results/llm_eval_v15_n5_summary.json`；同配置第二次 20 条重复验证见 `results/llm_eval_v15_run2_summary.json`（12 条有效、1 条严格白名单拒绝、7 条超时，能量偏差 6.3%、钠偏差 16.4%、USDA 未匹配 0，`llm_calls.usage` 记录 token 用量）。
 
 ## 日志与重试
 

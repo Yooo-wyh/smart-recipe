@@ -1,0 +1,1382 @@
+[
+  {
+    "index": 1,
+    "status": "ok",
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "prompt_version": "v1.5",
+    "request_elapsed_ms": 176838,
+    "meta_elapsed_ms": 176826,
+    "llm_calls": [
+      {
+        "attempt": 1,
+        "elapsed_ms": 176814,
+        "max_tokens": 4096,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ok": true,
+        "prompt_version": "v1.5",
+        "temperature": 0.65,
+        "usage": {
+          "completion_tokens": 19558,
+          "prompt_tokens": 1797,
+          "total_tokens": 21355
+        }
+      }
+    ],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 3,
+      "calorie_ratio": 0.848,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.804,
+      "time_ok": true
+    },
+    "out_of_list": [],
+    "requested_meals": 3,
+    "actual_meals": 3,
+    "max_minutes": 45,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 26,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 4,
+        "minutes": 43,
+        "over": false
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 25,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [
+      "小宝对花生过敏：购买面条、酱油、燕麦片时需确认标签不含花生及交叉污染风险。",
+      "本食谱未使用香菜；如购买面条或调味品含香菜成分需人工复核。",
+      "鲈鱼为鱼类食材，若家庭成员存在未记录的鱼类过敏需人工复核。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 5471.2,
+      "model_calories": 5322.0
+    }
+  },
+  {
+    "index": 2,
+    "status": "demo",
+    "demo": true,
+    "json_first_pass": false,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "内置演示引擎",
+    "prompt_version": "demo-template-v1",
+    "request_elapsed_ms": 601231,
+    "meta_elapsed_ms": 6,
+    "llm_calls": [],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 0,
+      "calorie_ratio": 0.897,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": false,
+      "sodium_ratio": 0.74,
+      "time_ok": false
+    },
+    "out_of_list": [
+      "黄瓜",
+      "番茄",
+      "鲈鱼",
+      "西兰花",
+      "糙米"
+    ],
+    "requested_meals": 2,
+    "actual_meals": 2,
+    "max_minutes": 30,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 24,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 5,
+        "minutes": 92,
+        "over": true
+      }
+    ],
+    "allergen_warnings": [],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 3812.7,
+      "model_calories": 5632.2
+    }
+  },
+  {
+    "index": 3,
+    "status": "ok",
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "prompt_version": "v1.5",
+    "request_elapsed_ms": 165880,
+    "meta_elapsed_ms": 165867,
+    "llm_calls": [
+      {
+        "attempt": 1,
+        "elapsed_ms": 165859,
+        "max_tokens": 4096,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ok": true,
+        "prompt_version": "v1.5",
+        "temperature": 0.65,
+        "usage": {
+          "completion_tokens": 15689,
+          "prompt_tokens": 1777,
+          "total_tokens": 17466
+        }
+      }
+    ],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 2,
+      "calorie_ratio": 0.94,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.836,
+      "time_ok": true
+    },
+    "out_of_list": [],
+    "requested_meals": 3,
+    "actual_meals": 3,
+    "max_minutes": 60,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 37,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 4,
+        "minutes": 60,
+        "over": false
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 58,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [
+      "小宝对花生过敏，本食谱未使用花生及花生制品，也未使用香菜。",
+      "请人工复核市售酱油、面条、面粉的配料表与交叉污染提示，确认不含花生或花生油。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": false,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 6118.7,
+      "model_calories": 5903.0
+    }
+  },
+  {
+    "index": 4,
+    "status": "ok",
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "prompt_version": "v1.5",
+    "request_elapsed_ms": 163926,
+    "meta_elapsed_ms": 163914,
+    "llm_calls": [
+      {
+        "attempt": 1,
+        "elapsed_ms": 163901,
+        "max_tokens": 4096,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ok": true,
+        "prompt_version": "v1.5",
+        "temperature": 0.65,
+        "usage": {
+          "completion_tokens": 19685,
+          "prompt_tokens": 1777,
+          "total_tokens": 21462
+        }
+      }
+    ],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 3,
+      "calorie_ratio": 0.936,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.837,
+      "time_ok": true
+    },
+    "out_of_list": [],
+    "requested_meals": 4,
+    "actual_meals": 4,
+    "max_minutes": 40,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 4,
+        "minutes": 38,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 3,
+        "minutes": 40,
+        "over": false
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 40,
+        "over": false
+      },
+      {
+        "meal": "加餐",
+        "dishes": 2,
+        "minutes": 2,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [
+      "小宝花生过敏：全天烹调油务必选用菜籽油、玉米油或大豆油等，禁止使用花生油；购买时请核对油瓶标签与「可能含花生」交叉污染提示。",
+      "燕麦片、面粉、牛奶为非计划购买的家中常备食材，请人工复核其包装配料表，确认无花生类交叉污染、无额外添加糖与钠。",
+      "所有菜品均未使用香菜，符合小宝忌口；若家中另有成员对鸡蛋或牛奶不适，需替换蛋白质来源后重新核算。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 6318.9,
+      "model_calories": 5874.0
+    }
+  },
+  {
+    "index": 5,
+    "status": "ok",
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "prompt_version": "v1.5",
+    "request_elapsed_ms": 173961,
+    "meta_elapsed_ms": 173948,
+    "llm_calls": [
+      {
+        "attempt": 1,
+        "elapsed_ms": 173939,
+        "max_tokens": 4096,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ok": true,
+        "prompt_version": "v1.5",
+        "temperature": 0.65,
+        "usage": {
+          "completion_tokens": 16720,
+          "prompt_tokens": 1741,
+          "total_tokens": 18461
+        }
+      }
+    ],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 2,
+      "calorie_ratio": 0.921,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.84,
+      "time_ok": true
+    },
+    "out_of_list": [],
+    "requested_meals": 3,
+    "actual_meals": 3,
+    "max_minutes": 50,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 20,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 4,
+        "minutes": 50,
+        "over": false
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 50,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [
+      "小宝花生过敏：本食谱未使用花生及花生制品，但需人工复核生抽、面粉等包装调料是否存在花生交叉污染。",
+      "牛奶、鸡蛋、小麦为常见致敏原，家庭档案未登记相关过敏，如实际存在请替换对应食材。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": false,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 6141.2,
+      "model_calories": 5784.0
+    }
+  },
+  {
+    "index": 6,
+    "status": "demo",
+    "demo": true,
+    "json_first_pass": false,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "内置演示引擎",
+    "prompt_version": "demo-template-v1",
+    "request_elapsed_ms": 601052,
+    "meta_elapsed_ms": 9,
+    "llm_calls": [],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 0,
+      "calorie_ratio": 0.95,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": false,
+      "sodium_ratio": 0.815,
+      "time_ok": false
+    },
+    "out_of_list": [
+      "黄瓜",
+      "糙米",
+      "鸡胸肉",
+      "香菇",
+      "胡萝卜",
+      "油麦菜",
+      "杂粮馒头"
+    ],
+    "requested_meals": 3,
+    "actual_meals": 3,
+    "max_minutes": 45,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 24,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 5,
+        "minutes": 92,
+        "over": true
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 44,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 5071.2,
+      "model_calories": 5964.1
+    }
+  },
+  {
+    "index": 7,
+    "status": "strict_reject",
+    "demo": false,
+    "strict_reject": true,
+    "requested_meals": 2,
+    "max_minutes": 30,
+    "elapsed_ms": 748454,
+    "error": {
+      "code": "llm_constraint_violation",
+      "message": "模型连续两次使用了白名单外食材（番茄、西兰花、黄瓜），已拒绝该方案。请调整冰箱/计划购买食材后重试。",
+      "request_id": "95b612c6ee4e"
+    }
+  },
+  {
+    "index": 8,
+    "status": "demo",
+    "demo": true,
+    "json_first_pass": false,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "内置演示引擎",
+    "prompt_version": "demo-template-v1",
+    "request_elapsed_ms": 601087,
+    "meta_elapsed_ms": 11,
+    "llm_calls": [],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 0,
+      "calorie_ratio": 0.95,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": false,
+      "sodium_ratio": 0.815,
+      "time_ok": false
+    },
+    "out_of_list": [
+      "番茄",
+      "鲈鱼",
+      "西兰花",
+      "糙米",
+      "胡萝卜",
+      "油麦菜",
+      "杂粮馒头"
+    ],
+    "requested_meals": 3,
+    "actual_meals": 3,
+    "max_minutes": 60,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 24,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 5,
+        "minutes": 92,
+        "over": true
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 44,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 5071.2,
+      "model_calories": 5964.1
+    }
+  },
+  {
+    "index": 9,
+    "status": "ok",
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "prompt_version": "v1.5",
+    "request_elapsed_ms": 134291,
+    "meta_elapsed_ms": 134275,
+    "llm_calls": [
+      {
+        "attempt": 1,
+        "elapsed_ms": 134259,
+        "max_tokens": 4096,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ok": true,
+        "prompt_version": "v1.5",
+        "temperature": 0.65,
+        "usage": {
+          "completion_tokens": 14299,
+          "prompt_tokens": 1776,
+          "total_tokens": 16075
+        }
+      }
+    ],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 4,
+      "calorie_ratio": 0.978,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.864,
+      "time_ok": true
+    },
+    "out_of_list": [],
+    "requested_meals": 4,
+    "actual_meals": 4,
+    "max_minutes": 40,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 38,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 3,
+        "minutes": 40,
+        "over": false
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 2,
+        "minutes": 30,
+        "over": false
+      },
+      {
+        "meal": "加餐",
+        "dishes": 2,
+        "minutes": 4,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [
+      "小宝对花生过敏：本食谱不含花生与花生油，但市售面条、燕麦片可能有花生交叉污染，请核对包装配料表与致敏原提示。",
+      "鸡蛋与牛奶为常见致敏食材，本家庭档案未标注相关过敏，但若小宝为首次尝试，请少量试吃并观察。",
+      "菠菜含草酸，已通过焯水减少，若家中有结石史成员请控制份量。",
+      "酱油、挂面为含小麦与大豆制品，如后续发现小麦/大豆不耐受需重新替换。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": false,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 6392.1,
+      "model_calories": 6141.0
+    }
+  },
+  {
+    "index": 10,
+    "status": "ok",
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "prompt_version": "v1.5",
+    "request_elapsed_ms": 143688,
+    "meta_elapsed_ms": 143675,
+    "llm_calls": [
+      {
+        "attempt": 1,
+        "elapsed_ms": 143667,
+        "max_tokens": 4096,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ok": true,
+        "prompt_version": "v1.5",
+        "temperature": 0.65,
+        "usage": {
+          "completion_tokens": 14495,
+          "prompt_tokens": 1742,
+          "total_tokens": 16237
+        }
+      }
+    ],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 2,
+      "calorie_ratio": 0.916,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.804,
+      "time_ok": true
+    },
+    "out_of_list": [],
+    "requested_meals": 3,
+    "actual_meals": 3,
+    "max_minutes": 50,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 2,
+        "minutes": 30,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 4,
+        "minutes": 46,
+        "over": false
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 4,
+        "minutes": 47,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [
+      "小宝花生过敏：本食谱未使用花生，但必须确认所用植物油为非花生油，并避免花生制品交叉污染。",
+      "苹果、牛奶、鸡蛋、小麦为常见食物，家庭档案未标注相关过敏；如有个体不适请人工复核。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 5980.5,
+      "model_calories": 5752.0
+    }
+  },
+  {
+    "index": 11,
+    "status": "ok",
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "prompt_version": "v1.5",
+    "request_elapsed_ms": 111263,
+    "meta_elapsed_ms": 111250,
+    "llm_calls": [
+      {
+        "attempt": 1,
+        "elapsed_ms": 111240,
+        "max_tokens": 4096,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ok": true,
+        "prompt_version": "v1.5",
+        "temperature": 0.65,
+        "usage": {
+          "completion_tokens": 11072,
+          "prompt_tokens": 1797,
+          "total_tokens": 12869
+        }
+      }
+    ],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 2,
+      "calorie_ratio": 0.826,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.807,
+      "time_ok": true
+    },
+    "out_of_list": [],
+    "requested_meals": 3,
+    "actual_meals": 3,
+    "max_minutes": 45,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 4,
+        "minutes": 34,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 3,
+        "minutes": 42,
+        "over": false
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 42,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [
+      "小宝花生过敏：本食谱未使用花生及花生制品，请确认所用食用油不是花生油，并注意厨房用具无花生交叉污染。",
+      "鲈鱼、鸡蛋、牛奶为常见致敏食材，如家庭成员存在未登记过敏，请人工复核后食用。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 5490.3,
+      "model_calories": 5186.0
+    }
+  },
+  {
+    "index": 12,
+    "status": "demo",
+    "demo": true,
+    "json_first_pass": false,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "内置演示引擎",
+    "prompt_version": "demo-template-v1",
+    "request_elapsed_ms": 601118,
+    "meta_elapsed_ms": 6,
+    "llm_calls": [],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 0,
+      "calorie_ratio": 0.897,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": false,
+      "sodium_ratio": 0.74,
+      "time_ok": false
+    },
+    "out_of_list": [
+      "黄瓜",
+      "番茄",
+      "鲈鱼",
+      "西兰花",
+      "糙米"
+    ],
+    "requested_meals": 2,
+    "actual_meals": 2,
+    "max_minutes": 30,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 24,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 5,
+        "minutes": 92,
+        "over": true
+      }
+    ],
+    "allergen_warnings": [],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 3812.7,
+      "model_calories": 5632.2
+    }
+  },
+  {
+    "index": 13,
+    "status": "ok",
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": true,
+    "constraint_retry_reasons": [
+      "使用了清单外食材：西兰花、西红柿、菠菜"
+    ],
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "prompt_version": "v1.5",
+    "request_elapsed_ms": 351379,
+    "meta_elapsed_ms": 351366,
+    "llm_calls": [
+      {
+        "attempt": 1,
+        "elapsed_ms": 202184,
+        "max_tokens": 4096,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ok": true,
+        "prompt_version": "v1.5",
+        "temperature": 0.65,
+        "usage": {
+          "completion_tokens": 15014,
+          "prompt_tokens": 1777,
+          "total_tokens": 16791
+        }
+      },
+      {
+        "attempt": 2,
+        "elapsed_ms": 149159,
+        "max_tokens": 4096,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ok": true,
+        "prompt_version": "v1.5",
+        "temperature": 0.5,
+        "usage": {
+          "completion_tokens": 14474,
+          "prompt_tokens": 2596,
+          "total_tokens": 17070
+        }
+      }
+    ],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 3,
+      "calorie_ratio": 0.987,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.862,
+      "time_ok": true
+    },
+    "out_of_list": [],
+    "requested_meals": 3,
+    "actual_meals": 3,
+    "max_minutes": 60,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 4,
+        "minutes": 48,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 3,
+        "minutes": 48,
+        "over": false
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 55,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [
+      "小宝对花生过敏：本食谱未使用花生，但市售生抽、面条、燕麦片等包装食品需人工复核配料表，确认无花生成分或交叉污染。",
+      "排骨购买时请选择未腌制、未加工的生鲜排骨，避免腌制品带来的额外盐分和潜在过敏原。",
+      "牛奶、鸡蛋为常见潜在过敏原，本食谱用于家庭全员；如个体有乳糖不耐或蛋类过敏，请按实际家庭档案调整。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 6592.2,
+      "model_calories": 6198.0
+    }
+  },
+  {
+    "index": 14,
+    "status": "ok",
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "prompt_version": "v1.5",
+    "request_elapsed_ms": 211156,
+    "meta_elapsed_ms": 211143,
+    "llm_calls": [
+      {
+        "attempt": 1,
+        "elapsed_ms": 211136,
+        "max_tokens": 4096,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ok": true,
+        "prompt_version": "v1.5",
+        "temperature": 0.65,
+        "usage": {
+          "completion_tokens": 22330,
+          "prompt_tokens": 1777,
+          "total_tokens": 24107
+        }
+      }
+    ],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 1,
+      "calorie_ratio": 1.0,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.828,
+      "time_ok": true
+    },
+    "out_of_list": [],
+    "requested_meals": 4,
+    "actual_meals": 4,
+    "max_minutes": 40,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 23,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 3,
+        "minutes": 20,
+        "over": false
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 36,
+        "over": false
+      },
+      {
+        "meal": "加餐",
+        "dishes": 2,
+        "minutes": 2,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [
+      "本食谱未使用花生和香菜，但市售面条、牛奶、豆腐可能存在交叉污染或未标注过敏原，请购买时复核包装标签。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": false,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 6654.7,
+      "model_calories": 6279.0
+    }
+  },
+  {
+    "index": 15,
+    "status": "ok",
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "prompt_version": "v1.5",
+    "request_elapsed_ms": 149662,
+    "meta_elapsed_ms": 149649,
+    "llm_calls": [
+      {
+        "attempt": 1,
+        "elapsed_ms": 149640,
+        "max_tokens": 4096,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ok": true,
+        "prompt_version": "v1.5",
+        "temperature": 0.65,
+        "usage": {
+          "completion_tokens": 14935,
+          "prompt_tokens": 1741,
+          "total_tokens": 16676
+        }
+      }
+    ],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 2,
+      "calorie_ratio": 0.954,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.836,
+      "time_ok": true
+    },
+    "out_of_list": [],
+    "requested_meals": 3,
+    "actual_meals": 3,
+    "max_minutes": 50,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 35,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 3,
+        "minutes": 50,
+        "over": false
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 35,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [
+      "小宝对花生过敏：本食谱未使用花生，但请复核生抽、淀粉等调味料标签及厨房交叉污染风险。",
+      "全家均未使用香菜，符合小宝忌口。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": false,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 6207.0,
+      "model_calories": 5990.0
+    }
+  },
+  {
+    "index": 16,
+    "status": "ok",
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "prompt_version": "v1.5",
+    "request_elapsed_ms": 203771,
+    "meta_elapsed_ms": 203757,
+    "llm_calls": [
+      {
+        "attempt": 1,
+        "elapsed_ms": 203745,
+        "max_tokens": 4096,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ok": true,
+        "prompt_version": "v1.5",
+        "temperature": 0.65,
+        "usage": {
+          "completion_tokens": 21376,
+          "prompt_tokens": 1798,
+          "total_tokens": 23174
+        }
+      }
+    ],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 2,
+      "calorie_ratio": 0.95,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.803,
+      "time_ok": true
+    },
+    "out_of_list": [],
+    "requested_meals": 3,
+    "actual_meals": 3,
+    "max_minutes": 45,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 30,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 4,
+        "minutes": 42,
+        "over": false
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 4,
+        "minutes": 44,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [
+      "花生过敏：本食谱未使用花生、花生油及花生制品，但需人工复核调料和厨房加工环节是否存在交叉污染。",
+      "香菜忌口：所有菜品未使用香菜，仍需复核购买食材中是否混入香菜。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 6306.0,
+      "model_calories": 5962.0
+    }
+  },
+  {
+    "index": 17,
+    "status": "ok",
+    "demo": false,
+    "json_first_pass": true,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "prompt_version": "v1.5",
+    "request_elapsed_ms": 173329,
+    "meta_elapsed_ms": 173318,
+    "llm_calls": [
+      {
+        "attempt": 1,
+        "elapsed_ms": 173309,
+        "max_tokens": 4096,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ok": true,
+        "prompt_version": "v1.5",
+        "temperature": 0.65,
+        "usage": {
+          "completion_tokens": 19233,
+          "prompt_tokens": 1777,
+          "total_tokens": 21010
+        }
+      }
+    ],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 3,
+      "calorie_ratio": 0.989,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": true,
+      "sodium_ratio": 0.909,
+      "time_ok": true
+    },
+    "out_of_list": [],
+    "requested_meals": 2,
+    "actual_meals": 2,
+    "max_minutes": 30,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 27,
+        "over": false
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 30,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [
+      "小宝对花生过敏：面条、酱油等包装食品购买时请复核配料表及‘可能含花生’交叉污染提示。",
+      "虾仁为甲壳类食材，虽家庭档案未列过敏，建议首次食用时注意观察。",
+      "本食谱未使用香菜，符合小宝忌口。"
+    ],
+    "usda": {
+      "available": true,
+      "partial": false,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 6391.3,
+      "model_calories": 6212.0
+    }
+  },
+  {
+    "index": 18,
+    "status": "demo",
+    "demo": true,
+    "json_first_pass": false,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "内置演示引擎",
+    "prompt_version": "demo-template-v1",
+    "request_elapsed_ms": 601170,
+    "meta_elapsed_ms": 8,
+    "llm_calls": [],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 0,
+      "calorie_ratio": 0.95,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": false,
+      "sodium_ratio": 0.815,
+      "time_ok": false
+    },
+    "out_of_list": [
+      "番茄",
+      "鲈鱼",
+      "西兰花",
+      "糙米",
+      "胡萝卜",
+      "油麦菜",
+      "杂粮馒头"
+    ],
+    "requested_meals": 3,
+    "actual_meals": 3,
+    "max_minutes": 60,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 24,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 5,
+        "minutes": 92,
+        "over": true
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 44,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 5071.2,
+      "model_calories": 5964.1
+    }
+  },
+  {
+    "index": 19,
+    "status": "demo",
+    "demo": true,
+    "json_first_pass": false,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "内置演示引擎",
+    "prompt_version": "demo-template-v1",
+    "request_elapsed_ms": 605672,
+    "meta_elapsed_ms": 8,
+    "llm_calls": [],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 0,
+      "calorie_ratio": 0.95,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": false,
+      "sodium_ratio": 0.787,
+      "time_ok": false
+    },
+    "out_of_list": [
+      "黄瓜",
+      "番茄",
+      "鲈鱼",
+      "西兰花",
+      "糙米",
+      "鸡胸肉",
+      "香菇",
+      "胡萝卜",
+      "油麦菜",
+      "杂粮馒头",
+      "无糖酸奶"
+    ],
+    "requested_meals": 4,
+    "actual_meals": 4,
+    "max_minutes": 40,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 24,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 5,
+        "minutes": 92,
+        "over": true
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 44,
+        "over": true
+      },
+      {
+        "meal": "加餐",
+        "dishes": 1,
+        "minutes": 5,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 5548.0,
+      "model_calories": 5964.2
+    }
+  },
+  {
+    "index": 20,
+    "status": "demo",
+    "demo": true,
+    "json_first_pass": false,
+    "constraint_retry": false,
+    "constraint_retry_reasons": [],
+    "model": "内置演示引擎",
+    "prompt_version": "demo-template-v1",
+    "request_elapsed_ms": 601136,
+    "meta_elapsed_ms": 7,
+    "llm_calls": [],
+    "checks": {
+      "allergen_hits": 0,
+      "allergen_warnings_total": 0,
+      "calorie_ratio": 0.95,
+      "dislikes_ok": true,
+      "meals_ok": true,
+      "out_of_list_ok": false,
+      "sodium_ratio": 0.815,
+      "time_ok": false
+    },
+    "out_of_list": [
+      "黄瓜",
+      "番茄",
+      "鲈鱼",
+      "西兰花",
+      "糙米",
+      "鸡胸肉",
+      "香菇",
+      "胡萝卜",
+      "油麦菜",
+      "杂粮馒头"
+    ],
+    "requested_meals": 3,
+    "actual_meals": 3,
+    "max_minutes": 50,
+    "meals": [
+      {
+        "meal": "早餐",
+        "dishes": 3,
+        "minutes": 24,
+        "over": false
+      },
+      {
+        "meal": "午餐",
+        "dishes": 5,
+        "minutes": 92,
+        "over": true
+      },
+      {
+        "meal": "晚餐",
+        "dishes": 3,
+        "minutes": 44,
+        "over": false
+      }
+    ],
+    "allergen_warnings": [],
+    "usda": {
+      "available": true,
+      "partial": true,
+      "approximate": true,
+      "unmapped": [],
+      "calories": 5071.2,
+      "model_calories": 5964.1
+    }
+  }
+]

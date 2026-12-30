@@ -785,6 +785,7 @@ def generate_plan(
                     "elapsed_ms": int((time.time() - call_started) * 1000),
                     "ok": False,
                     "error_code": exc.code,
+                    "usage": getattr(client, "last_usage", None),
                 }
             )
             if last_result is not None:
@@ -808,6 +809,7 @@ def generate_plan(
                 "max_tokens": getattr(client, "max_tokens", None),
                 "elapsed_ms": int((time.time() - call_started) * 1000),
                 "ok": True,
+                "usage": getattr(client, "last_usage", None),
             }
         )
 

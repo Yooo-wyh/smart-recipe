@@ -54,6 +54,8 @@ class LLMClient:
         self.max_tokens = max_tokens
         # 仅对 429/5xx 做有限次数重试；超时和网络错误交给上层降级处理。
         self.max_status_retries = max_status_retries
+        # 最近一次调用的 token 用量（接口返回 usage 时记录，用于费用/耗时证据）。
+        self.last_usage = None
 
     @property
     def ready(self) -> bool:
@@ -70,6 +72,7 @@ class LLMClient:
         if on_token is not None:
             return self.chat_stream(messages, temperature, max_tokens, on_token)
 
+        self.last_usage = None
         payload = {
             "model": self.model,
             "messages": messages,
@@ -110,6 +113,13 @@ class LLMClient:
         try:
             data = response.json()
             content = data["choices"][0]["message"]["content"]
+            usage = data.get("usage")
+            if isinstance(usage, dict):
+                self.last_usage = {
+                    "prompt_tokens": usage.get("prompt_tokens"),
+                    "completion_tokens": usage.get("completion_tokens"),
+                    "total_tokens": usage.get("total_tokens"),
+                }
         except (ValueError, KeyError, IndexError, TypeError):
             raise LLMError("大模型返回了无法解析的数据结构。", 502, "llm_bad_response")
         return content or ""

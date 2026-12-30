@@ -83,3 +83,14 @@ python scripts/compute_annotation_agreement.py
 - 日期：
 - 完成范围：□ 推荐 20% 抽样（32 条）  □ 全部测试集（164 条）
 - 备注：
+
+
+## 6. 本次复评结果（2026-12-30）
+
+第二标注人已完成全部 164 条测试样本（30+56+37+30+11 = 164）的独立标注，5 个 CSV 均保存在 `待标注/`。运行 `python scripts/compute_annotation_agreement.py` 的结果：
+
+- 逐样本完全一致：153/164 = **93.29%**
+- 样本级 Cohen's Kappa：**0.9423**，样本级一致率 94.52%
+- 分任务：抽取整条一致率 96.67%（条目 P/R/F1 均为 0.987）、检索 94.64%（Kappa 0.9435）、过敏原 94.59%（micro P/R/F1 = 1.000/0.931/0.9643）、范围分类 100%（Kappa 1.0）、约束校验字段一致率 90.91%（字段级 Kappa 0.8476）
+- 分歧 11 条样本（抽取 1、检索 3、过敏原 2、约束 5）逐条仲裁见 `results/annotation_adjudication.json`，均保留原标签；机器可读明细见 `results/annotation_agreement.json`。
+- 说明：原始文件为 Excel 导出的 UTF-8/GBK CSV，脚本两种编码都可读取；若在 Excel 中重新编辑保存，保持中文正常显示即可。

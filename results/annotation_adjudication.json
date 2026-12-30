@@ -1,0 +1,239 @@
+{
+  "note": "独立标注复评分歧仲裁记录（2026-12-30）。原始标签为项目作者按 data/eval/README.md 口径构造；第二标注人对全部164条测试样本独立标注。",
+  "summary": {
+    "n_test_samples": 164,
+    "sample_exact_match_rate": 0.9329,
+    "sample_level_kappa": 0.9423,
+    "sample_level_agreement": 0.9452,
+    "per_task": {
+      "ingredient_extraction": {
+        "n_filled": 30,
+        "n_total_test": 30,
+        "exact_match_rate": 0.9667,
+        "item_level": {
+          "precision": 0.987,
+          "recall": 0.987,
+          "f1": 0.987
+        },
+        "exact_pairs": 30
+      },
+      "food_matching": {
+        "n_filled": 56,
+        "n_total_test": 56,
+        "exact_match_rate": 0.9464,
+        "kappa": 0.9435,
+        "agreement": 0.9464
+      },
+      "allergen_detection": {
+        "n_filled": 37,
+        "n_total_test": 37,
+        "exact_match_rate": 0.9459,
+        "item_level": {
+          "precision": 1.0,
+          "recall": 0.931,
+          "f1": 0.9643
+        },
+        "exact_pairs": 37
+      },
+      "scope_classification": {
+        "n_filled": 30,
+        "n_total_test": 30,
+        "exact_match_rate": 1.0,
+        "kappa": 1.0,
+        "agreement": 1.0
+      },
+      "constraint_validation": {
+        "n_filled": 11,
+        "n_total_test": 11,
+        "exact_match_rate": 0.5455,
+        "field_kappa": 0.8476,
+        "field_agreement": 0.9091,
+        "n_fields": 66
+      }
+    },
+    "n_disagreement_samples": 11
+  },
+  "adjudication": [
+    {
+      "id": "ext_test_01",
+      "task": "ingredient_extraction",
+      "gold": [
+        [
+          "番茄",
+          "3 个"
+        ],
+        [
+          "鸡蛋",
+          "2 个"
+        ]
+      ],
+      "annotator": [
+        [
+          "牛肉",
+          "250 g"
+        ],
+        [
+          "番茄",
+          "3 个"
+        ]
+      ],
+      "decision": "保留原标签",
+      "reason": "输入“番茄3个鸡蛋2个”，第二标注写“番茄|3个；牛肉|250g”，应为“番茄|3个；鸡蛋|2个”，属标注错误"
+    },
+    {
+      "id": "fm_test_04",
+      "task": "food_matching",
+      "gold": null,
+      "annotator": "番茄",
+      "decision": "保留原标签（词表边界分歧）",
+      "reason": "“洋柿子”是方言同义词但未收录于词表/别名表，原标签为阴性 null"
+    },
+    {
+      "id": "fm_test_45",
+      "task": "food_matching",
+      "gold": "菜籽油",
+      "annotator": "食用油",
+      "decision": "保留原标签",
+      "reason": "“菜油”在词表中规范到更具体的“菜籽油”，第二标注写“食用油”偏泛"
+    },
+    {
+      "id": "fm_test_55",
+      "task": "food_matching",
+      "gold": null,
+      "annotator": "鸡蛋",
+      "decision": "保留原标签",
+      "reason": "“鸡蛋果”是水果名，不含鸡蛋；原标签阴性 null 正确"
+    },
+    {
+      "id": "alg_test_04",
+      "task": "allergen_detection",
+      "gold": [
+        "鸡蛋"
+      ],
+      "annotator": [],
+      "decision": "保留原标签",
+      "reason": "“皮蛋瘦肉粥”含皮蛋，皮蛋在鸡蛋同义词组内，应命中鸡蛋；第二标注漏检"
+    },
+    {
+      "id": "alg_test_12",
+      "task": "allergen_detection",
+      "gold": [
+        "大豆"
+      ],
+      "annotator": [],
+      "decision": "保留原标签",
+      "reason": "“凉拌素鸡”的素鸡属大豆制品，应命中大豆；第二标注漏检"
+    },
+    {
+      "id": "cst_test_02",
+      "task": "constraint_validation",
+      "gold": {
+        "meals_ok": true,
+        "time_ok": true,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": true,
+        "calorie_band": "ok"
+      },
+      "annotator": {
+        "meals_ok": true,
+        "time_ok": false,
+        "out_of_list_ok": false,
+        "dislikes_ok": true,
+        "allergen_hit": true,
+        "calorie_band": "ok"
+      },
+      "decision": "保留原标签",
+      "reason": "淡奶油在计划购买清单中，out_of_list_ok 应为是；time_ok 按单餐上限应为是（第二标注误按全天总耗时汇总）"
+    },
+    {
+      "id": "cst_test_03",
+      "task": "constraint_validation",
+      "gold": {
+        "meals_ok": true,
+        "time_ok": true,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": false,
+        "calorie_band": "ok"
+      },
+      "annotator": {
+        "meals_ok": true,
+        "time_ok": false,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": false,
+        "calorie_band": "ok"
+      },
+      "decision": "保留原标签",
+      "reason": "各餐耗时 20/15/10 均≤40，time_ok 应为是（第二标注误按全天总耗时 45 汇总）"
+    },
+    {
+      "id": "cst_test_04",
+      "task": "constraint_validation",
+      "gold": {
+        "meals_ok": true,
+        "time_ok": true,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": true,
+        "calorie_band": "ok"
+      },
+      "annotator": {
+        "meals_ok": true,
+        "time_ok": false,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": true,
+        "calorie_band": "ok"
+      },
+      "decision": "保留原标签",
+      "reason": "各餐耗时 10/20/15 均≤40，time_ok 应为是（第二标注误按全天总耗时 45 汇总）"
+    },
+    {
+      "id": "cst_test_08",
+      "task": "constraint_validation",
+      "gold": {
+        "meals_ok": true,
+        "time_ok": true,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": false,
+        "calorie_band": "ok"
+      },
+      "annotator": {
+        "meals_ok": true,
+        "time_ok": false,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": false,
+        "calorie_band": "ok"
+      },
+      "decision": "保留原标签",
+      "reason": "各餐耗时 10/15/15/5 均≤40，time_ok 应为是（第二标注误按全天总耗时 45 汇总）"
+    },
+    {
+      "id": "cst_test_09",
+      "task": "constraint_validation",
+      "gold": {
+        "meals_ok": true,
+        "time_ok": true,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": false,
+        "calorie_band": "ok"
+      },
+      "annotator": {
+        "meals_ok": true,
+        "time_ok": false,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": false,
+        "calorie_band": "ok"
+      },
+      "decision": "保留原标签",
+      "reason": "各餐耗时 15/20/25 均≤45，time_ok 应为是（第二标注误按全天总耗时 60 汇总）"
+    }
+  ],
+  "policy": "分歧逐条对照 data/eval/README.md 口径复核；除明确第二标注人误用规则/漏检外，词表边界分歧保留原标签并记录，不修改原始标注以提高一致率。"
+}

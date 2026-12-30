@@ -1,9 +1,9 @@
-运行时间: 2026-12-30 (本地)
+运行时间: 2026-12-31 (本地)
 Python: 3.11.7
 
 $ python -m pytest -q
-.....................................................................    [100%]
-69 passed in 1.41s
+......................................................................   [100%]
+70 passed in 1.27s
 
 $ python -m flake8 app.py config.py backend scripts tests
 (无输出，检查通过)
@@ -88,6 +88,16 @@ $ python scripts/eval_robustness.py
   ]
 }
 已写入: results/robustness_eval.json
+
+$ python scripts/compute_annotation_agreement.py
+{
+  "n_samples": 164,
+  "sample_exact_match_rate": 0.9329,
+  "sample_level_kappa": 0.9423,
+  "sample_level_agreement": 0.9452,
+  "n_sample_labels": 219
+}
+已写入: results/annotation_agreement.json
 
 $ python scripts/check_submission.py
 == 必需文件与目录 ==

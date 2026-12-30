@@ -1,0 +1,216 @@
+{
+  "note": "独立标注复评与原始测试集标签对比；只统计第二标注人实际填写的样本。",
+  "tasks": {
+    "ingredient_extraction": {
+      "n_filled": 30,
+      "n_total_test": 30,
+      "exact_match_rate": 0.9667,
+      "item_level": {
+        "precision": 0.987,
+        "recall": 0.987,
+        "f1": 0.987
+      },
+      "exact_pairs": 30
+    },
+    "food_matching": {
+      "n_filled": 56,
+      "n_total_test": 56,
+      "exact_match_rate": 0.9464,
+      "kappa": 0.9435,
+      "agreement": 0.9464
+    },
+    "allergen_detection": {
+      "n_filled": 37,
+      "n_total_test": 37,
+      "exact_match_rate": 0.9459,
+      "item_level": {
+        "precision": 1.0,
+        "recall": 0.931,
+        "f1": 0.9643
+      },
+      "exact_pairs": 37
+    },
+    "scope_classification": {
+      "n_filled": 30,
+      "n_total_test": 30,
+      "exact_match_rate": 1.0,
+      "kappa": 1.0,
+      "agreement": 1.0
+    },
+    "constraint_validation": {
+      "n_filled": 11,
+      "n_total_test": 11,
+      "exact_match_rate": 0.5455,
+      "field_kappa": 0.8476,
+      "field_agreement": 0.9091,
+      "n_fields": 66
+    }
+  },
+  "overall": {
+    "n_samples": 164,
+    "sample_exact_match_rate": 0.9329,
+    "sample_level_kappa": 0.9423,
+    "sample_level_agreement": 0.9452,
+    "n_sample_labels": 219
+  },
+  "disagreements": [
+    {
+      "task": "ingredient_extraction",
+      "id": "ext_test_01",
+      "gold": [
+        [
+          "番茄",
+          "3 个"
+        ],
+        [
+          "鸡蛋",
+          "2 个"
+        ]
+      ],
+      "annotator": [
+        [
+          "牛肉",
+          "250 g"
+        ],
+        [
+          "番茄",
+          "3 个"
+        ]
+      ]
+    },
+    {
+      "task": "food_matching",
+      "id": "fm_test_04",
+      "gold": null,
+      "annotator": "番茄"
+    },
+    {
+      "task": "food_matching",
+      "id": "fm_test_45",
+      "gold": "菜籽油",
+      "annotator": "食用油"
+    },
+    {
+      "task": "food_matching",
+      "id": "fm_test_55",
+      "gold": null,
+      "annotator": "鸡蛋"
+    },
+    {
+      "task": "allergen_detection",
+      "id": "alg_test_04",
+      "gold": [
+        "鸡蛋"
+      ],
+      "annotator": []
+    },
+    {
+      "task": "allergen_detection",
+      "id": "alg_test_12",
+      "gold": [
+        "大豆"
+      ],
+      "annotator": []
+    },
+    {
+      "task": "constraint_validation",
+      "id": "cst_test_02",
+      "gold": {
+        "meals_ok": true,
+        "time_ok": true,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": true,
+        "calorie_band": "ok"
+      },
+      "annotator": {
+        "meals_ok": true,
+        "time_ok": false,
+        "out_of_list_ok": false,
+        "dislikes_ok": true,
+        "allergen_hit": true,
+        "calorie_band": "ok"
+      }
+    },
+    {
+      "task": "constraint_validation",
+      "id": "cst_test_03",
+      "gold": {
+        "meals_ok": true,
+        "time_ok": true,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": false,
+        "calorie_band": "ok"
+      },
+      "annotator": {
+        "meals_ok": true,
+        "time_ok": false,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": false,
+        "calorie_band": "ok"
+      }
+    },
+    {
+      "task": "constraint_validation",
+      "id": "cst_test_04",
+      "gold": {
+        "meals_ok": true,
+        "time_ok": true,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": true,
+        "calorie_band": "ok"
+      },
+      "annotator": {
+        "meals_ok": true,
+        "time_ok": false,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": true,
+        "calorie_band": "ok"
+      }
+    },
+    {
+      "task": "constraint_validation",
+      "id": "cst_test_08",
+      "gold": {
+        "meals_ok": true,
+        "time_ok": true,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": false,
+        "calorie_band": "ok"
+      },
+      "annotator": {
+        "meals_ok": true,
+        "time_ok": false,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": false,
+        "calorie_band": "ok"
+      }
+    },
+    {
+      "task": "constraint_validation",
+      "id": "cst_test_09",
+      "gold": {
+        "meals_ok": true,
+        "time_ok": true,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": false,
+        "calorie_band": "ok"
+      },
+      "annotator": {
+        "meals_ok": true,
+        "time_ok": false,
+        "out_of_list_ok": true,
+        "dislikes_ok": true,
+        "allergen_hit": false,
+        "calorie_band": "ok"
+      }
+    }
+  ]
+}
