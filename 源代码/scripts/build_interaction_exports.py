@@ -274,6 +274,15 @@ def build_record(text, rounds):
 
 
 def main():
+    record_path = ROOT / "03_人机交互记录.md"
+    if record_path.exists():
+        existing = record_path.read_text(encoding="utf-8")
+        if "保留片段" in existing and "原第一阶段 1–81 轮" in existing:
+            print(
+                "当前 03/04 为 v2.0 保留版（仅保留有原始会话日志支撑的原 82–161 轮与附录 B）；"
+                "为避免把无原始平台导出的第一阶段 1–81 轮重新写回，本脚本不再从期中合并版自动重建。"
+            )
+            return
     text = SOURCE.read_text(encoding="utf-8")
     rounds = parse_rounds(text)
     numbers = [item["number"] for item in rounds]

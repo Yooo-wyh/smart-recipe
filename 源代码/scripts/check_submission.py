@@ -215,22 +215,30 @@ def check_interaction_rounds():
     ok = True
     record = (ROOT / "03_人机交互记录.md").read_text(encoding="utf-8")
     raw = (ROOT / "04_原始对话导出.md").read_text(encoding="utf-8")
+    # v2.0: 原第一阶段 1–81 无原始平台导出，仅保留有原始会话日志支撑的原第二阶段 82–161
+    expected = list(range(82, 162))
     raw_heads = re.findall(r"^## 轮次 (\d+)｜([^｜]+)｜", raw, re.M)
     numbers = [int(item[0]) for item in raw_heads]
-    if numbers != list(range(1, 162)):
-        print("  04 raw export rounds not continuous 1..161, got", len(numbers))
+    if numbers != expected:
+        print("  04 raw export rounds not continuous 82..161, got", len(numbers))
         ok = False
     table_rows = re.findall(r"^\| (\d+) \| \d{2}:\d{2} \| (?:我|模型) \|", record, re.M)
     second_heads = re.findall(r"^#### 轮次 (\d+)｜", record, re.M)
     record_numbers = [int(item) for item in table_rows] + [int(item) for item in second_heads]
-    if sorted(record_numbers) != list(range(1, 162)):
-        print("  03 record rounds not continuous 1..161, got", len(record_numbers))
+    if sorted(record_numbers) != expected:
+        print("  03 record rounds not continuous 82..161, got", len(record_numbers))
         ok = False
     if any(not item[1].strip() for item in raw_heads):
         print("  04 raw export has empty timestamps")
         ok = False
+    # 附录 B 补充交互 B1–B23 应同时出现在 03 与 04
+    for label, text in (("03", record), ("04", raw)):
+        bnums = sorted(set(int(x) for x in re.findall(r"^### 补充轮次 B(\d+)｜", text, re.M)))
+        if bnums != list(range(1, 24)):
+            print("  {} supplement B1..B23 missing/incomplete: {}".format(label, len(bnums)))
+            ok = False
     if ok:
-        print("  OK: 161 rounds in both 03 and 04, timestamps present")
+        print("  OK: 80 retained rounds (82..161) in both 03 and 04 + B1..B23, timestamps present")
     return ok
 
 
